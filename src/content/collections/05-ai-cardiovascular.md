@@ -1,21 +1,21 @@
 ---
-title: "AI in cardiovascular diagnosis, treatment, and innovation"
-titleZh: "AI与心血管疾病诊治与创新"
-description: "Computational methods for imaging, risk prediction, and omics data."
-descriptionZh: "应用于影像、风险预测与组学数据的计算方法。"
+title: "Artificial intelligence in cardiovascular medicine"
+titleZh: "人工智能与心血管疾病诊治"
+description: "Computational modeling for cardiovascular imaging, clinical cohorts, and multi-omics integration."
+descriptionZh: "面向心血管影像、临床队列与多组学数据的建模、风险分层与方法验证。"
 pubDate: 2026-07-05
-platform: "Research Area"
-platformZh: "研究方向"
-tags: ["Machine Learning", "Imaging", "Multi-omics"]
+platform: "Medical AI"
+platformZh: "医学人工智能"
+tags: ["Machine Learning", "Cardiovascular Imaging", "Multi-omics"]
 image: "/assets/cards/art-network.jpg"
-accentColor: "#8b7ab0"
+accentColor: "#5c6482"
 ---
 
-<p data-en="We use computational methods to extract patterns from cardiovascular imaging, electronic health records, and multi-omics datasets. Projects include automated image analysis, risk stratification models, and integrative approaches that combine clinical and molecular data. The emphasis is on reproducible methods and transparent validation. Deploying clinical decision-support systems is outside the scope." data-zh="我们利用计算方法从心血管影像、电子健康记录和多组学数据集中提取模式。项目包括自动影像分析、风险分层模型，以及整合临床和分子数据的方法。重点是可重复的方法和透明的验证，不涉及部署临床决策支持系统。">We use computational methods to extract patterns from cardiovascular imaging, electronic health records, and multi-omics datasets. Projects include automated image analysis, risk stratification models, and integrative approaches that combine clinical and molecular data. The emphasis is on reproducible methods and transparent validation. Deploying clinical decision-support systems is outside the scope.</p>
+<p data-en="We develop reproducible machine learning and statistical modeling methods for cardiovascular imaging, clinical registry data, and multi-omics integration." data-zh="本研究方向面向心血管影像、临床队列记录与多组学数据，开发可重复的机器学习与统计建模方法，服务于疾病风险分层与机制发现。">本研究方向面向心血管影像、临床队列记录与多组学数据，开发可重复的机器学习与统计建模方法，服务于疾病风险分层与机制发现。</p>
 
 <ul>
-<li data-en="&lt;strong&gt;Cardiovascular imaging analysis:&lt;/strong&gt; Machine learning for image segmentation and feature extraction" data-zh="&lt;strong&gt;心血管影像分析：&lt;/strong&gt;用于图像分割和特征提取的机器学习"><strong>Cardiovascular imaging analysis:</strong> Machine learning for image segmentation and feature extraction</li>
-<li data-en="&lt;strong&gt;Risk prediction:&lt;/strong&gt; Statistical models for cardiovascular event stratification" data-zh="&lt;strong&gt;风险预测：&lt;/strong&gt;心血管事件分层的统计模型"><strong>Risk prediction:</strong> Statistical models for cardiovascular event stratification</li>
-<li data-en="&lt;strong&gt;Multi-omics integration:&lt;/strong&gt; Combining genomic, proteomic, and clinical data" data-zh="&lt;strong&gt;多组学整合：&lt;/strong&gt;整合基因组、蛋白组和临床数据"><strong>Multi-omics integration:</strong> Combining genomic, proteomic, and clinical data</li>
-<li data-en="&lt;strong&gt;Method development:&lt;/strong&gt; Reproducible pipelines for data preprocessing and analysis" data-zh="&lt;strong&gt;方法开发：&lt;/strong&gt;用于数据预处理和分析的可重复流程"><strong>Method development:</strong> Reproducible pipelines for data preprocessing and analysis</li>
+<li data-en="Automated segmentation and quantitative feature extraction for cardiovascular imaging" data-zh="心血管影像自动分割与定量特征提取">心血管影像自动分割与定量特征提取</li>
+<li data-en="Clinical risk prediction and prognostic modeling in cardiovascular critical care" data-zh="心血管急危重症与慢性病的临床风险预测及预后建模">心血管急危重症与慢性病的临床风险预测及预后建模</li>
+<li data-en="Integrative analysis of genomic, proteomic, and clinical phenotypes" data-zh="基因组、蛋白组与临床表型的多组学整合分析">基因组、蛋白组与临床表型的多组学整合分析</li>
+<li data-en="Transparent benchmarking and external validation of clinical prediction models" data-zh="临床预测模型的透明基准测试与外部队列验证">临床预测模型的透明基准测试与外部队列验证</li>
 </ul>

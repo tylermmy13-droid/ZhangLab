@@ -7,13 +7,11 @@ const newsItems = (await getCollection('news'))
   .filter((item) => !item.data.draft)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
-<!-- ===== 新闻动态列表页 ===== -->
-<BaseLayout title="News | Zhang Lab" description="Latest news and updates from Zhang Lab." bodyClass="home-warm">
+<BaseLayout title="News | Zhang Lab" description="Announcements and updates from Zhang Lab." bodyClass="home-warm">
   <main class="news-archive publication-archive">
     <section class="publication-hero">
       <div class="container publication-hero-inner">
-        <h1 class="publication-title" data-en="News &lt;em&gt;Updates&lt;/em&gt;" data-zh="新闻与动态">News <em>Updates</em></h1>
-        <p class="publication-lede" data-en="Latest announcements from the lab." data-zh="课题组最新公告。">Latest announcements from the lab.</p>
+        <h1 class="publication-title" data-en="News" data-zh="课题组动态">课题组动态</h1>
       </div>
     </section>
 

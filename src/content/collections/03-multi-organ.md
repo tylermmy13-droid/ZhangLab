@@ -1,21 +1,21 @@
 ---
 title: "Cardiovascular multi-organ interactions"
-titleZh: "心血管相关多器官互作的基础与转化研究"
-description: "How the heart and kidneys affect each other in health and disease."
-descriptionZh: "心脏与肾脏在健康与疾病中如何相互影响。"
+titleZh: "心血管多器官互作研究"
+description: "Heart–kidney axis, cardiometabolic homeostasis, and cardio-oncology mechanisms."
+descriptionZh: "心肾轴并发症、心血管代谢稳态与肿瘤心脏病学的临床和基础研究。"
 pubDate: 2026-07-03
-platform: "Research Area"
-platformZh: "研究方向"
-tags: ["Multi-organ", "Cardiometabolic", "Kidney"]
+platform: "Multi-Organ"
+platformZh: "多器官互作"
+tags: ["Multi-organ", "Cardiometabolic", "Kidney", "Cardio-oncology"]
 image: "/assets/cards/art-cells.jpg"
-accentColor: "#788c5d"
+accentColor: "#5a6e54"
 ---
 
-<p data-en="Cardiovascular disease rarely exists in isolation. We study how renal dysfunction, metabolic disorders, and systemic inflammation feed back into cardiac and vascular pathology. The work draws on clinical cohorts, proteomic data, and experimental models to identify organ cross-talk mediators and assess their utility as biomarkers or therapeutic targets." data-zh="心血管疾病很少孤立存在。我们研究肾功能障碍、代谢紊乱和系统性炎症如何反馈影响心脏和血管病理过程。研究结合临床队列、蛋白组学数据与实验模型，识别器官互作介质，并评估其作为生物标志物或治疗靶点的价值。">Cardiovascular disease rarely exists in isolation. We study how renal dysfunction, metabolic disorders, and systemic inflammation feed back into cardiac and vascular pathology. The work draws on clinical cohorts, proteomic data, and experimental models to identify organ cross-talk mediators and assess their utility as biomarkers or therapeutic targets.</p>
+<p data-en="We combine clinical cohorts, circulating proteomics, and genetic animal models to investigate reciprocal signaling between the cardiovascular system and renal, metabolic, and oncologic diseases." data-zh="本研究方向结合临床队列、循环蛋白组学与基因工程动物模型，探讨心血管系统与肾脏疾病、代谢紊乱及肿瘤之间的双向调控机制。">本研究方向结合临床队列、循环蛋白组学与基因工程动物模型，探讨心血管系统与肾脏疾病、代谢紊乱及肿瘤之间的双向调控机制。</p>
 
 <ul>
-<li data-en="&lt;strong&gt;Heart-kidney axis:&lt;/strong&gt; Cardiovascular complications of chronic kidney disease and reciprocal effects" data-zh="&lt;strong&gt;心肾轴：&lt;/strong&gt;慢性肾病的心血管并发症及其双向影响"><strong>Heart-kidney axis:</strong> Cardiovascular complications of chronic kidney disease and reciprocal effects</li>
-<li data-en="&lt;strong&gt;Cardiometabolic disease:&lt;/strong&gt; Intersection of metabolic disorders and cardiovascular pathology" data-zh="&lt;strong&gt;心血管代谢疾病：&lt;/strong&gt;代谢紊乱与心血管病理的交集"><strong>Cardiometabolic disease:</strong> Intersection of metabolic disorders and cardiovascular pathology</li>
-<li data-en="&lt;strong&gt;Systemic interactions:&lt;/strong&gt; Multi-organ network analysis in cardiovascular disease" data-zh="&lt;strong&gt;系统性互作：&lt;/strong&gt;心血管疾病中的多器官网络分析"><strong>Systemic interactions:</strong> Multi-organ network analysis in cardiovascular disease</li>
-<li data-en="&lt;strong&gt;Proteomic biomarkers:&lt;/strong&gt; Identifying circulating mediators of organ cross-talk" data-zh="&lt;strong&gt;蛋白组学生物标志物：&lt;/strong&gt;识别器官互作的循环介质"><strong>Proteomic biomarkers:</strong> Identifying circulating mediators of organ cross-talk</li>
+<li data-en="Heart–kidney axis mechanisms and sudden cardiac death risk in chronic kidney disease" data-zh="慢性肾病心肾轴机制与心源性猝死风险分层">慢性肾病心肾轴机制与心源性猝死风险分层</li>
+<li data-en="Adipose-resident progenitor commitment and cardiometabolic remodeling" data-zh="脂肪前体细胞分化与心血管代谢重构">脂肪前体细胞分化与心血管代谢重构</li>
+<li data-en="Shared epidemiology and intersecting pathways in cardiovascular disease and cancer" data-zh="心血管疾病与肿瘤的共病流行病学及共同干预靶点">心血管疾病与肿瘤的共病流行病学及共同干预靶点</li>
+<li data-en="Proteomic discovery of circulating mediators of organ crosstalk" data-zh="器官互作循环蛋白标志物的筛选与验证">器官互作循环蛋白标志物的筛选与验证</li>
 </ul>

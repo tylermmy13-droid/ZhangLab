@@ -4,19 +4,17 @@ import LangSwitch from '../components/LangSwitch.astro';
 
 const {
   title = 'Zhang Lab',
-  description = 'Zhang Lab at Xinhua Hospital, Shanghai Jiao Tong University School of Medicine.',
+  description = 'Zhang Li and Chen Qishan Research Group, Department of Cardiology, Xinhua Hospital, Shanghai Jiao Tong University School of Medicine.',
   bodyClass = ''
 } = Astro.props;
 ---
-<!-- ===== 全局页面布局 ===== -->
-<!-- 包含 SEO head、导航栏、语言切换、页脚、JS -->
 <!doctype html>
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#f7f6f2" />
+    <meta name="theme-color" content="#f7f5f0" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -31,8 +29,7 @@ const {
     <script is:inline src="/assets/js/i18n.js" defer></script>
   </head>
   <body class={bodyClass}>
-    <!-- Skip-to-content for keyboard accessibility -->
-    <a class="skip-link" href="#main-content" data-en="Skip to main content" data-zh="跳至主要内容">Skip to main content</a>
+    <a class="skip-link" href="#main-content" data-en="Skip to main content" data-zh="跳至主要内容">跳至主要内容</a>
 
     <header class="site-header" data-scroll-header>
       <div class="header-inner">
@@ -41,13 +38,12 @@ const {
           <span class="brand-text">Zhang Lab</span>
         </a>
         <nav class="nav" id="site-navigation" aria-label="Main navigation">
-          <a href="/" data-route="home" data-en="Home" data-zh="首页">Home</a>
-          <a href="/about/" data-route="about" data-en="About" data-zh="关于">About</a>
-          <a href="/news/" data-route="news" data-en="News" data-zh="动态">News</a>
-          <a href="/collections/" data-route="collections" data-en="Research" data-zh="研究方向">Research</a>
-          <a href="/our-team/" data-route="our-team" data-en="Team" data-zh="团队">Team</a>
-          <a href="/publications/" data-route="publications" data-en="Publications" data-zh="论文">Publications</a>
-          <a href="/contact/" data-route="contact" data-en="Contact" data-zh="联系我们">Contact</a>
+          <a href="/" data-route="home" data-en="Home" data-zh="首页">首页</a>
+          <a href="/collections/" data-route="collections" data-en="Research" data-zh="研究方向">研究方向</a>
+          <a href="/publications/" data-route="publications" data-en="Publications" data-zh="论文发表">论文发表</a>
+          <a href="/our-team/" data-route="our-team" data-en="Team" data-zh="团队成员">团队成员</a>
+          <a href="/news/" data-route="news" data-en="News" data-zh="动态">动态</a>
+          <a href="/contact/" data-route="contact" data-en="Contact" data-zh="联系我们">联系我们</a>
         </nav>
         <div class="header-actions">
           <LangSwitch />
@@ -68,21 +64,20 @@ const {
       <div class="container footer-grid">
         <div>
           <a class="brand" href="/" aria-label="Zhang Lab">Zhang Lab</a>
-          <p data-en="The Zhang Li and Chen Qishan Research Group at Xinhua Hospital." data-zh="上海交通大学医学院附属新华医院张力/陈齐山课题组">The Zhang Li and Chen Qishan Research Group at Xinhua Hospital.</p>
+          <p data-en="Zhang Li &amp; Chen Qishan Research Group, Department of Cardiology, Xinhua Hospital" data-zh="上海交通大学医学院附属新华医院心血管内科 · 张力/陈齐山课题组">上海交通大学医学院附属新华医院心血管内科 · 张力/陈齐山课题组</p>
         </div>
         <address>
-          <p data-en="1665 Kongjiang Road, Yangpu District, Shanghai 200092, China" data-zh="上海市杨浦区控江路1665号，邮编200092">1665 Kongjiang Road, Yangpu District, Shanghai 200092, China</p>
-          <p><a href="/contact/" data-en="Contact" data-zh="联系我们">Contact</a></p>
+          <p data-en="1665 Kongjiang Road, Yangpu District, Shanghai 200092, China" data-zh="上海市杨浦区控江路1665号，邮编200092">上海市杨浦区控江路1665号，邮编200092</p>
+          <p><a href="/contact/" data-en="Contact &amp; Inquiries" data-zh="联系方式">联系方式</a></p>
         </address>
       </div>
       <div class="container footer-bottom">
         <span>© 2026 Zhang Lab</span>
-        <span data-en="Xinhua Hospital Affiliated to Shanghai Jiao Tong University School of Medicine" data-zh="上海交通大学医学院附属新华医院">Xinhua Hospital Affiliated to Shanghai Jiao Tong University School of Medicine</span>
+        <span data-en="Xinhua Hospital Affiliated to Shanghai Jiao Tong University School of Medicine" data-zh="上海交通大学医学院附属新华医院">上海交通大学医学院附属新华医院</span>
       </div>
     </footer>
 
     <script>
-      /* ---- Active nav item based on path segment ---- */
       const segs = window.location.pathname.split('/').filter(Boolean);
       const pageSeg = segs[0] === 'ZhangLab'
         ? (segs[1] || 'home')
@@ -94,13 +89,11 @@ const {
         }
       });
 
-      /* ---- Hairline under the header once the page scrolls ---- */
       const header = document.querySelector<HTMLElement>('[data-scroll-header]');
       const updateHeader = () => header?.classList.toggle('is-scrolled', window.scrollY > 8);
       updateHeader();
       window.addEventListener('scroll', updateHeader, { passive: true });
 
-      /* ---- Mobile navigation ---- */
       const menuButton = document.querySelector<HTMLButtonElement>('.nav-toggle');
       const setMenu = (open: boolean) => {
         header?.setAttribute('data-open', String(open));

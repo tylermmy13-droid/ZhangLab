@@ -1,9 +1,13 @@
 ---
 const { item } = Astro.props;
 const pubDate = item.data.pubDate.toISOString().split('T')[0];
+const year = String(item.data.pubDate.getUTCFullYear());
 const paperUrl = item.data.paperSite ? `/publications/${item.id}/` : item.data.paperUrl;
 const Tag = paperUrl ? 'a' : 'article';
-const attrs: Record<string, any> = { class: 'card publication-card' };
+const attrs: Record<string, any> = {
+  class: 'card publication-card',
+  'data-year': year,
+};
 if (paperUrl) {
   attrs.href = paperUrl;
   if (!item.data.paperSite) {
@@ -11,8 +15,11 @@ if (paperUrl) {
     attrs.rel = 'noreferrer';
   }
 }
+const authors = item.data.authors || [];
+const authorSummary = authors.length > 5
+  ? `${authors.slice(0, 3).join(', ')}, ..., ${authors[authors.length - 1]}`
+  : authors.join(', ');
 ---
-<!-- ===== 论文卡片组件（样式见 global.css 的 .card） ===== -->
 <Tag {...attrs}>
   <span class="card-media">
     <img class="card-image" src={item.data.image} alt={item.data.title} loading="lazy" />
@@ -20,7 +27,10 @@ if (paperUrl) {
   <div class="publication-card-body">
     <span class="tag-pill">{pubDate}</span>
     <h3 class="publication-card-title">{item.data.title}</h3>
+    {authorSummary && <p class="card-authors">{authorSummary}</p>}
     <p>{item.data.description}</p>
-    <span class="card-meta">{item.data.venue}</span>
+    <div class="card-meta-row">
+      <span class="card-meta">{item.data.venue}</span>
+    </div>
   </div>
 </Tag>

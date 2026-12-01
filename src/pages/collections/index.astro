@@ -6,14 +6,11 @@ const collectionItems = (await getCollection('collections'))
   .filter((item) => !item.data.draft)
   .sort((a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf());
 ---
-
-<!-- ===== 研究方向：编号列表，每项一行 ===== -->
 <BaseLayout title="Research Areas | Zhang Lab" description="Five research areas in cardiovascular medicine." bodyClass="home-warm">
   <main class="collection-archive">
     <section class="collection-hero">
       <div class="container collection-hero-inner">
-        <h1 class="collection-title" data-en="Research <em>Areas</em>" data-zh="研究<em>方向</em>">Research <em>Areas</em></h1>
-        <p class="collection-lede" data-en="The questions we work on in cardiovascular medicine." data-zh="我们关注的心血管医学问题。">The questions we work on in cardiovascular medicine.</p>
+        <h1 class="collection-title" data-en="Research Areas" data-zh="研究方向">研究方向</h1>
       </div>
     </section>
 
@@ -24,14 +21,13 @@ const collectionItems = (await getCollection('collections'))
             const num = String(index + 1).padStart(2, '0');
             return (
               <a class="direction-card" href={`/collections/${item.id}/`}>
-                <span class="direction-card-number" aria-hidden="true">{num}</span>
-                <div class="direction-card-body">
-                  <span class="label" data-en={item.data.platform} data-zh={item.data.platformZh}>{item.data.platform}</span>
-                  <h2 class="direction-card-title" data-en={item.data.title} data-zh={item.data.titleZh}>{item.data.title}</h2>
-                  <p class="direction-card-desc" data-en={item.data.description} data-zh={item.data.descriptionZh}>{item.data.description}</p>
-                </div>
                 <div class="direction-card-media">
                   <img src={item.data.image} alt={item.data.titleZh} loading="lazy" />
+                </div>
+                <div class="direction-card-body">
+                  <span class="label">{num} · <span data-en={item.data.platform} data-zh={item.data.platformZh}>{item.data.platformZh}</span></span>
+                  <h2 class="direction-card-title" data-en={item.data.title} data-zh={item.data.titleZh}>{item.data.titleZh}</h2>
+                  <p class="direction-card-desc" data-en={item.data.description} data-zh={item.data.descriptionZh}>{item.data.descriptionZh}</p>
                 </div>
               </a>
             );
@@ -43,7 +39,7 @@ const collectionItems = (await getCollection('collections'))
 </BaseLayout>
 
 <style>
-  .directions-section { padding-top: 0; padding-bottom: 112px; }
+  .directions-section { padding-top: 36px; padding-bottom: 96px; }
   .directions-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
   .direction-card {
     display: flex;
@@ -53,33 +49,36 @@ const collectionItems = (await getCollection('collections'))
     border: 1px solid var(--rule-soft);
     border-radius: var(--radius);
     background: var(--surface);
-    box-shadow: var(--shadow-paper);
+    box-shadow: var(--md-sys-elevation-1);
+    transition: transform var(--md-motion-standard), box-shadow var(--md-motion-standard), border-color var(--md-motion-standard);
   }
-  .direction-card-number { display: none; }
-  .direction-card-media { order: -1; overflow: hidden; }
-  .direction-card-media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 500ms ease; }
+  .direction-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--rule);
+    box-shadow: var(--md-sys-elevation-2);
+  }
+  .direction-card-media { overflow: hidden; background: var(--paper-deep); }
+  .direction-card-media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform var(--md-motion-emphasized); }
   .direction-card:hover .direction-card-media img { transform: scale(1.025); }
-  .direction-card-body { display: flex; flex-direction: column; flex: 1; padding: 28px 30px 32px; }
+  .direction-card-body { display: flex; flex-direction: column; flex: 1; padding: 24px 26px 28px; }
   .direction-card-title {
-    margin: 0 0 12px;
+    margin: 0 0 10px;
     font-family: var(--font-title);
     font-size: var(--fs-h3);
-    font-weight: var(--w-title);
+    font-weight: 700;
     line-height: var(--lh-snug);
     letter-spacing: var(--ls-sub);
     text-wrap: pretty;
-    transition: color 180ms ease;
+    transition: color var(--md-motion-standard);
   }
   .direction-card:hover .direction-card-title { color: var(--accent); }
-  .direction-card-desc { margin: 0; color: var(--muted); font-size: var(--fs-body); line-height: 1.7; }
-  .direction-card:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); }
-  .direction-card:last-child .direction-card-media { order: 0; }
+  .direction-card-desc { margin: 0; color: var(--muted); font-size: var(--fs-body); line-height: 1.68; }
+  .direction-card:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); }
   .direction-card:last-child .direction-card-media img { height: 100%; aspect-ratio: auto; }
   @media (max-width: 700px) {
     .directions-list { grid-template-columns: 1fr; gap: 18px; }
     .direction-card:last-child { display: flex; }
-    .direction-card:last-child .direction-card-media { order: -1; }
     .direction-card:last-child .direction-card-media img { height: auto; aspect-ratio: 16 / 9; }
-    .direction-card-body { padding: 24px; }
+    .direction-card-body { padding: 20px; }
   }
 </style>

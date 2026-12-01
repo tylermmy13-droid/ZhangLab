@@ -9,26 +9,21 @@ const levels = [1, 2, 3, 4] as const;
 const levelConfig: Record<number, { label: string; labelZh: string }> = {
   1: { label: 'Principal Investigator', labelZh: '课题组负责人' },
   2: { label: 'Senior Faculty', labelZh: '高级职称' },
-  3: { label: 'Attending Physicians and Research Staff', labelZh: '主治医师及科研人员' },
-  4: { label: 'Residents', labelZh: '住院医师' },
+  3: { label: 'Attending Physicians & Research Staff', labelZh: '主治医师及科研人员' },
+  4: { label: 'Residents & Assistants', labelZh: '住院医师及科研助理' },
 };
 
-// Student groups in display order
 const studentGroups: Array<{ type: keyof typeof studentTypeConfig }> = [
   { type: 'phd' },
   { type: 'academic-master' },
   { type: 'professional-master' },
 ];
-
 ---
-<!-- ===== 团队成员列表页 ===== -->
-<!-- 分层次展示 PI、高级职称、主治医师、住院医师及在培学生 -->
-<BaseLayout title="Team | Zhang Lab" description="Meet the Zhang Lab team." bodyClass="home-warm">
+<BaseLayout title="Team | Zhang Lab" description="Members of Zhang Lab at Xinhua Hospital." bodyClass="home-warm">
   <main class="publication-archive">
     <section class="publication-hero">
       <div class="container publication-hero-inner">
-        <h1 class="publication-title" data-en="Our &lt;em&gt;Team&lt;/em&gt;" data-zh="团队成员">Our <em>Team</em></h1>
-        <p class="publication-lede" data-en="The clinicians, researchers, and trainees in the lab." data-zh="课题组的临床医生、研究人员与在培学生。">The clinicians, researchers, and trainees in the lab.</p>
+        <h1 class="publication-title" data-en="Team" data-zh="团队成员">团队成员</h1>
       </div>
     </section>
 
@@ -53,7 +48,7 @@ const studentGroups: Array<{ type: keyof typeof studentTypeConfig }> = [
                       <div class="member-card-info">
                         <p class="member-card-name">{member.nameZh}</p>
                         <p class="member-card-name-en">{member.name.split('/')[1]?.trim()}</p>
-                        <span class="member-card-role" data-en={member.role} data-zh={member.roleZh}>{member.role}</span>
+                        <span class="member-card-role" data-en={member.role} data-zh={member.roleZh}>{member.roleZh}</span>
                       </div>
                     </a>
                   ))}
@@ -65,7 +60,6 @@ const studentGroups: Array<{ type: keyof typeof studentTypeConfig }> = [
       </div>
     </section>
 
-    <!-- ===== 在培学生 ===== -->
     <section class="section students-section">
       <div class="container">
         <h2 class="students-section-title" data-en="Current Students" data-zh="在培学生">在培学生</h2>
@@ -92,28 +86,26 @@ const studentGroups: Array<{ type: keyof typeof studentTypeConfig }> = [
 </BaseLayout>
 
 <style>
-  /* The level headings carry their own rules, so the title needs none. */
   .publication-hero-inner { padding-bottom: 0; border-bottom: 0; }
-  .team-section { padding-top: 48px; }
+  .team-section { padding-top: 36px; }
 
-  /* The two group leaders sit side by side; the other levels run full width below. */
   .team-tree {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 64px 48px;
-    padding-bottom: 24px;
+    gap: 56px 48px;
+    padding-bottom: 16px;
   }
   .team-level { grid-column: 1 / -1; }
   .team-level[data-level="1"],
   .team-level[data-level="2"] { grid-column: auto; }
 
   .level-label {
-    margin: 0 0 28px;
+    margin: 0 0 24px;
     padding-top: 14px;
     border-top: 1px solid var(--ink);
     font-family: var(--font-title);
-    font-size: var(--fs-h3);
-    font-weight: var(--w-title);
+    font-size: calc(var(--fs-h3) + 1px);
+    font-weight: 700;
     line-height: var(--lh-snug);
     letter-spacing: var(--ls-sub);
   }
@@ -121,7 +113,7 @@ const studentGroups: Array<{ type: keyof typeof studentTypeConfig }> = [
   .level-cards {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 44px 32px;
+    gap: 36px 28px;
   }
 
   .member-card { display: block; min-width: 0; color: inherit; }
@@ -139,31 +131,32 @@ const studentGroups: Array<{ type: keyof typeof studentTypeConfig }> = [
     display: grid;
     place-items: center;
     height: 100%;
-    color: #8b968e;
+    color: var(--faint);
     font-family: var(--font-title);
-    font-size: clamp(36px, 4vw, 56px);
+    font-size: clamp(32px, 3.6vw, 48px);
   }
 
-  .member-card-info { padding-top: 16px; }
+  .member-card-info { padding-top: 14px; }
 
   .member-card-name {
     margin: 0;
     font-family: var(--font-title);
-    font-size: var(--fs-h4);
-    font-weight: var(--w-title);
+    font-size: calc(var(--fs-h4) + 2px);
+    font-weight: 700;
     line-height: var(--lh-snug);
     text-decoration: underline;
     text-decoration-color: transparent;
     text-decoration-thickness: 1px;
     text-underline-offset: 5px;
-    transition: text-decoration-color 180ms ease;
+    transition: text-decoration-color var(--md-motion-standard), color var(--md-motion-standard);
   }
-  .member-card:hover .member-card-name { text-decoration-color: currentColor; }
+  .member-card:hover .member-card-name { color: var(--accent); text-decoration-color: currentColor; }
 
   .member-card-name-en {
     margin: 2px 0 0;
     color: var(--muted);
-    font-size: var(--fs-small);
+    font-size: calc(var(--fs-small) + 1px);
+    font-weight: 700;
   }
 
   .member-card-role {
@@ -177,81 +170,65 @@ const studentGroups: Array<{ type: keyof typeof studentTypeConfig }> = [
     white-space: pre-line;
   }
 
-  /* Leaders: photo on the left, name and full titles on the right. */
   .team-level[data-level="1"] .level-cards,
   .team-level[data-level="2"] .level-cards { grid-template-columns: 1fr; }
   .team-level[data-level="1"] .member-card,
   .team-level[data-level="2"] .member-card {
     display: grid;
-    grid-template-columns: 250px minmax(0, 1fr);
-    gap: 32px;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 28px;
     align-items: start;
   }
   .team-level[data-level="1"] .member-card-info,
   .team-level[data-level="2"] .member-card-info { padding-top: 0; }
   .team-level[data-level="1"] .member-card-name,
-  .team-level[data-level="2"] .member-card-name { font-size: var(--fs-h3);
-  font-weight: var(--w-title);
-}
+  .team-level[data-level="2"] .member-card-name { font-size: calc(var(--fs-h3) + 4px); font-weight: 700; }
+  .team-level[data-level="1"] .member-card-name-en,
+  .team-level[data-level="2"] .member-card-name-en { font-size: calc(var(--fs-small) + 2px); }
   .team-level[data-level="1"] .member-card-role,
   .team-level[data-level="2"] .member-card-role {
-    margin-top: 14px;
-    padding-top: 14px;
+    margin-top: 12px;
+    padding-top: 12px;
     font-size: var(--fs-small);
-    line-height: 1.45;
+    line-height: 1.48;
   }
 
-  /* ===== Students ===== */
   .students-section { padding-top: 8px; }
-
   .students-section-title {
     margin: 0 0 8px;
-    padding-top: 18px;
+    padding-top: 16px;
     border-top: 1px solid var(--ink);
     font-family: var(--font-title);
-    font-size: var(--fs-h3);
-    font-weight: var(--w-title);
+    font-size: calc(var(--fs-h3) + 1px);
+    font-weight: 700;
     letter-spacing: var(--ls-sub);
   }
-
-  .student-group { margin-top: 36px; }
-
+  .student-group { margin-top: 32px; }
   .student-group-label {
     margin: 0 0 6px;
     padding-bottom: 10px;
     border-bottom: 1px solid var(--rule);
     font-family: var(--font-title);
-    font-size: var(--fs-h4);
-    font-weight: var(--w-title);
+    font-size: calc(var(--fs-h4) + 1px);
+    font-weight: 700;
     line-height: var(--lh-snug);
   }
-
   .student-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0 32px;
+    gap: 0 28px;
   }
 
   @media (max-width: 1000px) {
     .level-cards, .student-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
   @media (max-width: 860px) {
-    .team-tree { grid-template-columns: 1fr; gap: 48px; }
+    .team-tree { grid-template-columns: 1fr; gap: 44px; }
   }
   @media (max-width: 640px) {
-    .level-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 16px; }
-    .member-card-name { font-size: var(--fs-h4);
-  font-weight: var(--w-title);
-}
-    .member-card-role { font-size: var(--fs-small); }
+    .level-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
     .team-level[data-level="1"] .member-card,
-    .team-level[data-level="2"] .member-card { grid-template-columns: 130px minmax(0, 1fr); gap: 18px; }
-    .team-level[data-level="1"] .member-card-name,
-    .team-level[data-level="2"] .member-card-name { font-size: var(--fs-h3);
-  font-weight: var(--w-title);
-}
-    .team-level[data-level="1"] .member-card-role,
-    .team-level[data-level="2"] .member-card-role { font-size: var(--fs-small); }
+    .team-level[data-level="2"] .member-card { grid-template-columns: 124px minmax(0, 1fr); gap: 16px; }
     .student-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
   }
 </style>

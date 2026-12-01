@@ -1,21 +1,21 @@
 ---
 title: "Myocardial infarction, ventricular remodeling, and heart failure"
-titleZh: "心肌梗死、心室重构和心力衰竭的病理机制及转化研究"
-description: "Why some injured hearts recover, while others progress to failure."
-descriptionZh: "为何部分受损心脏能恢复，而另一部分进展为心力衰竭。"
+titleZh: "心肌梗死、心室重构与心力衰竭"
+description: "Mitochondrial oxidative stress, cardiomyocyte survival, cardiac fibrosis, and post-infarction repair."
+descriptionZh: "心肌梗死后的线粒体氧化应激、心肌细胞存活、心脏纤维化及修复干预。"
 pubDate: 2026-07-02
-platform: "Research Area"
-platformZh: "研究方向"
-tags: ["Heart Failure", "Cardiomyopathy", "Mitochondria"]
+platform: "Cardiac Repair"
+platformZh: "心肌修复"
+tags: ["Heart Failure", "Myocardial Infarction", "Mitochondria"]
 image: "/assets/cards/art-fluid.jpg"
-accentColor: "#d97757"
+accentColor: "#b85a3a"
 ---
 
-<p data-en="We examine how cardiac injury initiates pathological remodeling and why some hearts recover while others progress to failure. A major focus is mitochondrial biology—how reactive oxygen species production, mitochondrial dynamics, and cardiomyocyte death interact to determine post-injury outcomes. We also ask how cardiac fibroblasts and the extracellular matrix contribute to remodeling." data-zh="我们考察心脏损伤如何启动病理性重构，以及为何部分心脏恢复而其他心脏进展为心力衰竭。重点是线粒体生物学：活性氧生成、线粒体动力学和心肌细胞死亡如何共同决定损伤后结局。我们也研究心脏成纤维细胞和细胞外基质对重构的作用。">We examine how cardiac injury initiates pathological remodeling and why some hearts recover while others progress to failure. A major focus is mitochondrial biology—how reactive oxygen species production, mitochondrial dynamics, and cardiomyocyte death interact to determine post-injury outcomes. We also ask how cardiac fibroblasts and the extracellular matrix contribute to remodeling.</p>
+<p data-en="We study the cellular and molecular mechanisms that drive myocardial injury, adverse ventricular remodeling, and cardiac fibrosis following infarction or transplantation." data-zh="本研究方向围绕心肌梗死及移植后心脏损伤，解析心肌细胞死亡、不良心室重构与心脏纤维化的细胞和分子机制，探索可转化的干预策略。">本研究方向围绕心肌梗死及移植后心脏损伤，解析心肌细胞死亡、不良心室重构与心脏纤维化的细胞和分子机制，探索可转化的干预策略。</p>
 
 <ul>
-<li data-en="&lt;strong&gt;Mitochondrial superoxide and cardiomyocyte apoptosis:&lt;/strong&gt; Nrf3-mediated mitochondrial dysfunction in cardiac injury" data-zh="&lt;strong&gt;线粒体超氧与心肌细胞凋亡：&lt;/strong&gt;Nrf3介导的心脏损伤中线粒体功能障碍"><strong>Mitochondrial superoxide and cardiomyocyte apoptosis:</strong> Nrf3-mediated mitochondrial dysfunction in cardiac injury</li>
-<li data-en="&lt;strong&gt;Ventricular remodeling:&lt;/strong&gt; Cellular mechanisms of pathological remodeling after infarction" data-zh="&lt;strong&gt;心室重构：&lt;/strong&gt;梗死后病理性重构的细胞机制"><strong>Ventricular remodeling:</strong> Cellular mechanisms of pathological remodeling after infarction</li>
-<li data-en="&lt;strong&gt;Cardiac repair:&lt;/strong&gt; Strategies to promote cardiomyocyte survival and limit adverse remodeling" data-zh="&lt;strong&gt;心脏修复：&lt;/strong&gt;促进心肌细胞存活并限制不良重构的策略"><strong>Cardiac repair:</strong> Strategies to promote cardiomyocyte survival and limit adverse remodeling</li>
-<li data-en="&lt;strong&gt;Fibroblast activation:&lt;/strong&gt; The Fap–BNP axis and matrix remodeling after myocardial infarction" data-zh="&lt;strong&gt;成纤维细胞活化：&lt;/strong&gt;心肌梗死后的Fap–BNP轴与基质重构"><strong>Fibroblast activation:</strong> The Fap–BNP axis and matrix remodeling after myocardial infarction</li>
+<li data-en="Nrf3-mediated mitochondrial superoxide regulation and cardiomyocyte apoptosis" data-zh="Nrf3介导的线粒体活性氧调控与心肌细胞凋亡">Nrf3介导的线粒体活性氧调控与心肌细胞凋亡</li>
+<li data-en="Fap–BNP signaling and extracellular matrix remodeling after myocardial infarction" data-zh="心肌梗死后Fap–BNP通路与细胞外基质重构">心肌梗死后Fap–BNP通路与细胞外基质重构</li>
+<li data-en="Circulating CD34+ fibroblast progenitors in cardiac allograft fibrosis" data-zh="循环CD34+成纤维前体细胞与移植心脏纤维化">循环CD34+成纤维前体细胞与移植心脏纤维化</li>
+<li data-en="Pharmacological and genetic strategies to preserve post-injury cardiac function" data-zh="改善心肌损伤后心功能的药物与基因干预策略">改善心肌损伤后心功能的药物与基因干预策略</li>
 </ul>

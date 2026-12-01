@@ -1,21 +1,21 @@
 ---
-title: "Wearable devices and proactive cardiovascular health"
-titleZh: "主动健康可穿戴设备医工交叉研究"
-description: "Sensors and methods for continuous cardiovascular monitoring."
-descriptionZh: "用于心血管连续监测的传感器与方法。"
+title: "Wearable and contactless cardiovascular monitoring"
+titleZh: "可穿戴与无感心血管监测"
+description: "Wearable sensors, biomedical millimeter-wave radar, and longitudinal physiological monitoring."
+descriptionZh: "面向院外长期心血管监测的可穿戴传感与生物医学毫米波雷达医工交叉研究。"
 pubDate: 2026-07-04
-platform: "Research Area"
-platformZh: "研究方向"
-tags: ["Wearables", "Digital Health", "Signal Processing"]
+platform: "Med-Eng"
+platformZh: "医工交叉"
+tags: ["Wearables", "Biomedical Radar", "Signal Processing"]
 image: "/assets/cards/art-glass.jpg"
-accentColor: "#b0a07a"
+accentColor: "#8c7a5b"
 ---
 
-<p data-en="We build and test wearable device systems for long-term cardiovascular monitoring outside the clinic. The work spans sensor hardware, physiological signal processing, and methods for integrating continuous data with clinical records. The goal is to understand whether real-world physiological trajectories can improve risk detection and inform preventive care." data-zh="我们构建并测试用于院外长期心血管监测的可穿戴设备系统。研究涵盖传感器硬件、生理信号处理，以及将连续数据与临床记录整合的方法。目标是理解真实世界生理轨迹是否能够改善风险识别并为预防性照护提供信息。">We build and test wearable device systems for long-term cardiovascular monitoring outside the clinic. The work spans sensor hardware, physiological signal processing, and methods for integrating continuous data with clinical records. The goal is to understand whether real-world physiological trajectories can improve risk detection and inform preventive care.</p>
+<p data-en="In collaboration with biomedical engineering teams at Shanghai Jiao Tong University, we develop and validate wearable and contactless radar-based systems for continuous cardiovascular monitoring." data-zh="本研究方向与上海交通大学工科团队深度合作，开展可穿戴传感及非接触式生物医学毫米波雷达系统的研发与临床验证，探索院外长期心血管监测路径。">本研究方向与上海交通大学工科团队深度合作，开展可穿戴传感及非接触式生物医学毫米波雷达系统的研发与临床验证，探索院外长期心血管监测路径。</p>
 
 <ul>
-<li data-en="&lt;strong&gt;Continuous monitoring:&lt;/strong&gt; Non-invasive wearable technologies for cardiac and vascular signal acquisition" data-zh="&lt;strong&gt;连续监测：&lt;/strong&gt;用于心脏和血管信号采集的非侵入性可穿戴技术"><strong>Continuous monitoring:</strong> Non-invasive wearable technologies for cardiac and vascular signal acquisition</li>
-<li data-en="&lt;strong&gt;Signal processing:&lt;/strong&gt; Methods for multi-modal physiological data analysis" data-zh="&lt;strong&gt;信号处理：&lt;/strong&gt;多模态生理数据分析方法"><strong>Signal processing:</strong> Methods for multi-modal physiological data analysis</li>
-<li data-en="&lt;strong&gt;Data integration:&lt;/strong&gt; Linking wearable data with clinical phenotypes and outcomes" data-zh="&lt;strong&gt;数据整合：&lt;/strong&gt;连接可穿戴数据、临床表型和结局"><strong>Data integration:</strong> Linking wearable data with clinical phenotypes and outcomes</li>
-<li data-en="&lt;strong&gt;Validation studies:&lt;/strong&gt; Assessing device performance and clinical utility in real-world settings" data-zh="&lt;strong&gt;验证研究：&lt;/strong&gt;评估真实世界场景中的设备性能和临床效用"><strong>Validation studies:</strong> Assessing device performance and clinical utility in real-world settings</li>
+<li data-en="Millimeter-wave radar sensing of mechanical cardiac waveforms and rhythm abnormalities" data-zh="毫米波雷达无感监测心脏机械波形与心律异常">毫米波雷达无感监测心脏机械波形与心律异常</li>
+<li data-en="Non-invasive wearable sensors for ambulatory cardiac and vascular signal acquisition" data-zh="非侵入式可穿戴心血管生理信号采集技术">非侵入式可穿戴心血管生理信号采集技术</li>
+<li data-en="Multimodal signal processing and alignment with clinical ECG and echocardiography" data-zh="多模态生理信号处理及与心电图、超声心动图的临床对照验证">多模态生理信号处理及与心电图、超声心动图的临床对照验证</li>
+<li data-en="Longitudinal home and sleep monitoring for cardiovascular risk screening" data-zh="居家与睡眠场景下的心血管长期趋势监测与风险筛查">居家与睡眠场景下的心血管长期趋势监测与风险筛查</li>
 </ul>

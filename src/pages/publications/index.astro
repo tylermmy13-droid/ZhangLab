@@ -6,21 +6,50 @@ import PublicationCard from '../../components/PublicationCard.astro';
 const publications = (await getCollection('publications'))
   .filter((item) => !item.data.draft)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const years = Array.from(new Set(publications.map((item) => String(item.data.pubDate.getUTCFullYear())))).sort((a, b) => Number(b) - Number(a));
 ---
-<!-- ===== 论文列表页 ===== -->
-<BaseLayout title="Publications | Zhang Lab" description="Our published academic work." bodyClass="home-warm">
+<BaseLayout title="Publications | Zhang Lab" description="Published academic articles from Zhang Lab." bodyClass="home-warm">
   <main class="publication-archive">
     <section class="publication-hero">
       <div class="container publication-hero-inner">
-        <h1 class="publication-title" data-en="Lab &lt;em&gt;Publications&lt;/em&gt;" data-zh="论文发表">Lab <em>Publications</em></h1>
-        <p class="publication-lede" data-en="Selected papers from the lab." data-zh="课题组代表性论文。">Selected papers from the lab.</p>
+        <h1 class="publication-title" data-en="Publications" data-zh="论文发表">论文发表</h1>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="card-grid">{publications.map((item) => <PublicationCard item={item} />)}</div>
+        <div class="filter-bar" role="toolbar" aria-label="Filter publications by year">
+          <button class="filter-chip is-active" type="button" data-filter-year="all" data-en="All" data-zh="全部">全部</button>
+          {years.map((yr) => (
+            <button class="filter-chip" type="button" data-filter-year={yr}>{yr}</button>
+          ))}
+          <span class="filter-count" id="pubFilterCount">{publications.length}</span>
+        </div>
+        <div class="card-grid" id="pubCardGrid">
+          {publications.map((item) => <PublicationCard item={item} />)}
+        </div>
       </div>
     </section>
   </main>
+
+  <script>
+    const buttons = document.querySelectorAll<HTMLButtonElement>('[data-filter-year]');
+    const cards = document.querySelectorAll<HTMLElement>('#pubCardGrid .publication-card');
+    const countEl = document.getElementById('pubFilterCount');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const year = btn.dataset.filterYear || 'all';
+        buttons.forEach((b) => b.classList.toggle('is-active', b === btn));
+        let visible = 0;
+        cards.forEach((card) => {
+          const match = year === 'all' || card.dataset.year === year;
+          card.style.display = match ? '' : 'none';
+          if (match) visible += 1;
+        });
+        if (countEl) countEl.textContent = String(visible);
+      });
+    });
+  </script>
 </BaseLayout>
