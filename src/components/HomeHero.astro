@@ -32,6 +32,16 @@
     letter-spacing: var(--ls-title);
     white-space: nowrap;
   }
+  .home-hero-title::after {
+    content: "";
+    display: block;
+    width: 1.5em;
+    height: 0.065em;
+    margin-top: 0.32em;
+    background: currentColor;
+  }
+  .home-hero-title:lang(en) { line-height: 1.24; }
+  .home-hero-title:lang(zh) { transform: translateY(-0.18em); }
   @media (max-width: 600px) {
     .home-hero-title { font-size: clamp(16px, 5vw, 30px); }
   }
