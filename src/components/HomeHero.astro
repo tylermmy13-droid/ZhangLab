@@ -1,32 +1,7 @@
-<!-- Official editorial hero: immediate above-the-fold layout without scroll-jacking -->
 <section class="home-hero">
   <div class="container home-hero-grid">
     <div class="home-hero-content">
-      <h1 class="home-hero-title" data-en="Frontier research grounded in clinical questions" data-zh="立足临床的前沿研究">立足临床的前沿研究</h1>
-    </div>
-
-    <div class="home-hero-visual">
-      <figure class="home-hero-media">
-        <svg viewBox="0 0 520 540" role="img" aria-label="Typographic anatomical heart" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <clipPath id="heart-type-clip"><path d="M249 179 C210 128 136 130 96 184 C38 258 98 344 162 405 C211 452 280 505 318 515 C349 489 376 439 406 378 C450 290 446 225 399 186 C372 163 339 160 315 178 L305 134 C306 105 337 92 367 111 L390 132 L410 111 C371 60 310 48 271 83 C248 103 244 139 249 179 Z M188 155 L172 75 L193 68 L222 151 Z M124 165 L100 112 L123 100 L155 153 Z"/></clipPath>
-          </defs>
-          <g clip-path="url(#heart-type-clip)" fill="currentColor" font-family="Baskerville, Garamond, 'Times New Roman', serif">
-            {Array.from({length: 49}, (_, i) => {
-              const y = 45 + i * 10;
-              const bend = 25 + 34 * Math.sin(i * .19);
-              return <g opacity={0.50 + 0.36 * Math.pow(Math.sin(i * .31), 2)}>
-                <path id={`heart-type-row-${i}`} d={`M 35 ${y+35} C 135 ${y-85}, 197 ${y-bend}, 260 ${y} S 386 ${y+85}, 485 ${y-24}`} fill="none"/>
-                <text font-size="10.8" letter-spacing=".35"><textPath href={`#heart-type-row-${i}`}>{(['CARDIOVASCULAR', 'FLOW', 'LIFE', 'ZHANG LAB', 'MICROCIRCULATION'][i % 5] + ' · ').repeat(12)}</textPath></text>
-              </g>;
-            })}
-            {Array.from({length: 15}, (_, i) => <g opacity=".23">
-              <path id={`heart-type-fold-${i}`} d={`M ${105+i*20} 45 C ${50+i*21} 190, ${325-i*5} 260, ${215+i*12} 520`} fill="none"/>
-              <text font-size="9.5"><textPath href={`#heart-type-fold-${i}`}>{'FLOW · LIFE · '.repeat(13)}</textPath></text>
-            </g>)}
-          </g>
-        </svg>
-      </figure>
+      <h1 class="home-hero-title" data-en="Frontier research&lt;br&gt;grounded in clinical questions" data-zh="立足临床的前沿研究">立足临床的前沿研究</h1>
     </div>
   </div>
 </section>
@@ -34,39 +9,30 @@
 <style>
   .home-hero {
     background: var(--paper);
-    padding: clamp(44px, 6vw, 84px) 0 clamp(56px, 7vw, 96px);
+    min-height: calc(100svh - var(--header-h));
+    display: grid;
+    align-items: center;
+    padding: clamp(44px, 6vw, 84px) 0;
+    box-sizing: border-box;
   }
   .home-hero-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 0.98fr) minmax(320px, 1.02fr);
-    gap: clamp(36px, 5vw, 72px);
-    align-items: center;
+    display: flex;
+    justify-content: center;
   }
   .home-hero-content {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
     min-width: 0;
+    text-align: left;
   }
   .home-hero-title {
-    max-width: 720px;
     margin: 0;
     font-family: var(--font-title);
-    font-size: clamp(44px, 4.4vw, 68px);
+    font-size: clamp(24px, 4.4vw, 68px);
     font-weight: 700;
     line-height: var(--lh-tight);
     letter-spacing: var(--ls-title);
-    text-wrap: balance;
+    white-space: nowrap;
   }
-
-  .home-hero-visual {
-    position: relative;
-    width: 100%;
-  }
-  .home-hero-media { margin: 0; color: var(--ink, #292724); }
-  .home-hero-media svg { display: block; width: 100%; height: auto; max-height: 540px; }
-
-  @media (max-width: 900px) {
-    .home-hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  @media (max-width: 600px) {
+    .home-hero-title { font-size: clamp(16px, 5vw, 30px); }
   }
 </style>
