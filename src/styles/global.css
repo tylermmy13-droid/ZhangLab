@@ -61,7 +61,7 @@
   --fs-prose: 18px;
   --fs-small: 14px;
   --fs-meta: 12px;
-  --fs-nav: 15px;
+  --fs-nav: calc(15px + 1.5px);
 
   --w-title: 400;
   --w-label: 600;
@@ -124,7 +124,7 @@ html[lang="zh-CN"] {
   --fs-lede: clamp(16px, 1.15vw, 18px);
   --fs-prose: 17px;
   --fs-meta: 12.5px;
-  --fs-nav: 15px;
+  --fs-nav: calc(15px + 1.5px);
   --w-title: 500;
   --w-label: 500;
   --lh-tight: 1.3;
