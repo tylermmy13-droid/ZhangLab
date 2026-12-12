@@ -6,13 +6,26 @@
     </div>
 
     <div class="home-hero-visual">
-      <div class="home-hero-sheet" aria-hidden="true"></div>
       <figure class="home-hero-media">
-        <img src="/assets/home/cardiovascular-figure.jpg" alt="Vascular biology fluorescence microscopy" fetchpriority="high" />
-        <figcaption>
-          <span data-en="Vascular biology microscopy" data-zh="血管生物学荧光显微图像">血管生物学荧光显微图像</span>
-          <span>Zhang Lab</span>
-        </figcaption>
+        <svg viewBox="0 0 520 540" role="img" aria-label="Typographic anatomical heart" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <clipPath id="heart-type-clip"><path d="M249 179 C210 128 136 130 96 184 C38 258 98 344 162 405 C211 452 280 505 318 515 C349 489 376 439 406 378 C450 290 446 225 399 186 C372 163 339 160 315 178 L305 134 C306 105 337 92 367 111 L390 132 L410 111 C371 60 310 48 271 83 C248 103 244 139 249 179 Z M188 155 L172 75 L193 68 L222 151 Z M124 165 L100 112 L123 100 L155 153 Z"/></clipPath>
+          </defs>
+          <g clip-path="url(#heart-type-clip)" fill="currentColor" font-family="Baskerville, Garamond, 'Times New Roman', serif">
+            {Array.from({length: 49}, (_, i) => {
+              const y = 45 + i * 10;
+              const bend = 25 + 34 * Math.sin(i * .19);
+              return <g opacity={0.50 + 0.36 * Math.pow(Math.sin(i * .31), 2)}>
+                <path id={`heart-type-row-${i}`} d={`M 35 ${y+35} C 135 ${y-85}, 197 ${y-bend}, 260 ${y} S 386 ${y+85}, 485 ${y-24}`} fill="none"/>
+                <text font-size="10.8" letter-spacing=".35"><textPath href={`#heart-type-row-${i}`}>{(['CARDIOVASCULAR', 'FLOW', 'LIFE', 'ZHANG LAB', 'MICROCIRCULATION'][i % 5] + ' · ').repeat(12)}</textPath></text>
+              </g>;
+            })}
+            {Array.from({length: 15}, (_, i) => <g opacity=".23">
+              <path id={`heart-type-fold-${i}`} d={`M ${105+i*20} 45 C ${50+i*21} 190, ${325-i*5} 260, ${215+i*12} 520`} fill="none"/>
+              <text font-size="9.5"><textPath href={`#heart-type-fold-${i}`}>{'FLOW · LIFE · '.repeat(13)}</textPath></text>
+            </g>)}
+          </g>
+        </svg>
       </figure>
     </div>
   </div>
@@ -50,40 +63,10 @@
     position: relative;
     width: 100%;
   }
-  .home-hero-sheet {
-    position: absolute;
-    inset: 10px -10px -10px 10px;
-    border: 1px solid var(--rule-soft);
-    border-radius: var(--radius);
-    background: var(--paper-deep);
-  }
-  .home-hero-media {
-    position: relative;
-    margin: 0;
-    overflow: hidden;
-    border: 1px solid var(--rule-soft);
-    border-radius: var(--radius);
-    background: var(--surface);
-    box-shadow: var(--md-sys-elevation-2);
-  }
-  .home-hero-media img {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-  }
-  .home-hero-media figcaption {
-    display: flex;
-    justify-content: space-between;
-    gap: 16px;
-    padding: 12px 16px;
-    border-top: 1px solid var(--rule-soft);
-    color: var(--faint);
-    font-size: 12px;
-    line-height: 1.4;
-  }
+  .home-hero-media { margin: 0; color: var(--ink, #292724); }
+  .home-hero-media svg { display: block; width: 100%; height: auto; max-height: 540px; }
 
   @media (max-width: 900px) {
     .home-hero-grid { grid-template-columns: 1fr; gap: 32px; }
-    .home-hero-sheet { inset: 8px -6px -6px 8px; }
   }
 </style>
