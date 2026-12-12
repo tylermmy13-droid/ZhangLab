@@ -1,7 +1,7 @@
 <section class="home-hero">
   <div class="container home-hero-grid">
     <div class="home-hero-content">
-      <h1 class="home-hero-title" data-en="Frontier research&lt;br&gt;grounded in clinical questions" data-zh="立足临床的前沿研究">立足临床的前沿研究</h1>
+      <h1 class="home-hero-title" data-en="&lt;span class='hero-emphasis'&gt;Frontier research&lt;/span&gt;&lt;br&gt;grounded in clinical questions" data-zh="立足临床的&lt;span class='hero-emphasis'&gt;前沿研究&lt;/span&gt;">立足临床的<span class="hero-emphasis">前沿研究</span></h1>
     </div>
   </div>
 </section>
@@ -32,13 +32,12 @@
     letter-spacing: var(--ls-title);
     white-space: nowrap;
   }
-  .home-hero-title::after {
-    content: "";
-    display: block;
-    width: 1.5em;
-    height: 0.065em;
-    margin-top: 0.32em;
-    background: currentColor;
+  .home-hero-title :global(.hero-emphasis) {
+    text-decoration-line: underline;
+    text-decoration-color: currentColor;
+    text-decoration-thickness: 0.065em;
+    text-underline-offset: 0.15em;
+    text-decoration-skip-ink: none;
   }
   .home-hero-title:lang(en) { line-height: 1.24; }
   .home-hero-title:lang(zh) { transform: translateY(-0.18em); }
