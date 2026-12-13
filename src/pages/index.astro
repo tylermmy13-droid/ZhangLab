@@ -64,6 +64,16 @@ const collectionItems = (await getCollection('collections')).filter((item) => !i
 
 <style>
   .home-research { background: var(--sage); }
+  .home-research::before {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: 100%;
+    height: clamp(24px, 4vw, 64px);
+    background: var(--sage);
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    pointer-events: none;
+  }
   .area-row {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
