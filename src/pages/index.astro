@@ -63,14 +63,17 @@ const collectionItems = (await getCollection('collections')).filter((item) => !i
 </BaseLayout>
 
 <style>
-  .home-research { background: var(--sage); }
+  .home-research {
+    --research-background: #E8E6DC;
+    background: var(--research-background);
+  }
   .home-research::before {
     content: "";
     position: absolute;
     inset-inline: 0;
     bottom: 100%;
     height: clamp(24px, 4vw, 64px);
-    background: var(--sage);
+    background: var(--research-background);
     border-radius: 50% 50% 0 0 / 100% 100% 0 0;
     pointer-events: none;
   }
