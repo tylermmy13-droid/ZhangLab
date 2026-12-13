@@ -297,38 +297,39 @@ html[lang="zh-CN"] .page-eyebrow {
   gap: 10px;
   min-height: 44px;
   padding: 10px 20px;
-  border: 1px solid #d7d7cb;
+  border: 1px solid var(--ink);
   border-radius: var(--radius);
-  background: #e7e7db;
-  color: var(--ink);
+  background: var(--ink);
+  color: var(--surface);
   font-size: var(--fs-small);
   font-weight: 500;
   line-height: 1.4;
   white-space: nowrap;
   transition: background var(--md-motion-standard), border-color var(--md-motion-standard), color var(--md-motion-standard), transform var(--md-motion-standard);
 }
-.button:hover { background: #ddded1; border-color: #c9cabe; }
+.button:hover { background: var(--accent-deep); border-color: var(--accent-deep); }
 .button:active { transform: translateY(1px); }
 .button.is-secondary {
   color: var(--ink);
-  background: #e7e7db;
-  border-color: #d7d7cb;
+  background: var(--surface);
+  border-color: var(--rule);
 }
 .button.is-secondary:hover {
-  color: var(--ink);
-  border-color: #c9cabe;
-  background: #ddded1;
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--surface);
 }
 .section-cta {
   min-height: auto;
-  padding: 6px 14px;
-  border: 1px solid #d7d7cb;
-  border-radius: var(--radius);
-  background: #e7e7db;
+  padding: 4px 0;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  background: transparent;
   color: var(--ink);
   font-size: var(--fs-small);
 }
-.section-cta:hover { color: var(--ink); border-color: #c9cabe; background: #ddded1; }
+.section-cta:hover { color: var(--accent); border-color: var(--accent); background: transparent; }
 
 /* Sections & Editorial Hairlines */
 .section { position: relative; padding: clamp(56px, 6.5vw, 96px) 0; }
