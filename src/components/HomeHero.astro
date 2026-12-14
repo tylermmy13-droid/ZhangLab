@@ -1,8 +1,10 @@
 <section class="home-hero">
   <div class="container home-hero-grid">
     <div class="home-hero-content">
-      <h1 class="home-hero-title" data-en="&lt;span class='hero-emphasis'&gt;Frontier research&lt;/span&gt;&lt;br&gt;grounded in clinical questions" data-zh="立足临床的&lt;span class='hero-emphasis'&gt;前沿研究&lt;/span&gt;">立足临床的<span class="hero-emphasis">前沿研究</span></h1>
+      <h1 class="home-hero-title" data-en="Exploring the Future of&lt;br&gt;Cardiovascular Medicine" data-zh="探索&lt;span class='hero-emphasis'&gt;心血管医学&lt;/span&gt;的未来">探索<span class="hero-emphasis">心血管医学</span>的未来</h1>
+      <p class="hero-subtitle" lang="en">Exploring the Future of<br />Cardiovascular Medicine</p>
     </div>
+    <img class="hero-arch" src="/assets/aortic-arch.svg" width="270" height="310" alt="" />
   </div>
 </section>
 
@@ -17,31 +19,58 @@
   }
   .home-hero-grid {
     display: flex;
-    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: min(8vw, 120px) min(5vw, 76px);
+    padding-bottom: min(4vw, 64px);
   }
   .home-hero-content {
     min-width: 0;
     text-align: left;
+    font-family: var(--font-title);
   }
   .home-hero-title {
     margin: 0;
-    font-family: var(--font-title);
-    font-size: clamp(24px, 4.4vw, 68px);
+    font-size: min(4.55vw, 68px);
     font-weight: 700;
-    line-height: var(--lh-tight);
+    line-height: 1.24;
     letter-spacing: var(--ls-title);
     white-space: nowrap;
   }
   .home-hero-title :global(.hero-emphasis) {
-    text-decoration-line: underline;
-    text-decoration-color: currentColor;
-    text-decoration-thickness: 0.065em;
-    text-underline-offset: 0.15em;
+    text-decoration: underline #948471 0.035em;
+    text-underline-offset: 0.17em;
     text-decoration-skip-ink: none;
   }
-  .home-hero-title:lang(en) { line-height: 1.24; }
-  .home-hero-title:lang(zh) { transform: translateY(-0.18em); }
+  .home-hero-title:lang(en) { font-size: min(4.15vw, 62px); }
+  .hero-subtitle {
+    margin: clamp(20px, 2.2vw, 34px) 0 0;
+    font-size: clamp(20px, 2vw, 30px);
+    line-height: 1.23;
+    color: var(--muted);
+  }
+  .home-hero-title:lang(en) + .hero-subtitle { display: none; }
+  .hero-arch {
+    width: min(21vw, 310px);
+    height: auto;
+    opacity: 0.24;
+    pointer-events: none;
+  }
+  @media (max-width: 760px) {
+    .home-hero-grid { padding-inline: 2%; }
+    .home-hero-title { font-size: 5.7vw; }
+    .home-hero-title:lang(en) { font-size: 4.8vw; }
+  }
   @media (max-width: 600px) {
-    .home-hero-title { font-size: clamp(16px, 5vw, 30px); }
+    .home-hero-grid {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+      gap: 32px;
+      padding-bottom: 9vw;
+    }
+    .home-hero-title { font-size: 8vw; }
+    .home-hero-title:lang(en) { font-size: 6.7vw; }
+    .hero-subtitle { font-size: clamp(17px, 4.7vw, 22px); }
+    .hero-arch { width: min(32vw, 19svh); align-self: flex-end; }
   }
 </style>
