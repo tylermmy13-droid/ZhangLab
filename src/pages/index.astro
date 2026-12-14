@@ -15,8 +15,7 @@ const collectionItems = (await getCollection('collections')).filter((item) => !i
 
     <section class="section home-research" id="collections">
       <svg class="research-arc" viewBox="0 0 1000 100" aria-hidden="true">
-        <path id="research-curve" d="M0 100 A500 40 0 0 1 1000 100" />
-        <text text-anchor="middle" dy="1.15em"><textPath href="#research-curve" startOffset="50%" data-zh="探索" data-en="discover">探索</textPath></text>
+        <path d="M0 100 A500 40 0 0 1 1000 100" />
       </svg>
       <div class="container">
         <div class="section-head">
@@ -72,27 +71,12 @@ const collectionItems = (await getCollection('collections')).filter((item) => !i
     background: var(--research-background);
   }
   .research-arc {
-    overflow: visible;
     position: absolute;
     inset-inline: 0;
     bottom: calc(100% - 1px);
     width: 100%;
     pointer-events: none;
     fill: var(--research-background);
-  }
-  .research-arc text {
-    fill: #756e61;
-    font: 700 15.6px var(--font-title);
-    letter-spacing: 0.06em;
-  }
-  @media (max-width: 1100px) {
-    .research-arc text { font-size: 20.8px; }
-  }
-  @media (max-width: 760px) {
-    .research-arc text { font-size: 31.2px; }
-  }
-  @media (max-width: 500px) {
-    .research-arc text { font-size: 44.2px; }
   }
   .area-row {
     display: grid;
