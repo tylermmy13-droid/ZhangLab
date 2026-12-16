@@ -4,10 +4,7 @@
       <h1 class="home-hero-title" data-en="Exploring the Future of&lt;br&gt;&lt;span class='hero-emphasis'&gt;Cardiovascular Medicine&lt;/span&gt;" data-zh="探索&lt;span class='hero-emphasis'&gt;心血管医学&lt;/span&gt;的未来">探索<span class="hero-emphasis">心血管医学</span>的未来</h1>
     </div>
     <figure class="hero-micrograph">
-      <img src="/assets/home/cardiovascular-figure.jpg" width="1079" height="536" alt="" fetchpriority="high" />
-      <figcaption>
-        <span data-zh="血管生物学 · 荧光显微成像" data-en="Vascular biology · Fluorescence microscopy">血管生物学 · 荧光显微成像</span>
-      </figcaption>
+      <img src="/assets/home/cardiovascular-figure.jpg" width="1079" height="536" alt="血管生物学荧光显微图 / Vascular fluorescence microscopy" fetchpriority="high" />
     </figure>
   </div>
 </section>
@@ -29,7 +26,7 @@
   }
   .home-hero-title {
     margin: 0;
-    font-family: var(--font-body);
+    font-family: var(--font-title);
     font-size: min(3.94vw, 59px);
     font-weight: 700;
     line-height: 1.25;
@@ -38,21 +35,12 @@
   }
   .home-hero-title:lang(en) { font-size: min(3.52vw, 53px); }
   .home-hero-title :global(.hero-emphasis) {
-    text-decoration: underline var(--accent) 0.055em;
-    text-underline-offset: 0.17em;
+    text-decoration: underline var(--accent) 0.07em;
+    text-underline-offset: 0.21em;
     text-decoration-skip-ink: none;
   }
   .hero-micrograph { margin: 0; min-width: 0; }
   .hero-micrograph img { display: block; width: 100%; height: auto; border-radius: 6px; }
-  figcaption {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-top: 12px;
-    font: 500 13px/1.5 var(--font-body);
-    color: var(--accent);
-  }
-  figcaption::before { content: ""; width: 24px; height: 2px; background: currentColor; }
   @media (max-width: 820px) {
     .home-hero { min-height: auto; }
     .home-hero-grid { grid-template-columns: 1fr; gap: 40px; }
