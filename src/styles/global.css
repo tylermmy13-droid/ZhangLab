@@ -1,11 +1,11 @@
 /* Zhang Lab — Archival paper editorial system aligned with Material Design 3 & Modern Web Guidance */
 :root {
-  /* M3 Reference & Semantic Color Tokens — Warm Archival Paper (Anthropic) + Academic Navy */
-  --md-sys-color-surface: #f7f5f0;
-  --md-sys-color-surface-container-lowest: #fffefb;
-  --md-sys-color-surface-container-low: #f1efe9;
-  --md-sys-color-surface-container: #e8e5dc;
-  --md-sys-color-surface-container-high: #dfdcd2;
+  /* M3 Reference & Semantic Color Tokens — Cool White (Anthropic) + Academic Navy */
+  --md-sys-color-surface: #fcfdfe;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f5f8fa;
+  --md-sys-color-surface-container: #edf2f6;
+  --md-sys-color-surface-container-high: #e1e8ee;
   --md-sys-color-on-surface: #191918;
   --md-sys-color-on-surface-slate: #333330;
   --md-sys-color-on-surface-variant: #55544e;
@@ -199,7 +199,7 @@ img { max-width: 100%; display: block; }
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(247, 245, 240, 0.9);
+  background: rgba(252, 253, 254, 0.94);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--rule-soft);
