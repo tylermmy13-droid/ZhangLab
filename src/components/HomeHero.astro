@@ -3,7 +3,7 @@
     <div class="home-hero-content">
       <h1 class="home-hero-title" data-en="Exploring the Future of&lt;br&gt;&lt;span class='hero-emphasis'&gt;Cardiovascular Medicine&lt;/span&gt;" data-zh="探索&lt;span class='hero-emphasis'&gt;心血管医学&lt;/span&gt;的未来">探索<span class="hero-emphasis">心血管医学</span>的未来</h1>
     </div>
-    <img class="hero-heart" src="/assets/heart.svg" width="350" height="400" alt="" />
+    <img class="hero-heart" src="/assets/heart.png" width="1000" height="1000" alt="" />
   </div>
 </section>
 
@@ -47,6 +47,11 @@
   .hero-heart {
     width: min(21vw, 310px);
     height: auto;
+    aspect-ratio: 7 / 8;
+    object-fit: cover;
+    transform: scale(1.27);
+    filter: brightness(1.06);
+    mix-blend-mode: multiply;
     opacity: 0.24;
     pointer-events: none;
   }
