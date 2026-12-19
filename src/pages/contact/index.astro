@@ -12,7 +12,7 @@ import StudentInquiry from '../../components/StudentInquiry.astro';
 
     <section class="section container contact-section">
       <StudentInquiry />
-      <div class="contact-list">
+      <div class="contact-list" id="contacts">
         <a class="contact-pill" href="mailto:li.zhang@shsmu.edu.cn" aria-label="Email li.zhang@shsmu.edu.cn">
           <span class="contact-pill-name" data-en="ZHANG Li" data-zh="张力">张力</span>
           <span class="contact-pill-email">
@@ -61,6 +61,7 @@ import StudentInquiry from '../../components/StudentInquiry.astro';
 <style>
   .contact-section { max-width: 960px; }
   .contact-list {
+    scroll-margin-top: calc(var(--header-h) + 16px);
     margin-top: 24px;
     padding: 8px 36px 36px;
     border: 1px solid var(--rule-soft);
@@ -78,7 +79,7 @@ import StudentInquiry from '../../components/StudentInquiry.astro';
   }
   .contact-pill-name {
     font-family: var(--font-title);
-    font-size: calc(var(--fs-h3) + 3px);
+    font-size: calc(var(--fs-h3) + 6px);
     font-weight: 700;
     line-height: var(--lh-snug);
     text-decoration: underline;
@@ -94,7 +95,8 @@ import StudentInquiry from '../../components/StudentInquiry.astro';
     gap: 10px;
     color: var(--slate);
     font-family: var(--font-ui);
-    font-size: var(--fs-body);
+    font-size: 19px;
+    font-weight: 700;
     transition: color var(--md-motion-standard);
   }
   .contact-pill:hover .contact-pill-email { color: var(--accent); }
@@ -135,6 +137,6 @@ import StudentInquiry from '../../components/StudentInquiry.astro';
   @media (max-width: 640px) {
     .contact-list { padding: 4px 20px 24px; }
     .contact-pill { grid-template-columns: 1fr; padding: 20px 0; }
-    .contact-pill-email { font-size: 14px; overflow-wrap: anywhere; }
+    .contact-pill-email { font-size: 17px; overflow-wrap: anywhere; }
   }
 </style>

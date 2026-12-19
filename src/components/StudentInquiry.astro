@@ -1,15 +1,17 @@
 <aside class="student-inquiry" aria-labelledby="inquiry-title">
   <div>
     <h2 id="inquiry-title" data-en="Are you an undergraduate at Shanghai Jiao Tong University?" data-zh="你是上海交通大学&lt;wbr&gt;本科生吗？">你是上海交通大学<wbr />本科生吗？</h2>
-    <p data-en="We welcome SJTU undergraduates interested in research, student innovation projects, and competitions." data-zh="我们欢迎上海交通大学校内的本科生参与到科研学习、大创活动和各项比赛中。">我们欢迎上海交通大学校内的本科生参与到科研学习、大创活动和各项比赛中。</p>
+    <p data-en="We welcome students interested in research, student innovation projects, and competitions." data-zh="欢迎参与课题组的科研工作、大创项目和学科竞赛。">欢迎参与课题组的科研工作、大创项目和学科竞赛。</p>
   </div>
   <div class="inquiry-contact">
-    <p data-en="For a prompt reply, email us at" data-zh="你可以联系下列邮箱以获取尽快回复！">你可以联系下列邮箱以获取尽快回复！</p>
+    <strong data-en="SJTU undergraduates usually get a faster reply by emailing us at the address below." data-zh="交大本科生通过以下邮箱咨询，通常能更快收到回复。">交大本科生通过以下邮箱咨询，通常能更快收到回复。</strong>
     <a href="mailto:tyler.gptaskle@dotmail.com">
       <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
       tyler.gptaskle@dotmail.com
     </a>
   </div>
+  <p data-en="If you attend another university, we recommend contacting the lab leads directly to ask about available opportunities. You’re also welcome to email us at the address above." data-zh="如果你来自其他院校，建议优先联系课题组负责人，了解有哪些参与机会。也欢迎通过上方邮箱咨询。">如果你来自其他院校，建议优先联系课题组负责人，了解有哪些参与机会。也欢迎通过上方邮箱咨询。</p>
+  <a class="more-contacts" href="/contact/#contacts" data-en="View contact details for the lab leads →" data-zh="查看课题组负责人的联系方式 →">查看课题组负责人的联系方式 →</a>
   <img src="/assets/heart.png" alt="" width="1000" height="1000" loading="lazy" />
 </aside>
 
@@ -35,25 +37,26 @@
   }
   .student-inquiry h2 {
     margin: 0 0 12px;
-    font: 700 clamp(24px, 2.4vw, 36px) / var(--lh-snug) var(--font-title);
+    font: 700 clamp(26px, 2.6vw, 39px) / var(--lh-snug) var(--font-title);
     text-wrap: balance;
   }
   .student-inquiry h2:lang(zh) { word-break: keep-all; }
   .student-inquiry p { margin: 0; color: #e1ebf3; text-wrap: pretty; }
-  .inquiry-contact { margin-top: 18px; }
+  .inquiry-contact { margin: 6px 0 18px; }
   .student-inquiry a {
     display: inline-flex;
     align-items: center;
     gap: 10px;
     min-height: 44px;
     max-width: 100%;
-    font-size: calc(1em + 2px);
-    font-weight: 700;
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 6px;
     overflow-wrap: anywhere;
   }
+  .inquiry-contact strong { display: block; font-weight: 700; }
+  .inquiry-contact a { font-size: calc(1em + 3px); font-weight: 700; }
+  .more-contacts { margin-top: 10px; font-size: var(--fs-body); color: #e1ebf3; }
   .student-inquiry a:hover { text-decoration-thickness: 2px; }
   .student-inquiry a:focus-visible { outline-color: white; }
   .student-inquiry svg { flex: none; }
