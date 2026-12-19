@@ -6,8 +6,8 @@ venue: "Bioelectromagnetics in Medicine"
 authors:
   - "Yuchen Li"
   - "Jie Cao"
-  - "CHEN Qishan"
-  - "ZHANG Li"
+  - "Qishan Chen"
+  - "Li Zhang"
   - "Changzhan Gu"
 tags:
   - "Biomedical Radar"

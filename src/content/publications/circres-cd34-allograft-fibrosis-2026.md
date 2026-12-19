@@ -16,7 +16,7 @@ authors:
   - "Peng Teng"
   - "Weidong Li"
   - "Ting Chen"
-  - "ZHANG Li"
+  - "Li Zhang"
   - "Xiaogang Guo"
   - "Wei Mao"
   - "Haige Zhao"

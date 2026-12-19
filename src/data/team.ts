@@ -34,20 +34,20 @@ export const team: TeamMember[] = [
     roleZh: '上海交通大学医学院附属新华医院副院长\n心内科学科带头人\n上海交通大学特聘教授、主任医师、博士生导师',
     level: 1,
     img: '/assets/team/zhangli.png',
-    desc: 'Professor Zhang Li, M.D., Ph.D., is Vice President of Xinhua Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Director of the Department of Cardiology, Director of the National Clinical Key Specialty (Cardiology), Deputy Director of the Institute for Developmental and Regenerative Cardiovascular Medicine, Distinguished Professor of Shanghai Jiao Tong University School of Medicine, Chief Physician, and Doctoral Supervisor.\n\nHe is a recipient of the National Science Fund for Distinguished Young Scholars and serves as Chief Scientist of the National Key Research and Development Program of China. He is a Committee Member of the Chinese Society of Cardiology, Chinese Medical Association, Deputy Head of its Coronary Artery Disease Group, and Standing Committee Member of the Cardiovascular Physicians Branch of the Chinese Medical Doctor Association.\n\nHis research addresses basic and translational cardiovascular science, with clinical specialization in coronary intervention and transcatheter treatment of valvular heart disease. As corresponding or first author, he has published over 70 SCI-indexed articles in journals including Cell Stem Cell, Circulation, Circulation Research, Nature Communications, and EMBO Molecular Medicine. He holds two Chinese invention patents and has led nine National Natural Science Foundation of China grants (including Key and Key International Cooperation projects) as well as a National Key R&D Program project on Stem Cell Research and Organ Repair.\n\nAs first recipient, he has received two Second Prizes of the Chinese Medical Science and Technology Award, one Second Prize of the Ministry of Education Science and Technology Progress Award, and one Third Prize of the Huaxia Medical Science and Technology Award. His individual honors include the Shulan Young Physician Award, Shanghai Craftsman, Shanghai Medical Craftsman, and the State Council Special Government Allowance.',
+    desc: 'Professor ZHANG Li, M.D., Ph.D., is Vice President of Xinhua Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Director of the Department of Cardiology, Director of the National Clinical Key Specialty (Cardiology), Deputy Director of the Institute for Developmental and Regenerative Cardiovascular Medicine, Distinguished Professor of Shanghai Jiao Tong University School of Medicine, Chief Physician, and Doctoral Supervisor.\n\nHe is a recipient of the National Science Fund for Distinguished Young Scholars and serves as Chief Scientist of the National Key Research and Development Program of China. He is a Committee Member of the Chinese Society of Cardiology, Chinese Medical Association, Deputy Head of its Coronary Artery Disease Group, and Standing Committee Member of the Cardiovascular Physicians Branch of the Chinese Medical Doctor Association.\n\nHis research addresses basic and translational cardiovascular science, with clinical specialization in coronary intervention and transcatheter treatment of valvular heart disease. As corresponding or first author, he has published over 70 SCI-indexed articles in journals including Cell Stem Cell, Circulation, Circulation Research, Nature Communications, and EMBO Molecular Medicine. He holds two Chinese invention patents and has led nine National Natural Science Foundation of China grants (including Key and Key International Cooperation projects) as well as a National Key R&D Program project on Stem Cell Research and Organ Repair.\n\nAs first recipient, he has received two Second Prizes of the Chinese Medical Science and Technology Award, one Second Prize of the Ministry of Education Science and Technology Progress Award, and one Third Prize of the Huaxia Medical Science and Technology Award. His individual honors include the Shulan Young Physician Award, Shanghai Craftsman, Shanghai Medical Craftsman, and the State Council Special Government Allowance.',
     descZh: '张力，上海交通大学医学院附属新华医院副院长、心内科学科带头人、国家临床重点专科（心血管内科）负责人、心血管发育与再生医学研究所副所长，上海交通大学特聘教授、主任医师、博士生导师。国家杰出青年科学基金获得者、国家重点研发计划首席科学家。兼任中华医学会心血管病学分会委员、冠心病学组副组长，中国医师协会心血管医师分会常务委员。\n\n长期从事心血管疾病基础与临床转化研究，临床主攻冠状动脉介入诊治及心脏瓣膜病介入治疗。以通讯或第一作者在Cell Stem Cell、Circulation、Circulation Research、Nature Communications、EMBO Molecular Medicine等期刊发表SCI收录论文70余篇，获授权国家发明专利2项。先后主持国家自然科学基金重点及重点国际合作项目共9项，主持国家重点研发计划“干细胞研究与器官修复”重点专项。\n\n以第一完成人获中华医学科技奖二等奖2项、教育部科技进步二等奖1项、华夏医学科技奖三等奖1项，个人获树兰医学青年奖、上海工匠、上海“医务工匠”，享受国务院政府特殊津贴。',
     email: 'li.zhang@shsmu.edu.cn',
     publications: [
       {
         title: 'Unobtrusive Cardiac Activity Monitoring Using Biomedical Radar: Principles, Applications, and Perspectives',
-        authors: 'Yuchen Li, Jie Cao, CHEN Qishan, ZHANG Li, Changzhan Gu',
+        authors: 'Yuchen Li, Jie Cao, Qishan Chen, Li Zhang, Changzhan Gu',
         venue: 'Bioelectromagnetics in Medicine (2026)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.64187/bim.2026.v1.i1.004' }],
       },
       {
         title: 'Foxs1-mediated transformation of CD34+ fibroblast to myCAFs promotes tumor growth',
-        authors: 'Junyao Yang, Ting Chen, ZHANG Run, Jing Xu, Xinghe Zhao, YANG Mei, Zheyi Chen, SUN Shasha, Xiaocui Chen, Shuqiong Zhang, Liujun Jiang, Yingxia Zheng, Yanhua Hu, Qingbo Xu, Wei Lin, Lisong Shen, ZHANG Li',
+        authors: 'Junyao Yang, Ting Chen, Run Zhang, Jing Xu, Xinghe Zhao, Mei Yang, Zheyi Chen, Shasha Sun, Xiaocui Chen, Shuqiong Zhang, Liujun Jiang, Yingxia Zheng, Yanhua Hu, Qingbo Xu, Wei Lin, Lisong Shen, Li Zhang',
         venue: 'EMBO Molecular Medicine (2026)',
         img: '/assets/cards/art-cells.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1038/s44321-026-00476-8' }],
@@ -55,7 +55,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'MeCP2 Governs maternal hyperandrogenism-induced cortical defects and behavioral alterations via noncanonical AR-dependent regulation of Mef2c',
-        authors: 'Yu-Meng Wang, Yanyan Jia, Yu Wu, Qiaohang Zhao, Yumeng Guo, ZHANG Li, Min Jin, Yufang Zheng',
+        authors: 'Yu-Meng Wang, Yanyan Jia, Yu Wu, Qiaohang Zhao, Yumeng Guo, Li Zhang, Min Jin, Yufang Zheng',
         venue: 'Nature Communications (2026)',
         img: '/assets/cards/art-network.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1038/s41467-026-72942-3' }],
@@ -63,14 +63,14 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Circulating CD34+ Fibroblast Progenitors Engaged in Heart Fibrosis of Allograft',
-        authors: 'Xiaotong Sun, Ting Wang, Hui Gong, Yichao Qiu, Yuesheng Zhang, Mengjia Chen, Jianing Xue, Guoguo Ye, Rong Mou, Peng Teng, Weidong Li, Ting Chen, ZHANG Li, Xiaogang Guo, Wei Mao, Haige Zhao, Liang Ma, Qingbo Xu',
+        authors: 'Xiaotong Sun, Ting Wang, Hui Gong, Yichao Qiu, Yuesheng Zhang, Mengjia Chen, Jianing Xue, Guoguo Ye, Rong Mou, Peng Teng, Weidong Li, Ting Chen, Li Zhang, Xiaogang Guo, Wei Mao, Haige Zhao, Liang Ma, Qingbo Xu',
         venue: 'Circulation Research (2026)',
         img: '/assets/cards/art-vessel.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCRESAHA.125.326558' }],
       },
       {
         title: 'Chronic Kidney Disease Is Associated with Increased Risk of Sudden Cardiac Death',
-        authors: 'LI Yalan, Ruchao Jiang, Chenxi Ouyang, Jie Wang, Qingwei Yu, Jun Lu, Wei Hong, Shiqi Liu, Yan Chen, Jingjing Cai, Hong Yuan, ZHANG Li, Yao Lu',
+        authors: 'Yalan Li, Ruchao Jiang, Chenxi Ouyang, Jie Wang, Qingwei Yu, Jun Lu, Wei Hong, Shiqi Liu, Yan Chen, Jingjing Cai, Hong Yuan, Li Zhang, Yao Lu',
         venue: 'Nature Communications (2025)',
         img: '/assets/cards/art-waves.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1038/s41467-025-64254-9' }],
@@ -78,7 +78,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Commitment of adipose-resident c-kit+ progenitors to brown adipocytes contributes to adipose tissue homeostasis and remodeling',
-        authors: 'CHEN Qishan, Ya Yu, ZHANG Run, Qiaohang Zhao, Danqing Yu, Chun Feng, Jiaojiao Zhou, Meng Luo, YANG Mei, SUN Shasha, ZHANG Li, Min Jin',
+        authors: 'Qishan Chen, Ya Yu, Run Zhang, Qiaohang Zhao, Danqing Yu, Chun Feng, Jiaojiao Zhou, Meng Luo, Mei Yang, Shasha Sun, Li Zhang, Min Jin',
         venue: 'Nature Communications (2025)',
         img: '/assets/cards/art-fluid.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1038/s41467-025-60754-w' }],
@@ -86,7 +86,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Novel Roles of Nrf3-Trim5 Axis in Vascular Smooth Muscle Cell Dysfunctions and Neointimal Hyperplasia',
-        authors: 'CHEN Qishan, SUN Shasha, SHI Zhenning, WANG Leyu, WANG Yumeng, ZHENG Ancheng, XU Xiaolei, YANG Mei, SUN Kun, XIAO Qingzhong, ZHANG Li',
+        authors: 'Qishan Chen, Shasha Sun, Zhenning Shi, Leyu Wang, Yumeng Wang, Ancheng Zheng, Xiaolei Xu, Mei Yang, Kun Sun, Qingzhong Xiao, Li Zhang',
         venue: 'Cardiovascular Research (2025)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1093/cvr/cvaf084' }],
@@ -94,7 +94,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Nrf3-Mediated Mitochondrial Superoxide Promotes Cardiomyocyte Apoptosis and Impairs Cardiac Functions by Suppressing Pitx2',
-        authors: 'CHEN Qishan, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, YANG Mei, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, ZHANG Li',
+        authors: 'Qishan Chen, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, Mei Yang, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, Li Zhang',
         venue: 'Circulation (2025)',
         img: '/assets/cards/nrf3-cover.png',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCULATIONAHA.124.070286' }],
@@ -102,7 +102,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'CD34+ PI16+ Fibroblast Progenitors Aggravate Neointimal Lesions of Allograft Arteries via CCL11/CCR3-PI3K/AKT Pathway',
-        authors: 'XU Xiaodong, ZHU Pengwei, WANG Han, CHEN Kai, LIU Liang, DU Luping, JIANG Liujun, HU Yanhua, ZHOU Xuhao, ZHANG Bohuan, PU Xiangyuan, HU Xiaosheng, XU Qingbo, ZHANG Li, LI Weidong',
+        authors: 'Xiaodong Xu, Pengwei Zhu, Han Wang, Kai Chen, Liang Liu, Luping Du, Liujun Jiang, Yanhua Hu, Xuhao Zhou, Bohuan Zhang, Xiangyuan Pu, Xiaosheng Hu, Qingbo Xu, Li Zhang, Weidong Li',
         venue: 'Theranostics (2025)',
         img: '/assets/cards/art-flow.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.7150/thno.104650' }],
@@ -110,7 +110,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Causal Role for Neutrophil Elastase in Thoracic Aortic Dissection in Mice',
-        authors: 'YANG Mei, Xinmiao Zhou, Stuart W.A. Pearce, Zhisheng Yang, CHEN Qishan, Kaiyuan Niu, Chenxin Liu, Jun Luo, Dan Li, Yue Shao, Cheng Zhang, Dan Chen, Qingchen Wu, Pedro R. Cutillas, Lin Zhao, Qingzhong Xiao, ZHANG Li',
+        authors: 'Mei Yang, Xinmiao Zhou, Stuart W.A. Pearce, Zhisheng Yang, Qishan Chen, Kaiyuan Niu, Chenxin Liu, Jun Luo, Dan Li, Yue Shao, Cheng Zhang, Dan Chen, Qingchen Wu, Pedro R. Cutillas, Lin Zhao, Qingzhong Xiao, Li Zhang',
         venue: 'ATVB (2023)',
         img: '/assets/cards/ATVB-cover.png',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/ATVBAHA.123.319281' }],
@@ -118,7 +118,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Inhibition of Fap Promotes Cardiac Repair by Stabilizing BNP',
-        authors: 'SUN Yuxi, Mengqiu Ma, Dandan Cao, Ancheng Zheng, Yiying Zhang, Yang Su, Jianfang Wang, Yanhua Xu, Mi Zhou, Yansong Tang, Yifan Liu, Teng Ma, Aoyuan Fan, Xiaoying Zhang, Qiaoling Zhu, Jiachen Qin, Chunyang Mo, Yawei Xu, ZHANG Li, Dachun Xu, Rui Yue',
+        authors: 'Yuxi Sun, Mengqiu Ma, Dandan Cao, Ancheng Zheng, Yiying Zhang, Yang Su, Jianfang Wang, Yanhua Xu, Mi Zhou, Yansong Tang, Yifan Liu, Teng Ma, Aoyuan Fan, Xiaoying Zhang, Qiaoling Zhu, Jiachen Qin, Chunyang Mo, Yawei Xu, Li Zhang, Dachun Xu, Rui Yue',
         venue: 'Circulation Research (2023)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCRESAHA.122.320781' }],
@@ -126,14 +126,14 @@ export const team: TeamMember[] = [
       },
       {
         title: 'The Hippo-YAP Pathway in Various Cardiovascular Diseases: Focusing on the Inflammatory Response',
-        authors: 'Ancheng Zheng, CHEN Qishan, ZHANG Li',
+        authors: 'Ancheng Zheng, Qishan Chen, Li Zhang',
         venue: 'Frontiers in Immunology (2022)',
         img: '/assets/cards/art-network.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.3389/fimmu.2022.971416' }],
       },
       {
         title: 'Nonbone Marrow CD34+ Cells Are Crucial for Endothelial Repair of Injured Artery',
-        authors: 'JIANG Liujun, CHEN Ting, SUN Shasha, WANG Ruilin, DENG Jiacheng, LYU Lingxia, WU Hong, YANG Mei, PU Xiangyuan, DU Luping, CHEN Qishan, HU Yanhua, HU Xiaosheng, ZHOU Yijiang, XU Qingbo, ZHANG Li',
+        authors: 'Liujun Jiang, Ting Chen, Shasha Sun, Ruilin Wang, Jiacheng Deng, Lingxia Lyu, Hong Wu, Mei Yang, Xiangyuan Pu, Luping Du, Qishan Chen, Yanhua Hu, Xiaosheng Hu, Yijiang Zhou, Qingbo Xu, Li Zhang',
         venue: 'Circulation Research (2021)',
         img: '/assets/cards/art-vessel.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCRESAHA.121.319494' }],
@@ -141,7 +141,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Neutrophil Elastase Promotes Neointimal Hyperplasia by Targeting Toll-Like Receptor 4 (TLR4)-NF-κB Signalling',
-        authors: 'YANG Mei, CHEN Qishan, Li Mei, Guanmei Wen, Weiwei An, Xinmiao Zhou, Kaiyuan Niu, Chenxin Liu, Meixia Ren, Kun Sun, Qingzhong Xiao, ZHANG Li',
+        authors: 'Mei Yang, Qishan Chen, Li Mei, Guanmei Wen, Weiwei An, Xinmiao Zhou, Kaiyuan Niu, Chenxin Liu, Meixia Ren, Kun Sun, Qingzhong Xiao, Li Zhang',
         venue: 'British Journal of Pharmacology (2021)',
         img: '/assets/cards/art-network.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1111/bph.15583' }],
@@ -186,20 +186,20 @@ export const team: TeamMember[] = [
     roleZh: '心血管内科副主任（主持工作）\n副主任医师、副研究员\n博士生导师',
     level: 2,
     img: '/assets/team/chenqishan.jpg',
-    desc: 'Chen Qishan, M.D., Ph.D., is Deputy Director (Acting Director) of the Department of Cardiovascular Medicine at Xinhua Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Associate Chief Physician, Associate Researcher, and Doctoral Supervisor.\n\nHe is a recipient of the National High-Level Talent Special Support Program for Young Top-Notch Talents. He serves as a Young Committee Member of the Cardiovascular Disease Branch of the Shanghai Medical Association, the Cardiovascular Committee of the Chinese Association of Pathophysiology, and the Cardiovascular Metabolism Alliance.\n\nHis clinical and research work covers common and critical cardiovascular diseases and cardiometabolic disorders. He has led three grants from the National Natural Science Foundation of China, the Shanghai Original Exploration Program, and the Zhejiang Provincial Distinguished Young Scholars Program, and participated as a key investigator in a National Key R&D Program.\n\nAs first or corresponding author, he has published over twenty articles in international journals including Circulation, Nature Communications, Cardiovascular Research, Advanced Science, and Hepatology. He has been selected for the Shanghai Oriental Talent Program and the Shanghai High-Level Local University Innovation Team, and as a major contributor has received Second Prizes of the Chinese Medical Science and Technology Award and Ministry of Education Science and Technology Progress Award, and a Third Prize of the Huaxia Medical Science and Technology Award.',
+    desc: 'CHEN Qishan, M.D., Ph.D., is Deputy Director (Acting Director) of the Department of Cardiovascular Medicine at Xinhua Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Associate Chief Physician, Associate Researcher, and Doctoral Supervisor.\n\nHe is a recipient of the National High-Level Talent Special Support Program for Young Top-Notch Talents. He serves as a Young Committee Member of the Cardiovascular Disease Branch of the Shanghai Medical Association, the Cardiovascular Committee of the Chinese Association of Pathophysiology, and the Cardiovascular Metabolism Alliance.\n\nHis clinical and research work covers common and critical cardiovascular diseases and cardiometabolic disorders. He has led three grants from the National Natural Science Foundation of China, the Shanghai Original Exploration Program, and the Zhejiang Provincial Distinguished Young Scholars Program, and participated as a key investigator in a National Key R&D Program.\n\nAs first or corresponding author, he has published over twenty articles in international journals including Circulation, Nature Communications, Cardiovascular Research, Advanced Science, and Hepatology. He has been selected for the Shanghai Oriental Talent Program and the Shanghai High-Level Local University Innovation Team, and as a major contributor has received Second Prizes of the Chinese Medical Science and Technology Award and Ministry of Education Science and Technology Progress Award, and a Third Prize of the Huaxia Medical Science and Technology Award.',
     descZh: '陈齐山，上海交通大学医学院附属新华医院心血管内科副主任（主持工作），副主任医师、副研究员、博士生导师。国家高层次人才特殊支持计划“青年拔尖人才”。兼任上海医学会心血管病分会青年委员、中国病理生理学会心血管专业委员会青年委员、心血管代谢联盟青年委员。\n\n主要从事心血管常见病、危急重症及心血管代谢疾病的临床诊治与基础转化研究。主持国家自然科学基金3项、上海市原创探索项目及浙江省杰青项目，作为骨干参与科技部国家重点研发计划。\n\n以第一或通讯作者在Circulation、Nature Communications、Cardiovascular Research、Advanced Science、Hepatology等期刊发表论文二十余篇。入选上海市“东方英才”及上海市高水平地方高校创新团队，作为主要完成人获中华医学科技奖二等奖、教育部科技进步奖二等奖、华夏医学科技奖三等奖各1项。',
     email: 'lastufo@hotmail.com',
     publications: [
       {
         title: 'Unobtrusive Cardiac Activity Monitoring Using Biomedical Radar: Principles, Applications, and Perspectives',
-        authors: 'Yuchen Li, Jie Cao, CHEN Qishan, ZHANG Li, Changzhan Gu',
+        authors: 'Yuchen Li, Jie Cao, Qishan Chen, Li Zhang, Changzhan Gu',
         venue: 'Bioelectromagnetics in Medicine (2026)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.64187/bim.2026.v1.i1.004' }],
       },
       {
         title: 'Cardiovascular Disease Meets Cancer: Exploring the Epidemiology in China and Homotherapy Targeting Intersectional Mechanisms',
-        authors: 'Shihan Xiang, Yujie Shan, Shihong Xu, Jing Wang, Meng Luo, Jiaojiao Zhou, CHEN Qishan',
+        authors: 'Shihan Xiang, Yujie Shan, Shihong Xu, Jing Wang, Meng Luo, Jiaojiao Zhou, Qishan Chen',
         venue: 'Advanced Science (2025)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1002/advs.202501820' }],
@@ -207,7 +207,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Commitment of adipose-resident c-kit+ progenitors to brown adipocytes contributes to adipose tissue homeostasis and remodeling',
-        authors: 'CHEN Qishan, Ya Yu, ZHANG Run, Qiaohang Zhao, Danqing Yu, Chun Feng, Jiaojiao Zhou, Meng Luo, YANG Mei, SUN Shasha, ZHANG Li, Min Jin',
+        authors: 'Qishan Chen, Ya Yu, Run Zhang, Qiaohang Zhao, Danqing Yu, Chun Feng, Jiaojiao Zhou, Meng Luo, Mei Yang, Shasha Sun, Li Zhang, Min Jin',
         venue: 'Nature Communications (2025)',
         img: '/assets/cards/art-fluid.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1038/s41467-025-60754-w' }],
@@ -215,7 +215,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Novel Roles of Nrf3-Trim5 Axis in Vascular Smooth Muscle Cell Dysfunctions and Neointimal Hyperplasia',
-        authors: 'CHEN Qishan, SUN Shasha, SHI Zhenning, WANG Leyu, WANG Yumeng, ZHENG Ancheng, XU Xiaolei, YANG Mei, SUN Kun, XIAO Qingzhong, ZHANG Li',
+        authors: 'Qishan Chen, Shasha Sun, Zhenning Shi, Leyu Wang, Yumeng Wang, Ancheng Zheng, Xiaolei Xu, Mei Yang, Kun Sun, Qingzhong Xiao, Li Zhang',
         venue: 'Cardiovascular Research (2025)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1093/cvr/cvaf084' }],
@@ -223,7 +223,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Nrf3-Mediated Mitochondrial Superoxide Promotes Cardiomyocyte Apoptosis and Impairs Cardiac Functions by Suppressing Pitx2',
-        authors: 'CHEN Qishan, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, YANG Mei, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, ZHANG Li',
+        authors: 'Qishan Chen, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, Mei Yang, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, Li Zhang',
         venue: 'Circulation (2025)',
         img: '/assets/cards/nrf3-cover.png',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCULATIONAHA.124.070286' }],
@@ -231,28 +231,28 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Causal Role for Neutrophil Elastase in Thoracic Aortic Dissection in Mice',
-        authors: 'YANG Mei, Xinmiao Zhou, Stuart W.A. Pearce, Zhisheng Yang, CHEN Qishan, Kaiyuan Niu, Chenxin Liu, Jun Luo, Dan Li, Yue Shao, Cheng Zhang, Dan Chen, Qingchen Wu, Pedro R. Cutillas, Lin Zhao, Qingzhong Xiao, ZHANG Li',
+        authors: 'Mei Yang, Xinmiao Zhou, Stuart W.A. Pearce, Zhisheng Yang, Qishan Chen, Kaiyuan Niu, Chenxin Liu, Jun Luo, Dan Li, Yue Shao, Cheng Zhang, Dan Chen, Qingchen Wu, Pedro R. Cutillas, Lin Zhao, Qingzhong Xiao, Li Zhang',
         venue: 'ATVB (2023)',
         img: '/assets/cards/ATVB-cover.png',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/ATVBAHA.123.319281' }],
       },
       {
         title: 'The Hippo-YAP Pathway in Various Cardiovascular Diseases: Focusing on the Inflammatory Response',
-        authors: 'Ancheng Zheng, CHEN Qishan, ZHANG Li',
+        authors: 'Ancheng Zheng, Qishan Chen, Li Zhang',
         venue: 'Frontiers in Immunology (2022)',
         img: '/assets/cards/art-network.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.3389/fimmu.2022.971416' }],
       },
       {
         title: 'Nonbone Marrow CD34+ Cells Are Crucial for Endothelial Repair of Injured Artery',
-        authors: 'JIANG Liujun, CHEN Ting, SUN Shasha, WANG Ruilin, DENG Jiacheng, LYU Lingxia, WU Hong, YANG Mei, PU Xiangyuan, DU Luping, CHEN Qishan, HU Yanhua, HU Xiaosheng, ZHOU Yijiang, XU Qingbo, ZHANG Li',
+        authors: 'Liujun Jiang, Ting Chen, Shasha Sun, Ruilin Wang, Jiacheng Deng, Lingxia Lyu, Hong Wu, Mei Yang, Xiangyuan Pu, Luping Du, Qishan Chen, Yanhua Hu, Xiaosheng Hu, Yijiang Zhou, Qingbo Xu, Li Zhang',
         venue: 'Circulation Research (2021)',
         img: '/assets/cards/art-vessel.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCRESAHA.121.319494' }],
       },
       {
         title: 'Neutrophil Elastase Promotes Neointimal Hyperplasia by Targeting Toll-Like Receptor 4 (TLR4)-NF-κB Signalling',
-        authors: 'YANG Mei, CHEN Qishan, Li Mei, Guanmei Wen, Weiwei An, Xinmiao Zhou, Kaiyuan Niu, Chenxin Liu, Meixia Ren, Kun Sun, Qingzhong Xiao, ZHANG Li',
+        authors: 'Mei Yang, Qishan Chen, Li Mei, Guanmei Wen, Weiwei An, Xinmiao Zhou, Kaiyuan Niu, Chenxin Liu, Meixia Ren, Kun Sun, Qingzhong Xiao, Li Zhang',
         venue: 'British Journal of Pharmacology (2021)',
         img: '/assets/cards/art-network.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1111/bph.15583' }],
@@ -299,35 +299,35 @@ export const team: TeamMember[] = [
     publications: [
       {
         title: 'Foxs1-mediated transformation of CD34+ fibroblast to myCAFs promotes tumor growth',
-        authors: 'Junyao Yang, Ting Chen, ZHANG Run, Jing Xu, Xinghe Zhao, YANG Mei, Zheyi Chen, SUN Shasha, Xiaocui Chen, Shuqiong Zhang, Liujun Jiang, Yingxia Zheng, Yanhua Hu, Qingbo Xu, Wei Lin, Lisong Shen, ZHANG Li',
+        authors: 'Junyao Yang, Ting Chen, Run Zhang, Jing Xu, Xinghe Zhao, Mei Yang, Zheyi Chen, Shasha Sun, Xiaocui Chen, Shuqiong Zhang, Liujun Jiang, Yingxia Zheng, Yanhua Hu, Qingbo Xu, Wei Lin, Lisong Shen, Li Zhang',
         venue: 'EMBO Molecular Medicine (2026)',
         img: '/assets/cards/art-cells.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1038/s44321-026-00476-8' }],
       },
       {
         title: 'Commitment of adipose-resident c-kit+ progenitors to brown adipocytes contributes to adipose tissue homeostasis and remodeling',
-        authors: 'CHEN Qishan, Ya Yu, ZHANG Run, Qiaohang Zhao, Danqing Yu, Chun Feng, Jiaojiao Zhou, Meng Luo, YANG Mei, SUN Shasha, ZHANG Li, Min Jin',
+        authors: 'Qishan Chen, Ya Yu, Run Zhang, Qiaohang Zhao, Danqing Yu, Chun Feng, Jiaojiao Zhou, Meng Luo, Mei Yang, Shasha Sun, Li Zhang, Min Jin',
         venue: 'Nature Communications (2025)',
         img: '/assets/cards/art-fluid.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1038/s41467-025-60754-w' }],
       },
       {
         title: 'Nrf3-Mediated Mitochondrial Superoxide Promotes Cardiomyocyte Apoptosis and Impairs Cardiac Functions by Suppressing Pitx2',
-        authors: 'CHEN Qishan, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, YANG Mei, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, ZHANG Li',
+        authors: 'Qishan Chen, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, Mei Yang, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, Li Zhang',
         venue: 'Circulation (2025)',
         img: '/assets/cards/nrf3-cover.png',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCULATIONAHA.124.070286' }],
       },
       {
         title: 'Novel Roles of Nrf3-Trim5 Axis in Vascular Smooth Muscle Cell Dysfunctions and Neointimal Hyperplasia',
-        authors: 'CHEN Qishan, SUN Shasha, SHI Zhenning, WANG Leyu, WANG Yumeng, ZHENG Ancheng, XU Xiaolei, YANG Mei, SUN Kun, XIAO Qingzhong, ZHANG Li',
+        authors: 'Qishan Chen, Shasha Sun, Zhenning Shi, Leyu Wang, Yumeng Wang, Ancheng Zheng, Xiaolei Xu, Mei Yang, Kun Sun, Qingzhong Xiao, Li Zhang',
         venue: 'Cardiovascular Research (2025)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1093/cvr/cvaf084' }],
       },
       {
         title: 'Causal Role for Neutrophil Elastase in Thoracic Aortic Dissection in Mice',
-        authors: 'YANG Mei, Xinmiao Zhou, Stuart W.A. Pearce, Zhisheng Yang, CHEN Qishan, Kaiyuan Niu, Chenxin Liu, Jun Luo, Dan Li, Yue Shao, Cheng Zhang, Dan Chen, Qingchen Wu, Pedro R. Cutillas, Lin Zhao, Qingzhong Xiao, ZHANG Li',
+        authors: 'Mei Yang, Xinmiao Zhou, Stuart W.A. Pearce, Zhisheng Yang, Qishan Chen, Kaiyuan Niu, Chenxin Liu, Jun Luo, Dan Li, Yue Shao, Cheng Zhang, Dan Chen, Qingchen Wu, Pedro R. Cutillas, Lin Zhao, Qingzhong Xiao, Li Zhang',
         venue: 'ATVB (2023)',
         img: '/assets/cards/ATVB-cover.png',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/ATVBAHA.123.319281' }],
@@ -335,7 +335,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Nonbone Marrow CD34+ Cells Are Crucial for Endothelial Repair of Injured Artery',
-        authors: 'JIANG Liujun, CHEN Ting, SUN Shasha, WANG Ruilin, DENG Jiacheng, LYU Lingxia, WU Hong, YANG Mei, PU Xiangyuan, DU Luping, CHEN Qishan, HU Yanhua, HU Xiaosheng, ZHOU Yijiang, XU Qingbo, ZHANG Li',
+        authors: 'Liujun Jiang, Ting Chen, Shasha Sun, Ruilin Wang, Jiacheng Deng, Lingxia Lyu, Hong Wu, Mei Yang, Xiangyuan Pu, Luping Du, Qishan Chen, Yanhua Hu, Xiaosheng Hu, Yijiang Zhou, Qingbo Xu, Li Zhang',
         venue: 'Circulation Research (2021)',
         img: '/assets/cards/art-vessel.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCRESAHA.121.319494' }],
@@ -358,7 +358,7 @@ export const team: TeamMember[] = [
     publications: [
       {
         title: 'Inhibition of Fap Promotes Cardiac Repair by Stabilizing BNP',
-        authors: 'SUN Yuxi, Mengqiu Ma, Dandan Cao, Ancheng Zheng, Yiying Zhang, Yang Su, Jianfang Wang, Yanhua Xu, Mi Zhou, Yansong Tang, Yifan Liu, Teng Ma, Aoyuan Fan, Xiaoying Zhang, Qiaoling Zhu, Jiachen Qin, Chunyang Mo, Yawei Xu, ZHANG Li, Dachun Xu, Rui Yue',
+        authors: 'Yuxi Sun, Mengqiu Ma, Dandan Cao, Ancheng Zheng, Yiying Zhang, Yang Su, Jianfang Wang, Yanhua Xu, Mi Zhou, Yansong Tang, Yifan Liu, Teng Ma, Aoyuan Fan, Xiaoying Zhang, Qiaoling Zhu, Jiachen Qin, Chunyang Mo, Yawei Xu, Li Zhang, Dachun Xu, Rui Yue',
         venue: 'Circulation Research (2023)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCRESAHA.122.320781' }],
@@ -397,14 +397,14 @@ export const team: TeamMember[] = [
     publications: [
       {
         title: 'Nrf3-Mediated Mitochondrial Superoxide Promotes Cardiomyocyte Apoptosis and Impairs Cardiac Functions by Suppressing Pitx2',
-        authors: 'CHEN Qishan, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, YANG Mei, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, ZHANG Li',
+        authors: 'Qishan Chen, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, Mei Yang, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, Li Zhang',
         venue: 'Circulation (2025)',
         img: '/assets/cards/nrf3-cover.png',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCULATIONAHA.124.070286' }],
       },
       {
         title: 'Novel Roles of Nrf3-Trim5 Axis in Vascular Smooth Muscle Cell Dysfunctions and Neointimal Hyperplasia',
-        authors: 'CHEN Qishan, SUN Shasha, SHI Zhenning, WANG Leyu, WANG Yumeng, ZHENG Ancheng, XU Xiaolei, YANG Mei, SUN Kun, XIAO Qingzhong, ZHANG Li',
+        authors: 'Qishan Chen, Shasha Sun, Zhenning Shi, Leyu Wang, Yumeng Wang, Ancheng Zheng, Xiaolei Xu, Mei Yang, Kun Sun, Qingzhong Xiao, Li Zhang',
         venue: 'Cardiovascular Research (2025)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1093/cvr/cvaf084' }],
@@ -427,14 +427,14 @@ export const team: TeamMember[] = [
     publications: [
       {
         title: 'Nrf3-Mediated Mitochondrial Superoxide Promotes Cardiomyocyte Apoptosis and Impairs Cardiac Functions by Suppressing Pitx2',
-        authors: 'CHEN Qishan, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, YANG Mei, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, ZHANG Li',
+        authors: 'Qishan Chen, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, Mei Yang, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, Li Zhang',
         venue: 'Circulation (2025)',
         img: '/assets/cards/nrf3-cover.png',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCULATIONAHA.124.070286' }],
       },
       {
         title: 'Novel Roles of Nrf3-Trim5 Axis in Vascular Smooth Muscle Cell Dysfunctions and Neointimal Hyperplasia',
-        authors: 'CHEN Qishan, SUN Shasha, SHI Zhenning, WANG Leyu, WANG Yumeng, ZHENG Ancheng, XU Xiaolei, YANG Mei, SUN Kun, XIAO Qingzhong, ZHANG Li',
+        authors: 'Qishan Chen, Shasha Sun, Zhenning Shi, Leyu Wang, Yumeng Wang, Ancheng Zheng, Xiaolei Xu, Mei Yang, Kun Sun, Qingzhong Xiao, Li Zhang',
         venue: 'Cardiovascular Research (2025)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1093/cvr/cvaf084' }],
@@ -457,7 +457,7 @@ export const team: TeamMember[] = [
     publications: [
       {
         title: 'Foxs1-mediated transformation of CD34+ fibroblast to myCAFs promotes tumor growth',
-        authors: 'Junyao Yang, Ting Chen, ZHANG Run, Jing Xu, Xinghe Zhao, YANG Mei, Zheyi Chen, SUN Shasha, Xiaocui Chen, Shuqiong Zhang, Liujun Jiang, Yingxia Zheng, Yanhua Hu, Qingbo Xu, Wei Lin, Lisong Shen, ZHANG Li',
+        authors: 'Junyao Yang, Ting Chen, Run Zhang, Jing Xu, Xinghe Zhao, Mei Yang, Zheyi Chen, Shasha Sun, Xiaocui Chen, Shuqiong Zhang, Liujun Jiang, Yingxia Zheng, Yanhua Hu, Qingbo Xu, Wei Lin, Lisong Shen, Li Zhang',
         venue: 'EMBO Molecular Medicine (2026)',
         img: '/assets/cards/art-cells.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1038/s44321-026-00476-8' }],
@@ -465,7 +465,7 @@ export const team: TeamMember[] = [
       },
       {
         title: 'Commitment of adipose-resident c-kit+ progenitors to brown adipocytes contributes to adipose tissue homeostasis and remodeling',
-        authors: 'CHEN Qishan, Ya Yu, ZHANG Run, Qiaohang Zhao, Danqing Yu, Chun Feng, Jiaojiao Zhou, Meng Luo, YANG Mei, SUN Shasha, ZHANG Li, Min Jin',
+        authors: 'Qishan Chen, Ya Yu, Run Zhang, Qiaohang Zhao, Danqing Yu, Chun Feng, Jiaojiao Zhou, Meng Luo, Mei Yang, Shasha Sun, Li Zhang, Min Jin',
         venue: 'Nature Communications (2025)',
         img: '/assets/cards/art-fluid.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1038/s41467-025-60754-w' }],
@@ -506,35 +506,35 @@ export const team: TeamMember[] = [
     publications: [
       {
         title: 'Foxs1-mediated transformation of CD34+ fibroblast to myCAFs promotes tumor growth',
-        authors: 'Junyao Yang, Ting Chen, ZHANG Run, Jing Xu, Xinghe Zhao, YANG Mei, Zheyi Chen, SUN Shasha, Xiaocui Chen, Shuqiong Zhang, Liujun Jiang, Yingxia Zheng, Yanhua Hu, Qingbo Xu, Wei Lin, Lisong Shen, ZHANG Li',
+        authors: 'Junyao Yang, Ting Chen, Run Zhang, Jing Xu, Xinghe Zhao, Mei Yang, Zheyi Chen, Shasha Sun, Xiaocui Chen, Shuqiong Zhang, Liujun Jiang, Yingxia Zheng, Yanhua Hu, Qingbo Xu, Wei Lin, Lisong Shen, Li Zhang',
         venue: 'EMBO Molecular Medicine (2026)',
         img: '/assets/cards/art-cells.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1038/s44321-026-00476-8' }],
       },
       {
         title: 'Commitment of adipose-resident c-kit+ progenitors to brown adipocytes contributes to adipose tissue homeostasis and remodeling',
-        authors: 'CHEN Qishan, Ya Yu, ZHANG Run, Qiaohang Zhao, Danqing Yu, Chun Feng, Jiaojiao Zhou, Meng Luo, YANG Mei, SUN Shasha, ZHANG Li, Min Jin',
+        authors: 'Qishan Chen, Ya Yu, Run Zhang, Qiaohang Zhao, Danqing Yu, Chun Feng, Jiaojiao Zhou, Meng Luo, Mei Yang, Shasha Sun, Li Zhang, Min Jin',
         venue: 'Nature Communications (2025)',
         img: '/assets/cards/art-fluid.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1038/s41467-025-60754-w' }],
       },
       {
         title: 'Nrf3-Mediated Mitochondrial Superoxide Promotes Cardiomyocyte Apoptosis and Impairs Cardiac Functions by Suppressing Pitx2',
-        authors: 'CHEN Qishan, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, YANG Mei, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, ZHANG Li',
+        authors: 'Qishan Chen, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, Mei Yang, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, Li Zhang',
         venue: 'Circulation (2025)',
         img: '/assets/cards/nrf3-cover.png',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCULATIONAHA.124.070286' }],
       },
       {
         title: 'Novel Roles of Nrf3-Trim5 Axis in Vascular Smooth Muscle Cell Dysfunctions and Neointimal Hyperplasia',
-        authors: 'CHEN Qishan, SUN Shasha, SHI Zhenning, WANG Leyu, WANG Yumeng, ZHENG Ancheng, XU Xiaolei, YANG Mei, SUN Kun, XIAO Qingzhong, ZHANG Li',
+        authors: 'Qishan Chen, Shasha Sun, Zhenning Shi, Leyu Wang, Yumeng Wang, Ancheng Zheng, Xiaolei Xu, Mei Yang, Kun Sun, Qingzhong Xiao, Li Zhang',
         venue: 'Cardiovascular Research (2025)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1093/cvr/cvaf084' }],
       },
       {
         title: 'Nonbone Marrow CD34+ Cells Are Crucial for Endothelial Repair of Injured Artery',
-        authors: 'JIANG Liujun, CHEN Ting, SUN Shasha, WANG Ruilin, DENG Jiacheng, LYU Lingxia, WU Hong, YANG Mei, PU Xiangyuan, DU Luping, CHEN Qishan, HU Yanhua, HU Xiaosheng, ZHOU Yijiang, XU Qingbo, ZHANG Li',
+        authors: 'Liujun Jiang, Ting Chen, Shasha Sun, Ruilin Wang, Jiacheng Deng, Lingxia Lyu, Hong Wu, Mei Yang, Xiangyuan Pu, Luping Du, Qishan Chen, Yanhua Hu, Xiaosheng Hu, Yijiang Zhou, Qingbo Xu, Li Zhang',
         venue: 'Circulation Research (2021)',
         img: '/assets/cards/art-vessel.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCRESAHA.121.319494' }],
@@ -557,21 +557,21 @@ export const team: TeamMember[] = [
     publications: [
       {
         title: 'Nrf3-Mediated Mitochondrial Superoxide Promotes Cardiomyocyte Apoptosis and Impairs Cardiac Functions by Suppressing Pitx2',
-        authors: 'CHEN Qishan, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, YANG Mei, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, ZHANG Li',
+        authors: 'Qishan Chen, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, Mei Yang, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, Li Zhang',
         venue: 'Circulation (2025)',
         img: '/assets/cards/nrf3-cover.png',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCULATIONAHA.124.070286' }],
       },
       {
         title: 'Novel Roles of Nrf3-Trim5 Axis in Vascular Smooth Muscle Cell Dysfunctions and Neointimal Hyperplasia',
-        authors: 'CHEN Qishan, SUN Shasha, SHI Zhenning, WANG Leyu, WANG Yumeng, ZHENG Ancheng, XU Xiaolei, YANG Mei, SUN Kun, XIAO Qingzhong, ZHANG Li',
+        authors: 'Qishan Chen, Shasha Sun, Zhenning Shi, Leyu Wang, Yumeng Wang, Ancheng Zheng, Xiaolei Xu, Mei Yang, Kun Sun, Qingzhong Xiao, Li Zhang',
         venue: 'Cardiovascular Research (2025)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1093/cvr/cvaf084' }],
       },
       {
         title: 'Inhibition of Fap Promotes Cardiac Repair by Stabilizing BNP',
-        authors: 'SUN Yuxi, Mengqiu Ma, Dandan Cao, Ancheng Zheng, Yiying Zhang, Yang Su, Jianfang Wang, Yanhua Xu, Mi Zhou, Yansong Tang, Yifan Liu, Teng Ma, Aoyuan Fan, Xiaoying Zhang, Qiaoling Zhu, Jiachen Qin, Chunyang Mo, Yawei Xu, ZHANG Li, Dachun Xu, Rui Yue',
+        authors: 'Yuxi Sun, Mengqiu Ma, Dandan Cao, Ancheng Zheng, Yiying Zhang, Yang Su, Jianfang Wang, Yanhua Xu, Mi Zhou, Yansong Tang, Yifan Liu, Teng Ma, Aoyuan Fan, Xiaoying Zhang, Qiaoling Zhu, Jiachen Qin, Chunyang Mo, Yawei Xu, Li Zhang, Dachun Xu, Rui Yue',
         venue: 'Circulation Research (2023)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCRESAHA.122.320781' }],

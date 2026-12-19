@@ -17,7 +17,7 @@ authors:
   - "Xiangyuan Pu"
   - "Xiaosheng Hu"
   - "Qingbo Xu"
-  - "ZHANG Li"
+  - "Li Zhang"
   - "Weidong Li"
 tags:
   - "CD34+ PI16+ Progenitors"

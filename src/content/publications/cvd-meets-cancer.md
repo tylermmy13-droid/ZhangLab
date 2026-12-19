@@ -10,7 +10,7 @@ authors:
   - "Jing Wang"
   - "Meng Luo"
   - "Jiaojiao Zhou"
-  - "CHEN Qishan"
+  - "Qishan Chen"
 tags:
   - "Cardio-oncology"
   - "Epidemiology"

@@ -4,11 +4,11 @@ description: "Neutrophil elastase drives thoracic aortic dissection in mice. Def
 pubDate: 2023-08-17
 venue: "Arteriosclerosis, Thrombosis, and Vascular Biology"
 authors:
-  - "YANG Mei"
+  - "Mei Yang"
   - "Xinmiao Zhou"
   - "Stuart W. A. Pearce"
   - "Zhisheng Yang"
-  - "CHEN Qishan"
+  - "Qishan Chen"
   - "Kaiyuan Niu"
   - "Chenxin Liu"
   - "Jun Luo"
@@ -20,7 +20,7 @@ authors:
   - "Pedro R. Cutillas"
   - "Lin Zhao"
   - "Qingzhong Xiao"
-  - "ZHANG Li"
+  - "Li Zhang"
 tags:
   - "Thoracic Aortic Dissection"
   - "Neutrophil Elastase"

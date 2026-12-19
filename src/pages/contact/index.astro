@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import StudentInquiry from '../../components/StudentInquiry.astro';
 ---
 <BaseLayout title="Contact | Zhang Lab" description="Contact Zhang Lab at Xinhua Hospital." bodyClass="home-warm">
   <main class="publication-archive">
@@ -9,8 +10,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       </div>
     </section>
 
-    <section class="section contact-section">
-      <div class="container contact-list">
+    <section class="section container contact-section">
+      <StudentInquiry />
+      <div class="contact-list">
         <a class="contact-pill" href="mailto:li.zhang@shsmu.edu.cn" aria-label="Email li.zhang@shsmu.edu.cn">
           <span class="contact-pill-name" data-en="ZHANG Li" data-zh="张力">张力</span>
           <span class="contact-pill-email">
@@ -57,10 +59,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 </BaseLayout>
 
 <style>
-  .contact-section { padding-top: 32px; }
+  .contact-section { max-width: 960px; }
   .contact-list {
-    display: block;
-    max-width: 960px;
+    margin-top: 24px;
     padding: 8px 36px 36px;
     border: 1px solid var(--rule-soft);
     border-radius: var(--radius);

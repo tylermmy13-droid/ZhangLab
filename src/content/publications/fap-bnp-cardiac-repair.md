@@ -4,10 +4,10 @@ description: "Fibroblast activation protein (Fap) cleaves B-type natriuretic pep
 pubDate: 2023-02-09
 venue: "Circulation Research"
 authors:
-  - "SUN Yuxi"
+  - "Yuxi Sun"
   - "Mengqiu Ma"
   - "Dandan Cao"
-  - "ZHENG Ancheng"
+  - "Ancheng Zheng"
   - "Yiying Zhang"
   - "Yang Su"
   - "Jianfang Wang"
@@ -22,7 +22,7 @@ authors:
   - "Jiachen Qin"
   - "Chunyang Mo"
   - "Yawei Xu"
-  - "ZHANG Li"
+  - "Li Zhang"
   - "Dachun Xu"
   - "Rui Yue"
 tags:

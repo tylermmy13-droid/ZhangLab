@@ -9,7 +9,7 @@ authors:
   - "Yu Wu"
   - "Qiaohang Zhao"
   - "Yumeng Guo"
-  - "ZHANG Li"
+  - "Li Zhang"
   - "Min Jin"
   - "Yufang Zheng"
 tags:

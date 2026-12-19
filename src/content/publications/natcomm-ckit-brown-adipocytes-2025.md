@@ -4,17 +4,17 @@ description: "Genetic lineage tracing and single-nucleus RNA sequencing demonstr
 pubDate: 2025-07-01
 venue: "Nature Communications"
 authors:
-  - "CHEN Qishan"
+  - "Qishan Chen"
   - "Ya Yu"
-  - "ZHANG Run"
+  - "Run Zhang"
   - "Qiaohang Zhao"
   - "Danqing Yu"
   - "Chun Feng"
   - "Jiaojiao Zhou"
   - "Meng Luo"
-  - "YANG Mei"
-  - "SUN Shasha"
-  - "ZHANG Li"
+  - "Mei Yang"
+  - "Shasha Sun"
+  - "Li Zhang"
   - "Min Jin"
 tags:
   - "c-kit+ Progenitors"

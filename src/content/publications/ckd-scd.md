@@ -15,7 +15,7 @@ authors:
   - "Yan Chen"
   - "Jingjing Cai"
   - "Hong Yuan"
-  - "ZHANG Li"
+  - "Li Zhang"
   - "Yao Lu"
 tags:
   - "Chronic Kidney Disease"
