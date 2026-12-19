@@ -1,13 +1,75 @@
+---
+const slides = [
+  { image: 'cardiovascular-figure.jpg', zh: '血管生物学荧光显微图', en: 'Vascular fluorescence microscopy', credit: 'Zhang Lab' },
+  { image: 'arterial-lineage.webp', zh: '血管细胞谱系追踪', en: 'Vascular cell lineage tracing', credit: 'Xu et al., Theranostics, 2025' },
+  { image: 'thoracic-aorta.webp', zh: '小鼠胸主动脉弹力纤维染色', en: 'Elastin staining of the mouse thoracic aorta', credit: 'Yang et al., ATVB, 2023' },
+  { image: 'fibroblast-markers.webp', zh: '成纤维细胞免疫荧光染色', en: 'Immunofluorescence staining of fibroblasts', credit: 'Yang et al., EMBO Molecular Medicine, 2026' },
+];
+---
 <section class="home-hero">
   <div class="container home-hero-grid">
     <div class="home-hero-content">
       <h1 class="home-hero-title" data-en="Exploring the Future of&lt;br&gt;&lt;span class='hero-emphasis'&gt;Cardiovascular Medicine&lt;/span&gt;" data-zh="探索&lt;span class='hero-emphasis'&gt;心血管医学&lt;/span&gt;的未来">探索<span class="hero-emphasis">心血管医学</span>的未来</h1>
     </div>
-    <figure class="hero-micrograph">
-      <img src="/assets/home/cardiovascular-figure.jpg" width="1079" height="536" alt="血管生物学荧光显微图 / Vascular fluorescence microscopy" fetchpriority="high" />
-    </figure>
+    <div class="home-hero-media">
+      <div class="slides" aria-live="off">
+        {slides.map((slide, i) => (
+          <figure hidden={i !== 0}>
+            <img src={`/assets/home/${slide.image}`} alt="" fetchpriority={i === 0 ? 'high' : 'low'} />
+            <figcaption class="sr">
+              <span data-en={slide.en} data-zh={slide.zh}>{slide.zh}</span>
+              <span>{slide.credit}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <div class="controls" hidden>
+        <button type="button" class="previous"><span aria-hidden="true">←</span><span class="sr" data-en="Previous image" data-zh="上一张">上一张</span></button>
+        <button type="button" class="rotation">
+          <span class="pause"><span aria-hidden="true">Ⅱ</span><span class="sr" data-en="Pause slideshow" data-zh="暂停轮换">暂停轮换</span></span>
+          <span class="play" hidden><span aria-hidden="true">▶</span><span class="sr" data-en="Play slideshow" data-zh="播放轮换">播放轮换</span></span>
+        </button>
+        <button type="button" class="next"><span aria-hidden="true">→</span><span class="sr" data-en="Next image" data-zh="下一张">下一张</span></button>
+      </div>
+    </div>
   </div>
 </section>
+
+<script>
+  const gallery = document.querySelector<HTMLElement>('.home-hero-media')!;
+  const track = gallery.querySelector<HTMLElement>('.slides')!;
+  const figures = track.querySelectorAll('figure');
+  const controls = gallery.querySelector<HTMLElement>('.controls')!;
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  let current = 0;
+  let timer: number | undefined;
+
+  function show(step: number) {
+    figures[current].hidden = true;
+    current = (current + step + figures.length) % figures.length;
+    figures[current].hidden = false;
+  }
+
+  function rotate(enabled: boolean) {
+    clearInterval(timer);
+    timer = enabled ? window.setInterval(() => {
+      if (!document.hidden && !(matchMedia('(hover: hover)').matches && gallery.matches(':hover'))) show(1);
+    }, 8000) : undefined;
+    track.setAttribute('aria-live', enabled ? 'off' : 'polite');
+    controls.querySelector<HTMLElement>('.pause')!.hidden = !enabled;
+    controls.querySelector<HTMLElement>('.play')!.hidden = enabled;
+  }
+
+  controls.querySelector('.previous')!.addEventListener('click', () => { rotate(false); show(-1); });
+  controls.querySelector('.next')!.addEventListener('click', () => { rotate(false); show(1); });
+  controls.querySelector('.rotation')!.addEventListener('click', () => rotate(timer === undefined));
+  controls.addEventListener('focusin', (event) => {
+    if (event.target instanceof Element && event.target.matches(':focus-visible')) rotate(false);
+  });
+  reducedMotion.addEventListener('change', () => rotate(false));
+  rotate(!reducedMotion.matches);
+  controls.hidden = false;
+</script>
 
 <style>
   .home-hero {
@@ -33,14 +95,35 @@
     letter-spacing: -0.025em;
     white-space: nowrap;
   }
+  .home-hero-title:lang(zh) { letter-spacing: 0.025em; }
   .home-hero-title:lang(en) { font-size: min(3.52vw, 53px); }
   .home-hero-title :global(.hero-emphasis) {
     text-decoration: underline var(--accent) 0.07em;
     text-underline-offset: 0.21em;
     text-decoration-skip-ink: none;
   }
-  .hero-micrograph { margin: 0; min-width: 0; }
-  .hero-micrograph img { display: block; width: 100%; height: auto; border-radius: 6px; }
+  .home-hero-media { min-width: 0; position: relative; }
+  .slides figure { margin: 0; }
+  .slides img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    border-radius: var(--radius);
+  }
+  .controls:not([hidden]) { display: flex; justify-content: center; gap: 4px; }
+  .controls button {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+    font-size: 21px;
+  }
+  .controls .rotation { font-size: 14px; }
+  .controls button:hover { background: var(--sage); color: var(--accent); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   @media (max-width: 820px) {
     .home-hero { min-height: auto; }
     .home-hero-grid { grid-template-columns: 1fr; gap: 40px; }
