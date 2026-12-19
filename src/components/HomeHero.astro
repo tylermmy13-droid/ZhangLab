@@ -14,7 +14,7 @@ const slides = [
     <div class="home-hero-media">
       <div class="slides" aria-live="off">
         {slides.map((slide, i) => (
-          <figure hidden={i !== 0}>
+          <figure aria-hidden={i !== 0}>
             <img src={`/assets/home/${slide.image}`} alt="" fetchpriority={i === 0 ? 'high' : 'low'} />
             <figcaption class="sr">
               <span data-en={slide.en} data-zh={slide.zh}>{slide.zh}</span>
@@ -45,9 +45,13 @@ const slides = [
   let timer: number | undefined;
 
   function show(step: number) {
-    figures[current].hidden = true;
+    const outgoing = figures[current];
+    outgoing.setAttribute('aria-hidden', 'true');
     current = (current + step + figures.length) % figures.length;
-    figures[current].hidden = false;
+    figures[current].setAttribute('aria-hidden', 'false');
+    track.dataset.direction = step > 0 ? 'next' : 'previous';
+    track.querySelector('.leaving')?.classList.remove('leaving');
+    outgoing.classList.add('leaving');
   }
 
   function rotate(enabled: boolean) {
@@ -103,12 +107,36 @@ const slides = [
     text-decoration-skip-ink: none;
   }
   .home-hero-media { min-width: 0; position: relative; }
-  .slides figure { margin: 0; }
+  .slides { display: grid; perspective: 1600px; margin-bottom: 12px; }
+  .slides figure {
+    grid-area: 1 / 1;
+    min-width: 0;
+    margin: 0;
+    padding: clamp(8px, 0.9vw, 14px);
+    background: linear-gradient(105deg, var(--paper-deep), var(--paper) 35%, var(--sage));
+    box-shadow: 0 1px 2px #112d471a, 0 8px 20px #112d470d;
+  }
+  .slides figure[aria-hidden="true"] { visibility: hidden; }
+  @media (prefers-reduced-motion: no-preference) {
+    .slides { --turn: -90deg; --half-turn: 260ms; }
+    .slides[data-direction="previous"] { --turn: 90deg; }
+    .slides .leaving { animation: turn-away var(--half-turn) ease-in; }
+    .slides[data-direction] figure[aria-hidden="false"] {
+      animation: turn-in var(--half-turn) ease-out var(--half-turn) backwards;
+    }
+    @keyframes turn-away {
+      from { visibility: visible; transform: rotateY(0); }
+      to { visibility: hidden; transform: rotateY(var(--turn)); }
+    }
+    @keyframes turn-in {
+      from { visibility: hidden; transform: rotateY(calc(-1 * var(--turn))); }
+      to { visibility: visible; transform: rotateY(0); }
+    }
+  }
   .slides img {
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: contain;
-    border-radius: var(--radius);
   }
   .controls:not([hidden]) { display: flex; justify-content: center; gap: 4px; }
   .controls button {
