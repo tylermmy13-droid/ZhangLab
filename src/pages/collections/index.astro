@@ -6,6 +6,11 @@ const collectionItems = (await getCollection('collections'))
   .filter((item) => !item.data.draft)
   .sort((a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf());
 
+const intro = {
+  zh: '课题组围绕冠心病和心力衰竭的临床问题，研究血管损伤修复与心肌梗死后的心室重构。我们利用单细胞测序和遗传谱系示踪，研究哪些细胞参与受损血管内皮的再生，以及这些细胞如何分化。课题组还与工程团队合作，探索如何用毫米波雷达监测心脏活动，用人工智能辅助心血管疾病诊疗。',
+  en: 'Our research on coronary artery disease and heart failure focuses on vascular repair and ventricular remodeling after myocardial infarction. We use single-cell sequencing and genetic lineage tracing to study where the cells that repair blood vessels come from and how they differentiate. We also work with engineers to explore radar-based cardiac monitoring and the use of AI in cardiovascular care.',
+};
+
 const funding = [
   {
     year: '2023',
@@ -22,7 +27,7 @@ const funding = [
     titleEn: 'National Key R&D Program — Stem Cell Research and Organ Repair',
     detailZh: '特定环境条件下干细胞对心血管功能的重塑',
     detailEn: 'Remodeling of cardiovascular function by stem cells under specific environmental conditions',
-    metaZh: '立项总经费 2800 万元 · 首席科学家：张力',
+    metaZh: '立项总经费 2,800 万元 · 首席科学家：张力',
     metaEn: 'Total project funding: CNY 28 million · Chief Scientist: ZHANG Li',
   },
   {
@@ -93,61 +98,62 @@ const awards = [
     metaEn: 'ZHANG Li',
   },
 ];
+
+const highlights = [
+  {
+    id: 'funding', titleZh: '科研项目', titleEn: 'Research Funding', items: funding,
+    noteZh: '课题组主持国家自然科学基金项目共 9 项，包括杰出青年科学基金、重点项目、重点国际（地区）合作研究项目及血管重大研究计划重点集成和培养项目，科研总经费超过 5,000 万元。',
+    noteEn: 'The group holds nine National Natural Science Foundation of China grants, including the Distinguished Young Scholars Fund, Key Program, Key International Cooperation Program, and the Major Research Plan on Vascular Integration and Cultivation Project, with total research funding above CNY 50 million.',
+  },
+  {
+    id: 'awards', titleZh: '获奖与荣誉', titleEn: 'Awards & Honors', items: awards,
+    noteZh: '陈齐山入选国家高层次人才特殊支持计划“青年拔尖人才”、上海市“东方英才”及上海市高水平地方高校创新团队。',
+    noteEn: 'CHEN Qishan has been recognized under the National High-Level Talent Special Support Program (Young Top-Notch Talent), the Shanghai Oriental Talent Program, and the Shanghai High-Level Local University Innovation Team.',
+  },
+];
 ---
-<BaseLayout title="Research Areas | Zhang Lab" description="Five research areas in cardiovascular medicine." bodyClass="home-warm">
+<BaseLayout title="About | Zhang Lab" description="The ZHANG Li and CHEN Qishan Research Group at Xinhua Hospital studies vascular repair, cardiac remodeling, and cardiovascular disease." bodyClass="home-warm">
   <main class="collection-archive">
     <section class="collection-hero">
       <div class="container collection-hero-inner">
-        <h1 class="collection-title" data-en="Research Areas" data-zh="研究方向">研究方向</h1>
+        <h1 class="collection-title" data-en="ZHANG Li &amp; CHEN Qishan Research Group" data-zh="张力/陈齐山课题组">张力/陈齐山课题组</h1>
+        <p class="affiliation" data-en="Department of Cardiology, Xinhua Hospital Affiliated to Shanghai Jiao Tong University School of Medicine" data-zh="上海交通大学医学院附属新华医院&lt;span&gt;心血管内科&lt;/span&gt;">上海交通大学医学院附属新华医院<span>心血管内科</span></p>
+        <p class="group-intro" data-en={intro.en} data-zh={intro.zh}>{intro.zh}</p>
+        <a class="directions-link" href="#directions">
+          <span data-en="View research areas" data-zh="查看研究方向">查看研究方向</span>
+          <span aria-hidden="true">↓</span>
+        </a>
       </div>
     </section>
 
-    <section class="section funding-section" aria-labelledby="funding-title">
-      <div class="container">
-        <h2 id="funding-title" class="section-title" data-en="Funding & Awards" data-zh="科研项目与获奖">科研项目与获奖</h2>
-        <div class="funding-grid">
-          <div>
-            <h3 class="funding-col-title" data-en="Research Funding" data-zh="科研项目">科研项目</h3>
-            <ol class="funding-list">
-              {funding.map((item) => (
-                <li class="funding-item">
-                  <span class="funding-year">{item.year}</span>
-                  <div>
-                    <p class="funding-item-title" data-en={item.titleEn} data-zh={item.titleZh}>{item.titleZh}</p>
-                    {item.detailZh && (
-                      <p class="funding-item-detail" data-en={item.detailEn} data-zh={item.detailZh}>{item.detailZh}</p>
-                    )}
-                    <p class="funding-item-meta" data-en={item.metaEn} data-zh={item.metaZh}>{item.metaZh}</p>
+    <div class="container funding-grid">
+      {highlights.map((group) => (
+        <section aria-labelledby={group.id}>
+          <h2 id={group.id} class="section-title" data-en={group.titleEn} data-zh={group.titleZh}>{group.titleZh}</h2>
+          <ol class="funding-list">
+            {group.items.map((item) => (
+              <li class="funding-item">
+                <time class="funding-year">{item.year}</time>
+                <div>
+                  <h3 data-en={item.titleEn} data-zh={item.titleZh}>{item.titleZh}</h3>
+                  {item.detailZh && <p data-en={item.detailEn} data-zh={item.detailZh}>{item.detailZh}</p>}
+                  <div class="funding-meta">
+                    {item.metaZh.split(' · ').map((part, i) => (
+                      <span data-en={item.metaEn.split(' · ')[i]} data-zh={part}>{part}</span>
+                    ))}
                   </div>
-                </li>
-              ))}
-            </ol>
-            <p class="funding-foot" data-en="The group holds nine National Natural Science Foundation of China grants, including the Distinguished Young Scholars Fund, Key Program, Key International Cooperation Program, and the Major Research Plan on Vascular Integration and Cultivation Project, with total research funding above CNY 50 million." data-zh="课题组主持国家自然科学基金项目共 9 项，包括杰出青年科学基金、重点项目、重点国际（地区）合作研究项目及血管重大研究计划重点集成和培养项目，科研总经费超过 5000 万元。">课题组主持国家自然科学基金项目共 9 项，包括杰出青年科学基金、重点项目、重点国际（地区）合作研究项目及血管重大研究计划重点集成和培养项目，科研总经费超过 5000 万元。</p>
-          </div>
-          <div>
-            <h3 class="funding-col-title" data-en="Awards & Honors" data-zh="获奖与荣誉">获奖与荣誉</h3>
-            <ol class="funding-list">
-              {awards.map((item) => (
-                <li class="funding-item">
-                  <span class="funding-year">{item.year}</span>
-                  <div>
-                    <p class="funding-item-title" data-en={item.titleEn} data-zh={item.titleZh}>{item.titleZh}</p>
-                    {item.detailZh && (
-                      <p class="funding-item-detail" data-en={item.detailEn} data-zh={item.detailZh}>{item.detailZh}</p>
-                    )}
-                    <p class="funding-item-meta" data-en={item.metaEn} data-zh={item.metaZh}>{item.metaZh}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-            <p class="funding-foot" data-en="CHEN Qishan has been recognized under the National High-Level Talent Special Support Program (Young Top-Notch Talent), the Shanghai Oriental Talent Program, and the Shanghai High-Level Local University Innovation Team." data-zh="陈齐山入选国家高层次人才特殊支持计划“青年拔尖人才”、上海市“东方英才”及上海市高水平地方高校创新团队。">陈齐山入选国家高层次人才特殊支持计划“青年拔尖人才”、上海市“东方英才”及上海市高水平地方高校创新团队。</p>
-          </div>
-        </div>
-      </div>
-    </section>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <p class="funding-foot" data-en={group.noteEn} data-zh={group.noteZh}>{group.noteZh}</p>
+        </section>
+      ))}
+    </div>
 
-    <section class="section directions-section">
+    <section class="section directions-section" id="directions" tabindex="-1" aria-labelledby="directions-title">
       <div class="container">
+        <h2 class="section-title" id="directions-title" data-en="Research Focus" data-zh="主要研究方向">主要研究方向</h2>
         <div class="directions-list">
           {collectionItems.map((item, index) => {
             const num = String(index + 1).padStart(2, '0');
@@ -158,7 +164,7 @@ const awards = [
                 </div>
                 <div class="direction-card-body">
                   <span class="label">{num} · <span data-en={item.data.platform} data-zh={item.data.platformZh}>{item.data.platformZh}</span></span>
-                  <h2 class="direction-card-title" data-en={item.data.title} data-zh={item.data.titleZh}>{item.data.titleZh}</h2>
+                  <h3 class="direction-card-title" data-en={item.data.title} data-zh={item.data.titleZh}>{item.data.titleZh}</h3>
                   <p class="direction-card-desc" data-en={item.data.description} data-zh={item.data.descriptionZh}>{item.data.descriptionZh}</p>
                 </div>
               </a>
@@ -171,43 +177,60 @@ const awards = [
 </BaseLayout>
 
 <style>
-  .funding-section { padding: clamp(36px, 4vw, 52px) 0 0; }
-  .funding-grid { display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr); gap: clamp(28px, 4.5vw, 64px); margin-top: 28px; }
-  .funding-col-title {
-    margin: 0 0 12px;
-    font-family: var(--font-title);
-    font-size: var(--fs-h3);
-    font-weight: 700;
-    line-height: 1.3;
+  :global(html:has(#directions:target)) { scroll-behavior: auto; }
+  .collection-hero-inner { gap: 12px; }
+  .affiliation { margin: 0; color: var(--accent); font-size: clamp(15px, 4.4vw, var(--fs-h4)); font-weight: 600; text-wrap: pretty; }
+  .affiliation :global(span) { white-space: nowrap; }
+  .group-intro { max-width: 54em; margin: 8px 0 0; color: var(--slate); font-size: var(--fs-prose); line-height: 1.8; text-wrap: pretty; }
+  .directions-link { display: flex; gap: 8px; color: var(--accent); font-weight: 600; }
+  @media (min-width: 960px) {
+    .collection-hero-inner { grid-template-columns: 1fr auto; align-items: baseline; }
+    .affiliation, .group-intro { grid-column: 1 / -1; }
+    .directions-link { grid-area: 1 / 2; }
   }
-  .funding-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule-soft); }
+  .directions-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .funding-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: clamp(32px, 5vw, 72px);
+    padding-block: clamp(28px, 3vw, 44px);
+  }
+  .funding-grid section { display: flex; flex-direction: column; }
+  .funding-list { display: grid; flex: 1; list-style: none; margin: 18px 0 0; padding: 0; }
   .funding-item {
     display: grid;
-    grid-template-columns: 4.1rem minmax(0, 1fr);
-    gap: 2px 16px;
-    padding: 15px 0 16px;
-    border-bottom: 1px solid var(--rule-soft);
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+    gap: 16px;
+    align-content: center;
+    padding: 15px 0;
+    border-top: 1px solid var(--rule-soft);
   }
-  .funding-year {
-    color: var(--clay);
-    font-family: var(--font-title);
-    font-size: calc(var(--fs-body) + 2px);
-    font-weight: 700;
-    line-height: 1.45;
+  .funding-year { color: var(--accent); font: 700 21px/1.25 var(--font-title); font-variant-numeric: tabular-nums; }
+  .funding-item h3 { margin: 0; font-size: var(--fs-h4); line-height: 1.5; text-wrap: pretty; }
+  .funding-item p { margin: 4px 0 0; color: var(--muted); font-size: 15px; line-height: 1.6; text-wrap: pretty; }
+  .funding-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 16px;
+    margin-top: 5px;
+    color: var(--faint);
+    font-size: var(--fs-small);
+    line-height: 1.55;
     font-variant-numeric: tabular-nums;
   }
-  .funding-item-title, .funding-item-detail, .funding-item-meta { margin: 0; text-wrap: pretty; }
-  .funding-item-title { font-size: calc(var(--fs-body) + 1px); font-weight: 700; line-height: 1.5; color: var(--ink); }
-  .funding-item-detail { margin-top: 3px; font-size: calc(var(--fs-body) - 1px); line-height: 1.6; color: var(--muted); }
-  .funding-item-meta { margin-top: 5px; color: var(--faint); font-size: var(--fs-small); line-height: 1.55; font-variant-numeric: tabular-nums; }
-  .funding-foot { margin: 16px 0 0; color: var(--muted); font-size: var(--fs-small); line-height: 1.7; }
-  .directions-section { padding-top: 36px; padding-bottom: 96px; }
-  @media (max-width: 860px) {
-    .funding-grid { grid-template-columns: 1fr; gap: 32px; }
+  .funding-meta span { text-wrap: balance; }
+  .funding-foot {
+    margin: 0;
+    padding: 14px 18px;
+    background: var(--paper-deep);
+    color: var(--accent-deep);
+    font-size: var(--fs-small);
+    line-height: 1.7;
+    border-radius: var(--radius);
   }
-  @media (max-width: 700px) {
-    .funding-item { grid-template-columns: 3.6rem minmax(0, 1fr); gap: 2px 12px; }
-    .directions-list { grid-template-columns: 1fr; gap: 18px; }
+  .directions-section { padding-top: 0; padding-bottom: 96px; scroll-margin-top: calc(var(--header-h) + 16px); }
+  .directions-section .section-title { max-width: none; border-top: 1px solid var(--ink); padding-top: 24px; margin-bottom: 24px; }
+  .directions-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
   .direction-card {
     display: flex;
     flex-direction: column;
@@ -242,7 +265,15 @@ const awards = [
   .direction-card-desc { margin: 0; color: var(--muted); font-size: var(--fs-body); line-height: 1.68; }
   .direction-card:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); }
   .direction-card:last-child .direction-card-media img { height: 100%; aspect-ratio: auto; }
+  @media (max-width: 860px) {
+    .funding-grid { grid-template-columns: 1fr; }
+  }
   @media (max-width: 700px) {
+    .directions-link { font-size: var(--fs-small); }
+    .funding-item { grid-template-columns: 2.75rem minmax(0, 1fr); gap: 12px; }
+    .funding-year { font-size: 18px; line-height: 1.45; }
+    .funding-meta, .funding-item p { margin-left: -3.5rem; }
+    .funding-item p { margin-top: 8px; }
     .directions-list { grid-template-columns: 1fr; gap: 18px; }
     .direction-card:last-child { display: flex; }
     .direction-card:last-child .direction-card-media img { height: auto; aspect-ratio: 16 / 9; }
