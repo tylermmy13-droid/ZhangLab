@@ -22,7 +22,7 @@ tags:
   - "Cardiometabolic"
   - "Lineage Tracing"
   - "Single-Nucleus RNA-seq"
-image: "/assets/cards/art-fluid.jpg"
+image: "/assets/cards/journal-natcomm-ckit-brown-adipocytes-2025.webp"
 paperUrl: "https://doi.org/10.1038/s41467-025-60754-w"
 draft: false
 ---

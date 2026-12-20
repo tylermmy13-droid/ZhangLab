@@ -22,7 +22,7 @@ tags:
   - "Neointimal Hyperplasia"
   - "Vascular Remodeling"
   - "Proliferation"
-image: "/assets/cards/art-glass.jpg"
+image: "/assets/cards/journal-nrf3-trim5-neointimal.webp"
 paperUrl: "https://doi.org/10.1093/cvr/cvaf084"
 draft: false
 ---

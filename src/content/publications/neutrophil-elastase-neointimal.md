@@ -21,7 +21,7 @@ tags:
   - "Neointimal Hyperplasia"
   - "Smooth Muscle Cell"
   - "TLR4"
-image: "/assets/cards/art-network.jpg"
+image: "/assets/cards/journal-neutrophil-elastase-neointimal.webp"
 paperUrl: "https://doi.org/10.1111/bph.15583"
 draft: false
 ---

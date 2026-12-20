@@ -28,7 +28,7 @@ tags:
   - "Heart Transplantation"
   - "Single-Cell RNA-seq"
   - "Allograft"
-image: "/assets/cards/art-vessel.jpg"
+image: "/assets/cards/journal-circres-cd34-allograft-fibrosis-2026.webp"
 paperUrl: "https://doi.org/10.1161/CIRCRESAHA.125.326558"
 draft: false
 ---

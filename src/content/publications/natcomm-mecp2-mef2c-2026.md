@@ -17,7 +17,7 @@ tags:
   - "MEF2C"
   - "Androgen Receptor"
   - "Developmental Biology"
-image: "/assets/cards/art-network.jpg"
+image: "/assets/cards/journal-natcomm-mecp2-mef2c-2026.webp"
 paperUrl: "https://doi.org/10.1038/s41467-026-72942-3"
 draft: false
 ---

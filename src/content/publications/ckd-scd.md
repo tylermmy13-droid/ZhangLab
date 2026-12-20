@@ -24,7 +24,7 @@ tags:
   - "Epidemiology"
   - "Proteomics"
   - "Risk Stratification"
-image: "/assets/cards/art-waves.jpg"
+image: "/assets/cards/journal-ckd-scd.webp"
 paperUrl: "https://doi.org/10.1038/s41467-025-64254-9"
 draft: false
 ---

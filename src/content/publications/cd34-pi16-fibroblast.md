@@ -27,7 +27,7 @@ tags:
   - "CCL11/CCR3"
   - "PI3K/AKT"
   - "Fibroblast"
-image: "/assets/cards/art-flow.jpg"
+image: "/assets/cards/journal-cd34-pi16-fibroblast.webp"
 paperUrl: "https://doi.org/10.7150/thno.104650"
 draft: false
 ---

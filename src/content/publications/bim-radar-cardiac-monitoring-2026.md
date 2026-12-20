@@ -15,7 +15,7 @@ tags:
   - "Millimeter-Wave Radar"
   - "Heart Rate Variability"
   - "Review"
-image: "/assets/cards/art-glass.jpg"
+image: "/assets/cards/journal-bim-radar-cardiac-monitoring-2026.webp"
 paperUrl: "https://doi.org/10.64187/bim.2026.v1.i1.004"
 draft: false
 ---

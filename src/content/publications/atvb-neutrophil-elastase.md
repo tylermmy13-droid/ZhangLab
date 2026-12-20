@@ -27,7 +27,7 @@ tags:
   - "Inflammation"
   - "Smooth Muscle Cell"
   - "TBL1x"
-image: "/assets/cards/ATVB-cover.png"
+image: "/assets/cards/journal-atvb-neutrophil-elastase.webp"
 paperUrl: "https://doi.org/10.1161/ATVBAHA.123.319281"
 draft: false
 ---

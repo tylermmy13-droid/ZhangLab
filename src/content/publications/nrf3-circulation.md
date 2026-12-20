@@ -21,7 +21,7 @@ tags:
   - "Cardiomyocyte Apoptosis"
   - "Nrf3"
   - "Pitx2"
-image: "/assets/cards/nrf3-cover.png"
+image: "/assets/cards/journal-nrf3-circulation.webp"
 paperUrl: "https://doi.org/10.1161/CIRCULATIONAHA.124.070286"
 paperSite: "nrf3-circulation"
 draft: false

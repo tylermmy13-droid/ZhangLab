@@ -288,6 +288,10 @@ html[lang="zh-CN"] .page-eyebrow {
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.04em;
 }
+.publication-card .tag-pill {
+  font-size: calc(var(--fs-meta) + 3px);
+  font-weight: 600;
+}
 
 /* M3 Action Buttons */
 .button {

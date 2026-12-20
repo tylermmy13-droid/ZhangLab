@@ -27,7 +27,7 @@ tags:
   - "Fibroblasts"
   - "Single-Cell RNA-seq"
   - "Spatial Transcriptomics"
-image: "/assets/cards/art-cells.jpg"
+image: "/assets/cards/journal-embo-mm-foxs1-cd34-mycaf-2026.webp"
 paperUrl: "https://doi.org/10.1038/s44321-026-00476-8"
 draft: false
 ---
