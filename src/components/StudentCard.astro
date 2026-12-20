@@ -18,9 +18,9 @@ const roleLabel = typeLabels[student.type] ?? { en: '', zh: '' };
   <p class="student-card-meta">
     <span data-en={roleLabel.en} data-zh={roleLabel.zh}>{roleLabel.zh}</span>
     {student.program && (
-      <span> · <span data-en={student.program} data-zh={student.programZh || student.program}>{student.programZh || student.program}</span></span>
+      <span data-en={student.program} data-zh={student.programZh || student.program}>{student.programZh || student.program}</span>
     )}
-    · <span data-en={`Enrolled ${student.enrollmentYear}`} data-zh={`${student.enrollmentYear}级`}>{student.enrollmentYear}级</span>
+    <span data-en={`Enrolled ${student.enrollmentYear}`} data-zh={`${student.enrollmentYear}级`}>{student.enrollmentYear}级</span>
   </p>
 </div>
 
@@ -32,7 +32,7 @@ const roleLabel = typeLabels[student.type] ?? { en: '', zh: '' };
   .student-card-name {
     margin: 0;
     font-family: var(--font-title);
-    font-size: calc(var(--fs-h4) + 2px);
+    font-size: var(--fs-h4);
     font-weight: 700;
     line-height: var(--lh-snug);
   }
@@ -47,4 +47,5 @@ const roleLabel = typeLabels[student.type] ?? { en: '', zh: '' };
     font-size: var(--fs-small);
     line-height: 1.5;
   }
+  .student-card-meta span { display: block; }
 </style>
