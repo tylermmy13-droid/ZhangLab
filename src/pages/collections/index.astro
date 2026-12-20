@@ -5,12 +5,144 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 const collectionItems = (await getCollection('collections'))
   .filter((item) => !item.data.draft)
   .sort((a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf());
+
+const funding = [
+  {
+    year: '2023',
+    titleZh: '国家自然科学基金面上项目',
+    titleEn: 'National Natural Science Foundation of China — General Program',
+    detailZh: 'Nrf3 通过脂肪酸代谢通路调控平滑肌细胞导致血管钙化的作用和机制研究',
+    detailEn: 'Role and mechanism of Nrf3 in vascular smooth muscle cell calcification through fatty acid metabolism',
+    metaZh: '批准号 82270430 · 2023–2026 · 52 万元 · 主持人：陈齐山',
+    metaEn: 'Grant 82270430 · 2023–2026 · CNY 520,000 · PI: CHEN Qishan',
+  },
+  {
+    year: '2022',
+    titleZh: '国家重点研发计划“干细胞研究与器官修复”重点专项',
+    titleEn: 'National Key R&D Program — Stem Cell Research and Organ Repair',
+    detailZh: '特定环境条件下干细胞对心血管功能的重塑',
+    detailEn: 'Remodeling of cardiovascular function by stem cells under specific environmental conditions',
+    metaZh: '立项总经费 2800 万元 · 首席科学家：张力',
+    metaEn: 'Total project funding: CNY 28 million · Chief Scientist: ZHANG Li',
+  },
+  {
+    year: '2022',
+    titleZh: '上海市自然科学基金原创探索项目',
+    titleEn: 'Shanghai Natural Science Foundation — Original Exploration Program',
+    detailZh: '成体 c-kit⁺ 干/祖细胞分化棕色脂肪调控代谢和动脉粥样硬化的作用和机制研究',
+    detailEn: 'Role and mechanism of adult c-kit+ stem/progenitor cells differentiating into brown fat in the regulation of metabolism and atherosclerosis',
+    metaZh: '批准号 22ZR148000 · 2022–2025 · 50 万元 · 主持人：陈齐山',
+    metaEn: 'Grant 22ZR148000 · 2022–2025 · CNY 500,000 · PI: CHEN Qishan',
+  },
+  {
+    year: '2020',
+    titleZh: '国家杰出青年科学基金',
+    titleEn: 'National Science Fund for Distinguished Young Scholars',
+    metaZh: '国家自然科学基金委员会 · 主持人：张力',
+    metaEn: 'National Natural Science Foundation of China · PI: ZHANG Li',
+  },
+  {
+    year: '2020',
+    titleZh: '浙江省自然科学基金杰出青年项目',
+    titleEn: 'Zhejiang Provincial Natural Science Foundation — Distinguished Young Scholars Program',
+    detailZh: '核因子 E2 相关因子 3 调控血管平滑肌细胞参与动脉粥样硬化病变发生发展的作用和机制研究',
+    detailEn: 'Role and mechanism of Nrf3 in vascular smooth muscle cell regulation during the development of atherosclerotic lesions',
+    metaZh: '批准号 LR20H020001 · 2020–2023 · 80 万元 · 主持人：陈齐山',
+    metaEn: 'Grant LR20H020001 · 2020–2023 · CNY 800,000 · PI: CHEN Qishan',
+  },
+];
+
+const awards = [
+  {
+    year: '2024',
+    titleZh: '中华医学科技奖 医学科学技术奖二等奖',
+    titleEn: 'Chinese Medical Science and Technology Award — Second Prize',
+    detailZh: '血管损伤修复及重构的新机制和干预策略的转化应用',
+    detailEn: 'Novel mechanisms of vascular injury repair and remodeling and translational application of intervention strategies',
+    metaZh: '第一完成人：张力',
+    metaEn: 'First recipient: ZHANG Li',
+  },
+  {
+    year: '2024',
+    titleZh: '上海工匠',
+    titleEn: 'Shanghai Craftsman',
+    metaZh: '张力',
+    metaEn: 'ZHANG Li',
+  },
+  {
+    year: '2023',
+    titleZh: '上海医务工匠',
+    titleEn: 'Shanghai Medical Craftsman',
+    metaZh: '张力',
+    metaEn: 'ZHANG Li',
+  },
+  {
+    year: '2022',
+    titleZh: '华夏医学科技奖三等奖',
+    titleEn: 'Huaxia Medical Science and Technology Award — Third Prize',
+    detailZh: '血管疾病“干细胞学说”的理论创新和应用研究',
+    detailEn: 'Theoretical innovation and applied research of the stem cell hypothesis of vascular disease',
+    metaZh: '第一完成人：张力',
+    metaEn: 'First recipient: ZHANG Li',
+  },
+  {
+    year: '2021',
+    titleZh: '树兰医学青年奖（第八届）',
+    titleEn: 'Shulan Young Physician Award (8th)',
+    metaZh: '张力',
+    metaEn: 'ZHANG Li',
+  },
+];
 ---
 <BaseLayout title="Research Areas | Zhang Lab" description="Five research areas in cardiovascular medicine." bodyClass="home-warm">
   <main class="collection-archive">
     <section class="collection-hero">
       <div class="container collection-hero-inner">
         <h1 class="collection-title" data-en="Research Areas" data-zh="研究方向">研究方向</h1>
+      </div>
+    </section>
+
+    <section class="section funding-section" aria-labelledby="funding-title">
+      <div class="container">
+        <h2 id="funding-title" class="section-title" data-en="Funding & Awards" data-zh="科研项目与获奖">科研项目与获奖</h2>
+        <div class="funding-grid">
+          <div>
+            <h3 class="funding-col-title" data-en="Research Funding" data-zh="科研项目">科研项目</h3>
+            <ol class="funding-list">
+              {funding.map((item) => (
+                <li class="funding-item">
+                  <span class="funding-year">{item.year}</span>
+                  <div>
+                    <p class="funding-item-title" data-en={item.titleEn} data-zh={item.titleZh}>{item.titleZh}</p>
+                    {item.detailZh && (
+                      <p class="funding-item-detail" data-en={item.detailEn} data-zh={item.detailZh}>{item.detailZh}</p>
+                    )}
+                    <p class="funding-item-meta" data-en={item.metaEn} data-zh={item.metaZh}>{item.metaZh}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <p class="funding-foot" data-en="The group holds nine National Natural Science Foundation of China grants, including the Distinguished Young Scholars Fund, Key Program, Key International Cooperation Program, and the Major Research Plan on Vascular Integration and Cultivation Project, with total research funding above CNY 50 million." data-zh="课题组主持国家自然科学基金项目共 9 项，包括杰出青年科学基金、重点项目、重点国际（地区）合作研究项目及血管重大研究计划重点集成和培养项目，科研总经费超过 5000 万元。">课题组主持国家自然科学基金项目共 9 项，包括杰出青年科学基金、重点项目、重点国际（地区）合作研究项目及血管重大研究计划重点集成和培养项目，科研总经费超过 5000 万元。</p>
+          </div>
+          <div>
+            <h3 class="funding-col-title" data-en="Awards & Honors" data-zh="获奖与荣誉">获奖与荣誉</h3>
+            <ol class="funding-list">
+              {awards.map((item) => (
+                <li class="funding-item">
+                  <span class="funding-year">{item.year}</span>
+                  <div>
+                    <p class="funding-item-title" data-en={item.titleEn} data-zh={item.titleZh}>{item.titleZh}</p>
+                    {item.detailZh && (
+                      <p class="funding-item-detail" data-en={item.detailEn} data-zh={item.detailZh}>{item.detailZh}</p>
+                    )}
+                    <p class="funding-item-meta" data-en={item.metaEn} data-zh={item.metaZh}>{item.metaZh}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <p class="funding-foot" data-en="CHEN Qishan has been recognized under the National High-Level Talent Special Support Program (Young Top-Notch Talent), the Shanghai Oriental Talent Program, and the Shanghai High-Level Local University Innovation Team." data-zh="陈齐山入选国家高层次人才特殊支持计划“青年拔尖人才”、上海市“东方英才”及上海市高水平地方高校创新团队。">陈齐山入选国家高层次人才特殊支持计划“青年拔尖人才”、上海市“东方英才”及上海市高水平地方高校创新团队。</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -39,8 +171,43 @@ const collectionItems = (await getCollection('collections'))
 </BaseLayout>
 
 <style>
+  .funding-section { padding: clamp(36px, 4vw, 52px) 0 0; }
+  .funding-grid { display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr); gap: clamp(28px, 4.5vw, 64px); margin-top: 28px; }
+  .funding-col-title {
+    margin: 0 0 12px;
+    font-family: var(--font-title);
+    font-size: var(--fs-h3);
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .funding-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule-soft); }
+  .funding-item {
+    display: grid;
+    grid-template-columns: 4.1rem minmax(0, 1fr);
+    gap: 2px 16px;
+    padding: 15px 0 16px;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .funding-year {
+    color: var(--clay);
+    font-family: var(--font-title);
+    font-size: calc(var(--fs-body) + 2px);
+    font-weight: 700;
+    line-height: 1.45;
+    font-variant-numeric: tabular-nums;
+  }
+  .funding-item-title, .funding-item-detail, .funding-item-meta { margin: 0; text-wrap: pretty; }
+  .funding-item-title { font-size: calc(var(--fs-body) + 1px); font-weight: 700; line-height: 1.5; color: var(--ink); }
+  .funding-item-detail { margin-top: 3px; font-size: calc(var(--fs-body) - 1px); line-height: 1.6; color: var(--muted); }
+  .funding-item-meta { margin-top: 5px; color: var(--faint); font-size: var(--fs-small); line-height: 1.55; font-variant-numeric: tabular-nums; }
+  .funding-foot { margin: 16px 0 0; color: var(--muted); font-size: var(--fs-small); line-height: 1.7; }
   .directions-section { padding-top: 36px; padding-bottom: 96px; }
-  .directions-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  @media (max-width: 860px) {
+    .funding-grid { grid-template-columns: 1fr; gap: 32px; }
+  }
+  @media (max-width: 700px) {
+    .funding-item { grid-template-columns: 3.6rem minmax(0, 1fr); gap: 2px 12px; }
+    .directions-list { grid-template-columns: 1fr; gap: 18px; }
   .direction-card {
     display: flex;
     flex-direction: column;
