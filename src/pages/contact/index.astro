@@ -79,7 +79,7 @@ import StudentInquiry from '../../components/StudentInquiry.astro';
   }
   .contact-pill-name {
     font-family: var(--font-title);
-    font-size: calc(var(--fs-h3) + 6px);
+    font-size: calc(var(--fs-h3) + 10px);
     font-weight: 700;
     line-height: var(--lh-snug);
     text-decoration: underline;
@@ -95,12 +95,12 @@ import StudentInquiry from '../../components/StudentInquiry.astro';
     gap: 10px;
     color: var(--slate);
     font-family: var(--font-ui);
-    font-size: 19px;
+    font-size: 22px;
     font-weight: 700;
     transition: color var(--md-motion-standard);
   }
   .contact-pill:hover .contact-pill-email { color: var(--accent); }
-  .contact-pill-icon { width: 16px; height: 16px; flex-shrink: 0; opacity: 0.6; }
+  .contact-pill-icon { width: 18px; height: 18px; flex-shrink: 0; opacity: 0.6; }
 
   .institution-card {
     max-width: 720px;
@@ -112,7 +112,7 @@ import StudentInquiry from '../../components/StudentInquiry.astro';
     margin: 0 0 10px;
     color: var(--clay);
     font-family: var(--font-ui);
-    font-size: var(--fs-meta);
+    font-size: 14px;
     font-weight: var(--w-label);
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -120,23 +120,23 @@ import StudentInquiry from '../../components/StudentInquiry.astro';
   .institution-card h2 {
     margin: 0 0 12px;
     font-family: var(--font-title);
-    font-size: var(--fs-h3);
+    font-size: clamp(20px, 2.2vw, 30px);
     font-weight: 700;
     line-height: var(--lh-snug);
   }
-  .institution-card p:not(.institution-label) { margin: 6px 0; color: var(--muted); font-size: var(--fs-body); line-height: 1.6; }
+  .institution-card p:not(.institution-label) { margin: 6px 0; color: var(--muted); font-size: clamp(17px, 1.35vw, 19px); line-height: 1.65; }
   .institution-card a {
     display: inline-flex;
     margin-top: 14px;
     border-bottom: 1px solid currentColor;
     color: var(--accent);
     font-family: var(--font-ui);
-    font-size: var(--fs-small);
-    font-weight: 500;
+    font-size: 16px;
+    font-weight: 600;
   }
   @media (max-width: 640px) {
-    .contact-list { padding: 4px 20px 24px; }
+    .contact-list { padding: 4px 14px 24px; }
     .contact-pill { grid-template-columns: 1fr; padding: 20px 0; }
-    .contact-pill-email { font-size: 17px; overflow-wrap: anywhere; }
+    .contact-pill-email { font-size: 19px; overflow-wrap: anywhere; }
   }
 </style>
