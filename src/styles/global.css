@@ -630,7 +630,7 @@ html[lang="zh-CN"] .nav a, html[lang="zh-CN"] .button { letter-spacing: 0.025em;
   .card-media { grid-column: 1; grid-row: 1; }
   .card h3 { font-size: 20px; }
   .card p { font-size: 15px; line-height: 1.7; }
-  .card-image { aspect-ratio: 2 / 1; }
+  .card:not(.publication-card) .card-image { aspect-ratio: 2 / 1; }
   .detail-back { margin-bottom: 20px; }
   .detail-cover img { aspect-ratio: 16 / 10; }
   .prose { width: calc(100% - 40px); margin-bottom: 64px; }

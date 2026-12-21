@@ -24,6 +24,14 @@ export interface TeamMember {
   honorsZh: string[];
 }
 
+const subendocardialPerfusion = {
+  title: 'Relationship of Subendocardial Perfusion to Myocardial Injury, Cardiac Structure, and Clinical Outcomes Among Patients With Hypertension',
+  authors: 'Xiaolei Xu, Sanjay Divakaran, Brittany N. Weber, Jon Hainer, Shelby S. Laychak, Benjamin Auer, Marie Foley Kijewski, Ron Blankstein, Sharmila Dorbala, Ludovic Trinquart, Piotr J. Slomka, Li Zhang, Jenifer M. Brown, Marcelo F. Di Carli',
+  venue: 'Circulation (2024)',
+  img: '/assets/cards/citation-subendocardial-perfusion.webp',
+  links: [{ label: 'DOI', url: 'https://doi.org/10.1161/CIRCULATIONAHA.123.067083' }],
+};
+
 export const team: TeamMember[] = [
   // Level 1 — Principal Investigator
   {
@@ -108,6 +116,7 @@ export const team: TeamMember[] = [
         links: [{ label: 'DOI', url: 'https://doi.org/10.7150/thno.104650' }],
         roles: ['corresponding'],
       },
+      subendocardialPerfusion,
       {
         title: 'Causal Role for Neutrophil Elastase in Thoracic Aortic Dissection in Mice',
         authors: 'Mei Yang, Xinmiao Zhou, Stuart W.A. Pearce, Zhisheng Yang, Qishan Chen, Kaiyuan Niu, Chenxin Liu, Jun Luo, Dan Li, Yue Shao, Cheng Zhang, Dan Chen, Qingchen Wu, Pedro R. Cutillas, Lin Zhao, Qingzhong Xiao, Li Zhang',
@@ -391,10 +400,11 @@ export const team: TeamMember[] = [
     roleZh: '心血管内科主治医师',
     level: 3,
     img: '',
-    desc: 'Attending Physician, Department of Cardiology, Xinhua Hospital.',
-    descZh: '上海交通大学医学院附属新华医院心血管内科主治医师。',
+    desc: 'XU Xiaolei studies myocardial perfusion in hypertension and outcomes after coronary intervention. As first author of a 2024 study in Circulation, XU examined how subendocardial myocardial flow reserve relates to myocardial injury and hospitalization for heart failure.',
+    descZh: '主要研究高血压患者的心肌灌注及冠状动脉介入治疗后的临床预后。2024 年以第一作者在 Circulation 发表研究，探讨心内膜下心肌血流储备与心肌损伤及心衰住院风险的关系。',
     email: '',
     publications: [
+      { ...subendocardialPerfusion, roles: ['first'] },
       {
         title: 'Nrf3-Mediated Mitochondrial Superoxide Promotes Cardiomyocyte Apoptosis and Impairs Cardiac Functions by Suppressing Pitx2',
         authors: 'Qishan Chen, Ancheng Zheng, Xiaolei Xu, Zhenning Shi, Mei Yang, Shasha Sun, Leyu Wang, Yumeng Wang, Haige Zhao, Qingzhong Xiao, Li Zhang',
@@ -408,6 +418,13 @@ export const team: TeamMember[] = [
         venue: 'Cardiovascular Research (2025)',
         img: '/assets/cards/art-glass.jpg',
         links: [{ label: 'DOI', url: 'https://doi.org/10.1093/cvr/cvaf084' }],
+      },
+      {
+        title: 'Clinical characteristics, risk factors, and prognostic analyses of coronary small vessel disease: a retrospective cohort study of 986 patients',
+        authors: 'Yue Chen, Xiao Cui, Liujun Jiang, Xiaolei Xu, Chaoyang Huang, Qiwen Wang',
+        venue: 'Postgraduate Medicine (2023)',
+        img: '/assets/cards/citation-coronary-small-vessel-disease.webp',
+        links: [{ label: 'DOI', url: 'https://doi.org/10.1080/00325481.2023.2221110' }],
       },
     ],
     honors: [],

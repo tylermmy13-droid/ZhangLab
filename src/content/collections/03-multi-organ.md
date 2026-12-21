@@ -1,8 +1,8 @@
 ---
-title: "Cardiovascular multi-organ interactions"
-titleZh: "心血管多器官互作研究"
-description: "Heart–kidney axis, cardiometabolic homeostasis, and cardio-oncology mechanisms."
-descriptionZh: "心肾轴并发症、心血管代谢稳态与肿瘤心脏病学的临床和基础研究。"
+title: "Heart–kidney interactions and cardiometabolic disease"
+titleZh: "心肾互作与心血管代谢疾病"
+description: "We study sudden cardiac death in chronic kidney disease, adipose tissue remodeling, and shared pathways in cancer and cardiovascular disease."
+descriptionZh: "研究慢性肾病患者的心源性猝死风险、脂肪组织重塑，以及肿瘤与心血管疾病的共同发病机制。"
 pubDate: 2026-07-03
 platform: "Multi-Organ"
 platformZh: "多器官互作"

@@ -7,8 +7,8 @@ const collectionItems = (await getCollection('collections'))
   .sort((a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf());
 
 const intro = {
-  zh: '课题组围绕冠心病和心力衰竭的临床问题，研究血管损伤修复与心肌梗死后的心室重构。我们利用单细胞测序和遗传谱系示踪，研究哪些细胞参与受损血管内皮的再生，以及这些细胞如何分化。课题组还与工程团队合作，探索如何用毫米波雷达监测心脏活动，用人工智能辅助心血管疾病诊疗。',
-  en: 'Our research on coronary artery disease and heart failure focuses on vascular repair and ventricular remodeling after myocardial infarction. We use single-cell sequencing and genetic lineage tracing to study where the cells that repair blood vessels come from and how they differentiate. We also work with engineers to explore radar-based cardiac monitoring and the use of AI in cardiovascular care.',
+  zh: '课题组研究高血压、冠心病与心力衰竭。我们结合 PET 心肌灌注显像和临床随访，研究高血压患者的心肌血流储备与心衰住院风险的关系，也关注冠状动脉介入治疗后的远期预后。在基础研究中，我们利用单细胞测序和遗传谱系示踪，研究血管损伤后的内皮修复和心肌梗死后的心室重构。我们还与工程团队合作，探索毫米波雷达和人工智能在心血管监测与疾病诊疗中的应用。',
+  en: 'We study hypertension, coronary artery disease, and heart failure. We combine cardiac PET imaging with clinical follow-up to examine how myocardial flow reserve relates to heart failure hospitalization in patients with hypertension. We also study long-term outcomes after coronary intervention. In the lab, we use single-cell sequencing and genetic lineage tracing to investigate endothelial repair after vascular injury and ventricular remodeling after myocardial infarction. With engineering collaborators, we explore how millimeter-wave radar and AI can support cardiac monitoring and clinical care.',
 };
 
 const funding = [
@@ -112,7 +112,7 @@ const highlights = [
   },
 ];
 ---
-<BaseLayout title="About | Zhang Lab" description="The ZHANG Li and CHEN Qishan Research Group at Xinhua Hospital studies vascular repair, cardiac remodeling, and cardiovascular disease." bodyClass="home-warm">
+<BaseLayout title="About | Zhang Lab" description="The ZHANG Li and CHEN Qishan Research Group at Xinhua Hospital studies myocardial perfusion, cardiovascular outcomes, vascular repair, and cardiac remodeling." bodyClass="home-warm">
   <main class="collection-archive">
     <section class="collection-hero">
       <div class="container collection-hero-inner">
@@ -263,8 +263,6 @@ const highlights = [
   }
   .direction-card:hover .direction-card-title { color: var(--accent); }
   .direction-card-desc { margin: 0; color: var(--muted); font-size: var(--fs-body); line-height: 1.68; }
-  .direction-card:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); }
-  .direction-card:last-child .direction-card-media img { height: 100%; aspect-ratio: auto; }
   @media (max-width: 860px) {
     .funding-grid { grid-template-columns: 1fr; }
   }
@@ -275,8 +273,6 @@ const highlights = [
     .funding-meta, .funding-item p { margin-left: -3.5rem; }
     .funding-item p { margin-top: 8px; }
     .directions-list { grid-template-columns: 1fr; gap: 18px; }
-    .direction-card:last-child { display: flex; }
-    .direction-card:last-child .direction-card-media img { height: auto; aspect-ratio: 16 / 9; }
     .direction-card-body { padding: 20px; }
   }
 </style>

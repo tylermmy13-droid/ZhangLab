@@ -7,4 +7,6 @@ art-glass     Simon Nilsen (photo-1706101299176-292d8c5e470e)
 art-waves     Martin Martz (photo-1687392946859-cebb261f01f5)
 art-network   Sandip Kalal (photo-1647356161576-4e80c6619a0e)
 
+Citation thumbnails (citation-*.webp) are original layouts based on bibliographic metadata from PubMed and Crossref.
+
 Journal thumbnails (journal-*.webp) are screenshots of each article page on the publisher's website, cropped to 8:5, and link to the DOI record. Article pages and figures remain © their respective publishers and authors.
