@@ -38,7 +38,7 @@ if (help.status !== 0 || !required.every(flag => help.stdout.includes(flag))) {
   stop('CodeBuddy CLI 启动失败或缺少必要参数，请检查 codebuddy --help。');
 }
 console.error(`CodeBuddy CLI | ${branch || 'detached'} | ${dirty ? '仅可审阅（有未提交改动）' : !branch ? '仅可审阅（未在分支上）' : '工作区干净'}`);
-const args = ['--print', '--permission-mode', 'dontAsk', '--strict-mcp-config', '--settings', JSON.stringify(settings)];
+const args = ['--print', '--permission-mode', values.edit ? 'acceptEdits' : 'dontAsk', '--strict-mcp-config', '--settings', JSON.stringify(settings)];
 if (values.effort) args.push('--effort', values.effort);
 
 // Query the session catalog without a user message. Do not emit account data or transcripts.

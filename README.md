@@ -88,7 +88,7 @@ npm run buddy -- --model kimi-k3.2-flash --effort high "核对研究方向链接
 npm run buddy -- --edit "仅修正 src/data/researchAreas.ts 中的英文拼写，列出修改项"
 ```
 
-入口默认只开放读取与检索工具；编辑模式额外开放 Edit，授权范围为 `src/`，且启动前须在分支上、工作区干净。两种模式都不开放 Shell 或外部 MCP 工具。
+入口默认只开放读取与检索工具；`--edit` 通过 `acceptEdits` 自动接受编辑，无需逐次确认。仅交接指定的 `src/` 文件，启动前须在分支上、工作区干净。`acceptEdits` 可能自动批准项目内其他路径的编辑，路径规则不构成硬隔离，交接后须复核全部改动。两种模式都不开放 Shell 或外部 MCP 工具。
 
 交接时暂停另一端写入，结束后由 Claude Code 复核差异并验证。项目规则与 [CodeBuddy 权限配置](.codebuddy/settings.json) 不能代替系统沙箱，也不会锁定另一个编辑器。直接运行 `codebuddy` 时不会执行协作入口的工作区检查。
 
