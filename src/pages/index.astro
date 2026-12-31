@@ -31,7 +31,6 @@ const publications = (await getCollection('publications')).filter((item) => !ite
             <a class="area" href={`/collections/#${category.id}`}>
               <ResearchCover image={category.image} platform={category.coverEn} platformZh={category.coverZh} />
               <span class="area-content">
-                <h3 data-en={category.titleEn} data-zh={category.titleZh}>{category.titleZh}</h3>
                 <p data-en={category.summaryEn} data-zh={category.summaryZh}>{category.summaryZh}</p>
               </span>
             </a>
@@ -135,19 +134,8 @@ const publications = (await getCollection('publications')).filter((item) => !ite
     border-color: var(--rule);
     box-shadow: var(--md-sys-elevation-2);
   }
-  .area-content { display: flex; flex-direction: column; flex: 1; padding: 18px 18px 22px; }
-  .area h3 {
-    margin: 0 0 10px;
-    font-family: var(--font-title);
-    font-size: clamp(18px, 1.35vw, 21px);
-    font-weight: 700;
-    line-height: var(--lh-snug);
-    letter-spacing: var(--ls-sub);
-    text-wrap: pretty;
-    transition: color var(--md-motion-standard);
-  }
-  .area:hover h3 { color: var(--accent); }
-  .area p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+  .area-content { display: flex; flex-direction: column; flex: 1; padding: 20px 22px 24px; }
+  .area p { margin: 0; color: var(--muted); font-size: var(--fs-body); line-height: 1.7; text-wrap: pretty; }
 
   .home-publications { background: var(--paper); }
   .home-news { padding-top: 0; background: var(--paper); }
