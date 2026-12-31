@@ -19,7 +19,7 @@ const studentGroups: Array<{ type: keyof typeof studentTypeConfig }> = [
   { type: 'professional-master' },
 ];
 ---
-<BaseLayout title="Team | Zhang Lab" description="Members of Zhang Lab at Xinhua Hospital." bodyClass="home-warm">
+<BaseLayout title="Team | Zhang Lab" description="Members of Zhang Lab at Xinhua Hospital.">
   <main class="publication-archive">
     <section class="publication-hero">
       <div class="container publication-hero-inner">
@@ -39,9 +39,9 @@ const studentGroups: Array<{ type: keyof typeof studentTypeConfig }> = [
               <div class="team-level" data-level={level}>
                 <h2 class="level-label" data-en={cfg.label} data-zh={cfg.labelZh}>{cfg.labelZh}</h2>
 
-                <div class={`level-cards level-cols-${members.length}`}>
+                <div class="level-cards">
                   {members.map((member) => (
-                    <a class="member-card" href={`/our-team/${member.slug}/`} data-slug={member.slug}>
+                    <a class="member-card" href={`/our-team/${member.slug}/`}>
                       <div class="member-card-photo" data-initial={member.nameZh.charAt(0)}>
                         {member.img && <img src={member.img} alt={member.nameZh} loading="lazy" />}
                       </div>

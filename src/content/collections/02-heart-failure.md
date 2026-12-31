@@ -8,7 +8,6 @@ platform: "Cardiac Repair"
 platformZh: "心肌修复"
 tags: ["Heart Failure", "Myocardial Infarction", "Mitochondria"]
 image: "/assets/cards/art-fluid.jpg"
-accentColor: "#b85a3a"
 ---
 
 <p data-en="We study the cellular and molecular mechanisms that drive myocardial injury, adverse ventricular remodeling, and cardiac fibrosis following infarction or transplantation." data-zh="本研究方向围绕心肌梗死及移植后心脏损伤，解析心肌细胞死亡、不良心室重构与心脏纤维化的细胞和分子机制，探索可转化的干预策略。">本研究方向围绕心肌梗死及移植后心脏损伤，解析心肌细胞死亡、不良心室重构与心脏纤维化的细胞和分子机制，探索可转化的干预策略。</p>

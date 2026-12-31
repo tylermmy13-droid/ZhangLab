@@ -1,5 +1,5 @@
 // ===== 在培学生数据（按培养层次与入学年份排序） =====
-export type StudentType = 'phd' | 'academic-master' | 'professional-master';
+type StudentType = 'phd' | 'academic-master' | 'professional-master';
 
 export interface StudentMember {
   slug: string;
@@ -11,10 +11,10 @@ export interface StudentMember {
   programZh?: string;
 }
 
-export const studentTypeConfig: Record<StudentType, { labelEn: string; labelZh: string; accent: string }> = {
-  'phd':                 { labelEn: 'Ph.D. Students',   labelZh: '博士研究生',       accent: '#184a78' },
-  'academic-master':     { labelEn: 'M.Phil. Students', labelZh: '学术型硕士研究生', accent: '#55544e' },
-  'professional-master': { labelEn: 'M.Med. Students',  labelZh: '专业型硕士研究生', accent: '#6e6c65' },
+export const studentTypeConfig: Record<StudentType, { labelEn: string; labelZh: string }> = {
+  'phd':                 { labelEn: 'Ph.D. Students',   labelZh: '博士研究生' },
+  'academic-master':     { labelEn: 'M.Phil. Students', labelZh: '学术型硕士研究生' },
+  'professional-master': { labelEn: 'M.Med. Students',  labelZh: '专业型硕士研究生' },
 };
 
 export const students: StudentMember[] = [

@@ -35,27 +35,10 @@ const renderedBody = rewriteAssetPaths(bodyContent);
 <!-- ===== 论文独立展示页 ===== -->
 <!-- 从 paper-sites 目录加载论文的独立 HTML 模板 -->
 <!doctype html>
-<html lang="en" class="light">
+<html lang="en">
   <head>
     <Fragment set:html={renderedHead} />
     <style>
-      .theme-toggle,
-      .back-to-top {
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        line-height: 1 !important;
-      }
-
-      .theme-toggle i,
-      .theme-toggle svg,
-      .back-to-top i,
-      .back-to-top svg {
-        display: block !important;
-        margin: 0 !important;
-        line-height: 1 !important;
-      }
-
       .paper-site-back {
         position: fixed;
         left: 2rem;

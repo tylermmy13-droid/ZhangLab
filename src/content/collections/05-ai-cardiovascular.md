@@ -8,7 +8,6 @@ platform: "Medical AI"
 platformZh: "医学人工智能"
 tags: ["Machine Learning", "Cardiovascular Imaging", "Multi-omics"]
 image: "/assets/cards/art-network.jpg"
-accentColor: "#5c6482"
 ---
 
 <p data-en="We develop reproducible machine learning and statistical modeling methods for cardiovascular imaging, clinical registry data, and multi-omics integration." data-zh="本研究方向面向心血管影像、临床队列记录与多组学数据，开发可重复的机器学习与统计建模方法，服务于疾病风险分层与机制发现。">本研究方向面向心血管影像、临床队列记录与多组学数据，开发可重复的机器学习与统计建模方法，服务于疾病风险分层与机制发现。</p>

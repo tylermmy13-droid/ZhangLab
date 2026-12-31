@@ -1,53 +1,66 @@
-# Zhang Lab / 张力课题组
+# Zhang Lab · 张力 / 陈齐山课题组
 
-[English](#english) | [中文](#chinese)
+[访问网站 / Visit the website](https://tylermmy13-droid.github.io/ZhangLab/) · [Agent 维护规范](AGENTS.md)
 
-> :globe_with_meridians: **Website / 网站**：[https://tylermmy13-droid.github.io/ZhangLab](https://tylermmy13-droid.github.io/ZhangLab)
+上海交通大学医学院附属新华医院心血管内科张力 / 陈齐山课题组的中英文网站。网站使用 Astro 生成静态页面，通过 GitHub Pages 发布。
 
----
+This repository contains the bilingual website of the ZHANG Li and CHEN Qishan Research Group in the Department of Cardiology at Xinhua Hospital, Shanghai Jiao Tong University School of Medicine.
 
-<a id="english"></a>
-## English
+## 本地开发
 
-This is the official website of **Zhang Lab**, Xinhua Hospital affiliated to Shanghai Jiao Tong University School of Medicine.
-
-The site introduces our research in **cardiovascular medicine, vascular regeneration, organoid-chip platforms, and AI-enabled active health**, as well as team members, publications, and news.
-
-Built with [Astro](https://astro.build).
-
-### Local Development
+使用 Node.js 24 和 npm，与 [GitHub Actions](.github/workflows/deploy.yml) 一致。在仓库根目录安装依赖并启动开发服务器：
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-### Build
+默认地址为 `http://localhost:4321/`。检查 Astro 与 TypeScript、构建站点并预览发布版本：
 
 ```bash
+npm run check
 npm run build
+npm run preview -- --base /ZhangLab
 ```
 
+开发时从 `/` 访问，构建预览从 `/ZhangLab/` 访问。端口以终端输出为准。
+
+## 内容维护
+
+| 更新内容 | 修改位置 | 显示规则 |
+| --- | --- | --- |
+| 首页标题和轮换图 | [HomeHero.astro](src/components/HomeHero.astro)、[首页图片](public/assets/home/) | 首页其他区块见 [index.astro](src/pages/index.astro) |
+| 关于与研究方向 | [关于页](src/pages/collections/index.astro)、[四大方向](src/data/researchAreas.ts)、[细分详情](src/content/collections/) | `/collections/#directions` 定位到研究方向，按临床研究、基础研究、医工交叉、智慧医学四大类展示；封面短标题用 `coverZh`/`coverEn`（对应 `ResearchCover` 的 `platformZh`/`platform`），细分方向链接到 `src/content/collections/` 详情页 |
+| 项目与荣誉 | [research.ts](src/data/research.ts) | 按年份从新到旧排列（同年份保持原优先级），每组先显示前 5 项，其余折叠展示 |
+| 论文 | [publications](src/content/publications/) | 按发表日期倒序，首页显示最近 4 篇；`paperUrl` 链接原文，`paperSite` 优先打开[本站专题](public/paper-sites/) |
+| 团队 | [team.ts](src/data/team.ts)、[students.ts](src/data/students.ts) | 教师个人页按 `slug` 生成，个人页论文单独维护；学生按培养层次分组 |
+| 动态 | [news](src/content/news/)、[排序逻辑](src/data/news.ts) | 按发布日期倒序，首页显示最近 3 条 |
+| 联系方式 | [联系页](src/pages/contact/index.astro)、[本科生咨询](src/components/StudentInquiry.astro) | 更新邮箱时也检查首页和团队个人页 |
+
+### 新增动态
+
+在 `src/content/news/` 下新建短横线分隔的英文文件名，如 `lab-seminar.md`。文件名决定详情页地址 `/news/lab-seminar/`。以下示例保留为草稿，发布前替换内容并移除 `draft: true`。
+
+```markdown
+---
+title: Lab seminar
+titleZh: 课题组学术研讨会
+description: The group discussed recent findings in cardiovascular research.
+descriptionZh: 课题组讨论了近期心血管研究进展。
+pubDate: 2026-06-01
+image: /assets/cards/art-flow.jpg
+draft: true
 ---
 
-<a id="chinese"></a>
-## 中文
-
-上海交通大学医学院附属新华医院**张力课题组**官方网站。
-
-网站介绍了课题组在**心血管医学、血管再生修复、类器官芯片以及人工智能主动健康**等领域的研究方向、团队成员、代表性论文及最新动态。
-
-使用 [Astro](https://astro.build) 框架构建。
-
-### 本地开发
-
-```bash
-npm install
-npm run dev
+<p data-zh="研讨会在新华医院举行。" data-en="The seminar took place at Xinhua Hospital.">研讨会在新华医院举行。</p>
 ```
 
-### 构建部署
+需要让卡片直达外部报道时填写 `linkUrl`。保留站内阅读体验时，将来源链接放在正文中。双语封面可参照[招聘动态](src/content/news/recruitment-2026.md)的 `coverLabel`。
 
-```bash
-npm run build
-```
+三类内容均支持 Markdown 和 MDX，字段定义见 [content.config.ts](src/content.config.ts)。页面默认显示中文，[语言脚本](public/assets/js/i18n.js) 根据 `data-zh` 和 `data-en` 切换内容。导航和页脚在 [BaseLayout.astro](src/layouts/BaseLayout.astro)，全站字体、颜色和通用样式在 [global.css](src/styles/global.css)。
+
+## 发布
+
+推送到 `main` 或手动运行 **Deploy website** 会触发构建并发布 `dist/`。源码中的站内链接和资源路径从根目录写起，例如 `/collections/` 和 `/assets/news/`，不要手工添加 `/ZhangLab`。
+
+`npm run build` 在 Astro 构建后运行 [路径修正脚本](scripts/fix-github-pages-base.mjs)。新增顶级路由或静态目录时，检查脚本的 `roots` 列表，并在构建预览中确认链接有效。直接运行 `astro build` 会跳过这一步。

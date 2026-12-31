@@ -11,8 +11,7 @@ const { item } = Astro.props;
 const { Content } = await render(item);
 ---
 
-<!-- ===== Research Area Detail — Warm, editorial, unified ===== -->
-<BaseLayout title={`${item.data.title} | Research`} description={item.data.description} bodyClass="home-warm">
+<BaseLayout title={`${item.data.title} | Research`} description={item.data.description}>
   <main class="collection-detail">
     <section class="detail-hero">
       <div class="container">

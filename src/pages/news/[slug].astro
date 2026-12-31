@@ -12,7 +12,7 @@ const { Content } = await render(item);
 const pubDate = item.data.pubDate.toISOString().split('T')[0];
 ---
 <!-- ===== 新闻详情页 ===== -->
-<BaseLayout title={`${item.data.title} | News`} description={item.data.description} bodyClass="home-warm">
+<BaseLayout title={`${item.data.title} | News`} description={item.data.description}>
   <main class="publication-archive">
     <section class="publication-hero">
       <div class="container">

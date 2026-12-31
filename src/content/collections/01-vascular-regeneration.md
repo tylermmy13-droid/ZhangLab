@@ -8,7 +8,6 @@ platform: "Vascular Biology"
 platformZh: "血管生物学"
 tags: ["Vascular Biology", "Endothelial Repair", "Smooth Muscle Cell"]
 image: "/assets/cards/art-vessel.jpg"
-accentColor: "#184a78"
 ---
 
 <p data-en="We investigate vascular injury responses, endothelial repair, and pathological remodeling using genetic lineage tracing, in vivo arterial injury models, vascular organoids, and single-cell transcriptomics." data-zh="本研究方向依托遗传谱系示踪、体内动脉损伤模型、血管类器官与单细胞转录组技术，探讨血管损伤后的内皮修复与病理性重构机制。">本研究方向依托遗传谱系示踪、体内动脉损伤模型、血管类器官与单细胞转录组技术，探讨血管损伤后的内皮修复与病理性重构机制。</p>

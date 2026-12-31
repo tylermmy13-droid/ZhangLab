@@ -4,8 +4,7 @@ import LangSwitch from '../components/LangSwitch.astro';
 
 const {
   title = 'Zhang Lab',
-  description = 'ZHANG Li and CHEN Qishan Research Group, Department of Cardiology, Xinhua Hospital, Shanghai Jiao Tong University School of Medicine.',
-  bodyClass = ''
+  description = 'ZHANG Li and CHEN Qishan Research Group, Department of Cardiology, Xinhua Hospital, Shanghai Jiao Tong University School of Medicine.'
 } = Astro.props;
 ---
 <!doctype html>
@@ -28,7 +27,7 @@ const {
 
     <script is:inline src="/assets/js/i18n.js" defer></script>
   </head>
-  <body class={bodyClass}>
+  <body>
     <a class="skip-link" href="#main-content" data-en="Skip to main content" data-zh="跳至主要内容">跳至主要内容</a>
 
     <header class="site-header" data-scroll-header>

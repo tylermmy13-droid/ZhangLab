@@ -12,20 +12,12 @@
         }
       }
     });
-    document.querySelectorAll('[data-i18n-placeholder-en]').forEach(el => {
-      const tpl = el.getAttribute('data-i18n-placeholder-' + lang);
-      if (tpl) {
-        const count = el.getAttribute('data-count') || '';
-        el.setAttribute('placeholder', tpl.replace('{n}', count));
-      }
-    });
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   }
 
   function updateSwitch() {
     const sw = document.getElementById('langSwitch');
     if (!sw) return;
-    sw.setAttribute('data-active', currentLang);
     sw.querySelectorAll('.lang-option').forEach(opt => {
       const active = opt.dataset.lang === currentLang;
       opt.classList.toggle('active', active);

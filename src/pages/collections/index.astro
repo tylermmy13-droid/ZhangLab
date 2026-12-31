@@ -1,12 +1,8 @@
 ---
-import { getCollection } from 'astro:content';
 import { highlights } from '../../data/research';
+import { researchCategories } from '../../data/researchAreas';
 import ResearchCover from '../../components/ResearchCover.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-
-const collectionItems = (await getCollection('collections'))
-  .filter((item) => !item.data.draft)
-  .sort((a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf());
 
 const intro = {
   zh: '课题组研究高血压、冠心病与心力衰竭。我们结合 PET 心肌灌注显像和临床随访，研究高血压患者的心肌血流储备与心衰住院风险的关系，也关注冠状动脉介入治疗后的远期预后。在基础研究中，我们利用单细胞测序和遗传谱系示踪，研究血管损伤后的内皮修复和心肌梗死后的心室重构。我们还与工程团队合作，探索毫米波雷达和人工智能在心血管监测与疾病诊疗中的应用。',
@@ -14,7 +10,7 @@ const intro = {
 };
 
 ---
-<BaseLayout title="About | Zhang Lab" description="The ZHANG Li and CHEN Qishan Research Group at Xinhua Hospital studies myocardial perfusion, cardiovascular outcomes, vascular repair, and cardiac remodeling." bodyClass="home-warm">
+<BaseLayout title="About | Zhang Lab" description="The ZHANG Li and CHEN Qishan Research Group at Xinhua Hospital studies myocardial perfusion, cardiovascular outcomes, vascular repair, and cardiac remodeling.">
   <main class="collection-archive">
     <section class="collection-hero">
       <div class="container collection-hero-inner">
@@ -37,7 +33,7 @@ const intro = {
             return items.length > 0 && (
               <Wrapper>
                 {index === 1 && (
-                  <summary data-zh={`另有 ${items.length} 项`} data-en={`${items.length} more`}>另有 {items.length} 项</summary>
+                  <summary data-zh={`另有 ${items.length} 项（较早年份）`} data-en={`${items.length} earlier items`}>另有 {items.length} 项（较早年份）</summary>
                 )}
                 <ol class="funding-list">
                   {items.map((item) => (
@@ -66,15 +62,33 @@ const intro = {
     <section class="section directions-section" id="directions" tabindex="-1" aria-labelledby="directions-title">
       <div class="container">
         <h2 class="section-title" id="directions-title" data-en="Research Focus" data-zh="主要研究方向">主要研究方向</h2>
-        <div class="directions-list">
-          {collectionItems.map((item) => (
-            <a class="direction-card" href={`/collections/${item.id}/`}>
-              <ResearchCover {...item.data} />
-              <div class="direction-card-body">
-                <h3 class="direction-card-title" data-en={item.data.title} data-zh={item.data.titleZh}>{item.data.titleZh}</h3>
-                <p class="direction-card-desc" data-en={item.data.description} data-zh={item.data.descriptionZh}>{item.data.descriptionZh}</p>
+        <div class="research-categories">
+          {researchCategories.map((category, index) => (
+            <section class="research-category" id={category.id} aria-labelledby={`category-title-${category.id}`}>
+              <div class="category-banner">
+                <ResearchCover image={category.image} platform={category.coverEn} platformZh={category.coverZh} />
               </div>
-            </a>
+              <div class="category-content">
+                <div class="category-head">
+                  <span class="category-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                  <h3 class="category-title" id={`category-title-${category.id}`} data-en={category.titleEn} data-zh={category.titleZh}>{category.titleZh}</h3>
+                </div>
+                <p class="category-summary" data-en={category.summaryEn} data-zh={category.summaryZh}>{category.summaryZh}</p>
+                <ul class="subdirection-list">
+                  {category.directions.map((direction) => (
+                    <li>
+                      <a class="subdirection-item" href={direction.href}>
+                        <div>
+                          <h4 class="subdirection-title" data-en={direction.titleEn} data-zh={direction.titleZh}>{direction.titleZh}</h4>
+                          <p class="subdirection-desc" data-en={direction.descriptionEn} data-zh={direction.descriptionZh}>{direction.descriptionZh}</p>
+                        </div>
+                        <span class="subdirection-arrow" aria-hidden="true">→</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </section>
           ))}
         </div>
       </div>
@@ -143,37 +157,43 @@ const intro = {
     border-radius: var(--radius);
   }
   .directions-section { padding-top: 0; padding-bottom: 96px; scroll-margin-top: calc(var(--header-h) + 16px); }
-  .directions-section .section-title { max-width: none; border-top: 1px solid var(--ink); padding-top: 24px; margin-bottom: 24px; }
-  .directions-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-  .direction-card {
+  .directions-section .section-title { max-width: none; border-top: 1px solid var(--ink); padding-top: 24px; margin-bottom: 28px; }
+  .research-categories { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+  .research-category {
     display: flex;
     flex-direction: column;
     min-width: 0;
     overflow: hidden;
+    scroll-margin-top: calc(var(--header-h) + 20px);
     border: 1px solid var(--rule-soft);
     border-radius: var(--radius);
     background: var(--surface);
     box-shadow: var(--md-sys-elevation-1);
-    transition: transform var(--md-motion-standard), box-shadow var(--md-motion-standard), border-color var(--md-motion-standard);
   }
-  .direction-card:hover {
-    transform: translateY(-2px);
-    border-color: var(--rule);
-    box-shadow: var(--md-sys-elevation-2);
+  .category-banner { --cover-ratio: 21 / 9; }
+  .category-content { display: flex; flex-direction: column; flex: 1; padding: 26px 28px 28px; }
+  .category-head { display: flex; align-items: baseline; gap: 12px; }
+  .category-index { color: var(--accent); font: 700 14px/1 var(--font-ui); letter-spacing: 0.08em; font-variant-numeric: tabular-nums; }
+  .category-title { margin: 0; font: 700 var(--fs-h3)/var(--lh-snug) var(--font-title); letter-spacing: var(--ls-sub); text-wrap: pretty; }
+  .category-summary { margin: 12px 0 20px; color: var(--muted); font-size: 15px; line-height: 1.7; text-wrap: pretty; }
+  .subdirection-list { list-style: none; margin: auto 0 0; padding: 0; border-top: 1px solid var(--rule-soft); }
+  .subdirection-item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--rule-soft);
   }
-  .direction-card-body { display: flex; flex-direction: column; flex: 1; padding: 24px 26px 28px; }
-  .direction-card-title {
-    margin: 0 0 10px;
-    font-family: var(--font-title);
-    font-size: var(--fs-h3);
-    font-weight: 700;
-    line-height: var(--lh-snug);
-    letter-spacing: var(--ls-sub);
-    text-wrap: pretty;
-    transition: color var(--md-motion-standard);
+  .subdirection-list li:last-child .subdirection-item { border-bottom: 0; padding-bottom: 2px; }
+  .subdirection-title { margin: 0 0 5px; font: 700 var(--fs-h4)/1.45 var(--font-title); text-wrap: pretty; transition: color var(--md-motion-standard); }
+  .subdirection-desc { margin: 0; color: var(--muted); font-size: var(--fs-small); line-height: 1.65; text-wrap: pretty; }
+  .subdirection-arrow { flex-shrink: 0; margin-top: 2px; color: var(--accent); font-size: 18px; line-height: 1.4; transition: transform var(--md-motion-standard); }
+  .subdirection-item:hover .subdirection-title { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+  .subdirection-item:hover .subdirection-arrow { transform: translateX(3px); }
+  @media (max-width: 960px) {
+    .research-categories { grid-template-columns: 1fr; gap: 24px; }
   }
-  .direction-card:hover .direction-card-title { color: var(--accent); }
-  .direction-card-desc { margin: 0; color: var(--muted); font-size: var(--fs-body); line-height: 1.68; }
   @media (max-width: 860px) {
     .funding-grid { grid-template-columns: 1fr; }
   }
@@ -183,7 +203,8 @@ const intro = {
     .funding-year { font-size: 18px; line-height: 1.45; }
     .funding-meta, .funding-item p { margin-left: -3.5rem; }
     .funding-item p { margin-top: 8px; }
-    .directions-list { grid-template-columns: 1fr; gap: 18px; }
-    .direction-card-body { padding: 20px; }
+    .category-banner { --cover-ratio: 16 / 9; }
+    .category-content { padding: 20px; }
+    .subdirection-item { gap: 12px; padding: 14px 0; }
   }
 </style>

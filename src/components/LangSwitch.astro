@@ -1,9 +1,6 @@
----
----
-<div class="lang-switch" id="langSwitch" data-active="zh" role="radiogroup" aria-label="语言切换 / Language Switch">
+<div class="lang-switch" id="langSwitch" role="radiogroup" aria-label="语言切换 / Language Switch">
   <button class="lang-option active" type="button" role="radio" aria-checked="true" data-lang="zh">中文</button>
   <button class="lang-option" type="button" role="radio" aria-checked="false" data-lang="en">EN</button>
-  <div class="lang-slider"></div>
 </div>
 
 <style>
@@ -34,6 +31,4 @@
   }
   .lang-option:hover { color: var(--ink); }
   .lang-option.active { color: var(--ink); pointer-events: none; }
-  /* The old sliding highlight is not used; the element stays so the script keeps working. */
-  .lang-slider { display: none; }
 </style>

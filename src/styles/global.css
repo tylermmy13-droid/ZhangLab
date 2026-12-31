@@ -1,42 +1,22 @@
-/* Zhang Lab — Archival paper editorial system aligned with Material Design 3 & Modern Web Guidance */
+/* Zhang Lab */
 :root {
-  /* M3 Reference & Semantic Color Tokens — Cool White (Anthropic) + Academic Navy */
-  --md-sys-color-surface: #fcfdfe;
-  --md-sys-color-surface-container-lowest: #ffffff;
-  --md-sys-color-surface-container-low: #f5f8fa;
-  --md-sys-color-surface-container: #edf2f6;
-  --md-sys-color-surface-container-high: #e1e8ee;
-  --md-sys-color-on-surface: #191918;
-  --md-sys-color-on-surface-slate: #333330;
-  --md-sys-color-on-surface-variant: #55544e;
-  --md-sys-color-on-surface-muted: #6e6c65;
-  --md-sys-color-primary: #184a78;
-  --md-sys-color-primary-deep: #112d47;
-  --md-sys-color-primary-container: #e6eef5;
-  --md-sys-color-tertiary: #b85a3a;
-  --md-sys-color-outline: rgba(25, 25, 24, 0.22);
-  --md-sys-color-outline-variant: rgba(25, 25, 24, 0.1);
-
-  /* Backward-compatible semantic aliases */
-  --paper: var(--md-sys-color-surface);
-  --surface: var(--md-sys-color-surface-container-lowest);
-  --paper-deep: var(--md-sys-color-surface-container);
-  --ink: var(--md-sys-color-on-surface);
-  --slate: var(--md-sys-color-on-surface-slate);
-  --muted: var(--md-sys-color-on-surface-variant);
-  --faint: var(--md-sys-color-on-surface-muted);
-  --accent: var(--md-sys-color-primary);
-  --accent-deep: var(--md-sys-color-primary-deep);
-  --clay: var(--md-sys-color-tertiary);
-  --sage: var(--md-sys-color-surface-container-low);
-  --tint: var(--md-sys-color-primary-container);
-  --rule: var(--md-sys-color-outline);
-  --rule-soft: var(--md-sys-color-outline-variant);
+  --paper: #fcfdfe;
+  --surface: #ffffff;
+  --paper-deep: #edf2f6;
+  --ink: #191918;
+  --slate: #333330;
+  --muted: #55544e;
+  --faint: #6e6c65;
+  --accent: #184a78;
+  --accent-deep: #112d47;
+  --clay: #b85a3a;
+  --sage: #f5f8fa;
+  --rule: rgba(25, 25, 24, 0.22);
+  --rule-soft: rgba(25, 25, 24, 0.1);
 
   /* M3 Elevation & Shape Tokens */
   --md-sys-elevation-1: 0 1px 2px rgba(25, 25, 24, 0.04), 0 4px 12px rgba(25, 25, 24, 0.03);
   --md-sys-elevation-2: 0 2px 4px rgba(25, 25, 24, 0.05), 0 12px 28px rgba(25, 25, 24, 0.06);
-  --shadow-paper: var(--md-sys-elevation-1);
   --radius: 6px;
   --radius-sm: 4px;
   --radius-pill: 999px;
@@ -50,8 +30,7 @@
   --gutter: clamp(24px, 5vw, 88px);
   --header-h: 76px;
 
-  /* M3 Five-Role Fluid Type Scale */
-  --fs-display: clamp(38px, 3.8vw, 58px);
+  /* Typography */
   --fs-h1: clamp(34px, 3.5vw, 52px);
   --fs-h2: clamp(26px, 2.5vw, 36px);
   --fs-h3: clamp(20px, 1.65vw, 24px);
@@ -61,9 +40,8 @@
   --fs-prose: 18px;
   --fs-small: 14px;
   --fs-meta: 12px;
-  --fs-nav: calc(15px + 1.5px);
+  --fs-nav: 16.5px;
 
-  --w-title: 400;
   --w-label: 600;
   --lh-tight: 1.14;
   --lh-snug: 1.3;
@@ -72,7 +50,7 @@
 
   --font-title: "Charter", "Source Han Serif CN", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
   --font-body: "Manrope", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
-  --font-read: "Charter", "Source Han Serif CN", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --font-read: var(--font-title);
   --font-ui: var(--font-body);
 }
 
@@ -116,7 +94,6 @@
 
 /* M3 Script-Height Adaptation for CJK */
 html[lang="zh-CN"] {
-  --fs-display: clamp(34px, 3.3vw, 52px);
   --fs-h1: clamp(32px, 3.2vw, 48px);
   --fs-h2: clamp(24px, 2.3vw, 34px);
   --fs-h3: clamp(19px, 1.55vw, 23px);
@@ -124,8 +101,6 @@ html[lang="zh-CN"] {
   --fs-lede: clamp(16px, 1.15vw, 18px);
   --fs-prose: 17px;
   --fs-meta: 12.5px;
-  --fs-nav: calc(15px + 1.5px);
-  --w-title: 500;
   --w-label: 500;
   --lh-tight: 1.3;
   --lh-snug: 1.44;
@@ -228,15 +203,7 @@ img { max-width: 100%; display: block; }
   letter-spacing: -0.02em;
   line-height: 1;
 }
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 28px;
-  height: 32px;
-  color: var(--accent);
-}
-.brand-mark svg { width: 100%; height: 100%; }
-.brand-text {white-space: nowrap; font-weight: 700; }
+.brand-text { white-space: nowrap; font-weight: 700; }
 
 .nav { display: flex; align-items: center; justify-self: end; gap: clamp(18px, 2vw, 30px); }
 .nav a {
@@ -267,7 +234,7 @@ img { max-width: 100%; display: block; }
 .nav-toggle { display: none; }
 
 /* M3 Label & Metadata Tokens */
-.label, .tag-pill, .page-eyebrow {
+.label, .tag-pill {
   display: block;
   margin: 0 0 8px;
   color: var(--clay);
@@ -278,8 +245,7 @@ img { max-width: 100%; display: block; }
   line-height: 1.45;
   text-transform: uppercase;
 }
-html[lang="zh-CN"] .label,
-html[lang="zh-CN"] .page-eyebrow {
+html[lang="zh-CN"] .label {
   letter-spacing: 0.04em;
   text-transform: none;
 }
@@ -313,16 +279,6 @@ html[lang="zh-CN"] .page-eyebrow {
 }
 .button:hover { background: var(--accent-deep); border-color: var(--accent-deep); }
 .button:active { transform: translateY(1px); }
-.button.is-secondary {
-  color: var(--ink);
-  background: var(--surface);
-  border-color: var(--rule);
-}
-.button.is-secondary:hover {
-  color: var(--accent);
-  border-color: var(--accent);
-  background: var(--surface);
-}
 .section-cta {
   min-height: auto;
   padding: 4px 0;
@@ -356,7 +312,6 @@ html[lang="zh-CN"] .page-eyebrow {
   letter-spacing: var(--ls-title);
   text-wrap: balance;
 }
-.section-copy { max-width: 580px; margin: 0; color: var(--muted); font-size: var(--fs-body); line-height: 1.65; }
 
 .collection-hero, .publication-hero { padding: clamp(48px, 6vw, 84px) 0 0; }
 .collection-hero-inner, .publication-hero-inner {
@@ -374,17 +329,6 @@ html[lang="zh-CN"] .page-eyebrow {
   line-height: var(--lh-tight);
   letter-spacing: var(--ls-title);
   text-wrap: balance;
-}
-.collection-title em, .publication-title em { font-style: italic; color: var(--accent); }
-html[lang="zh-CN"] .collection-title em,
-html[lang="zh-CN"] .publication-title em { font-style: normal; }
-.collection-lede, .publication-lede {
-  max-width: 660px;
-  margin: 14px 0 0;
-  color: var(--muted);
-  font-size: var(--fs-lede);
-  line-height: 1.68;
-  text-wrap: pretty;
 }
 .publication-archive > .section { padding-top: 36px; }
 
@@ -455,7 +399,6 @@ html[lang="zh-CN"] .publication-title em { font-style: normal; }
   transition: color var(--md-motion-standard);
 }
 .card:hover h3 { color: var(--accent); }
-.card .publication-card-title { font-weight: 700; }
 .card p { max-width: 720px; margin: 0 0 10px; color: var(--muted); font-size: var(--fs-body); line-height: 1.65; text-wrap: pretty; }
 .card-meta-row {
   display: flex;
@@ -548,7 +491,6 @@ html[lang="zh-CN"] .publication-title em { font-style: normal; }
 }
 .footer-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px 56px; }
 .footer .brand { margin-bottom: 16px; color: #fffefb; font-size: 26px; }
-.footer .brand-mark { color: #b8c9d8; }
 .footer p, .footer address { margin: 0; font-style: normal; font-size: 15px; line-height: 1.7; }
 .footer address p + p { margin-top: 10px; }
 .footer a:not(.brand) { color: #fffefb; text-decoration: underline; text-decoration-color: rgba(255, 254, 251, 0.36); text-underline-offset: 4px; }
@@ -565,7 +507,7 @@ html[lang="zh-CN"] .publication-title em { font-style: normal; }
   line-height: 1.6;
 }
 
-html[lang="zh-CN"] :where(.collection-lede, .publication-lede, .section-copy, .detail-description) { line-height: 1.82; }
+html[lang="zh-CN"] :where(.detail-description) { line-height: 1.82; }
 html[lang="zh-CN"] .card p, html[lang="zh-CN"] .prose p, html[lang="zh-CN"] .prose li { line-height: 1.88; }
 html[lang="zh-CN"] .nav a, html[lang="zh-CN"] .button { letter-spacing: 0.025em; }
 
@@ -573,7 +515,6 @@ html[lang="zh-CN"] .nav a, html[lang="zh-CN"] .button { letter-spacing: 0.025em;
   :root { --gutter: clamp(20px, 4.5vw, 48px); }
   .header-inner { gap: 12px 24px; }
   .brand { font-size: 22px; gap: 8px; }
-  .brand-mark { width: 24px; height: 28px; }
   .nav { gap: 18px; }
 }
 @media (max-width: 900px) {
@@ -617,7 +558,6 @@ html[lang="zh-CN"] .nav a, html[lang="zh-CN"] .button { letter-spacing: 0.025em;
   :root { --gutter: 20px; --header-h: 62px; }
   .header-inner { gap: 8px 12px; }
   .brand { font-size: 20px; gap: 7px; }
-  .brand-mark { width: 22px; height: 26px; }
   .nav-toggle { font-size: 14px; padding-left: 0; }
   .site-header[data-open="true"] .nav { grid-template-columns: repeat(2, 1fr); }
   .section { padding: 48px 0; }

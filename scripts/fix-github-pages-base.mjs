@@ -7,7 +7,7 @@ const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const exts = new Set(['.html', '.css', '.js', '.mjs']);
 const roots = [
   'favicon\\.svg', 'assets', '_astro', 'paper-sites', 'collections',
-  'contact', 'faq', 'news', 'our-team', 'publications'
+  'contact', 'news', 'our-team', 'publications'
 ];
 const rootPattern = roots.join('|');
 

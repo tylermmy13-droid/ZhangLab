@@ -1,4 +1,5 @@
-// Ordered by program and recognition level. Use the term of funding when known.
+// Sorted by year (newest first); within the same year, ordered by program and recognition level.
+// Use the term of funding when known.
 // Faculty project records: https://daoshi.shsmu.edu.cn/dsxxgl/dsfc/grxx?newid=4bb7c7c2-128b-47af-8a8f-df429587e360&zsyx=722
 // https://daoshi.shsmu.edu.cn/dsxxgl/dsfc/grxx?newid=fb313155-12cf-4af1-86c1-f91bbb081a9d&zsyx=722
 // The lab supplied the 2026 aging topic; the formal title and grant number are not public here.
@@ -199,14 +200,16 @@ const awards = [
   },
 ];
 
+const byYearDesc = (a: { year: string }, b: { year: string }) => Number(b.year) - Number(a.year);
+
 export const highlights = [
   {
-    id: 'funding', titleZh: '科研项目', titleEn: 'Research Funding', items: funding,
+    id: 'funding', titleZh: '科研项目', titleEn: 'Research Funding', items: [...funding].sort(byYearDesc),
     noteZh: '据上海交通大学医学院公布的课题组介绍，张力先后主持国家自然科学基金项目 9 项，包括重点国际（地区）合作研究项目。所主持科研项目总经费超过 5,000 万元。',
     noteEn: 'Shanghai Jiao Tong University School of Medicine reports that ZHANG Li has led nine NSFC projects, including a Key International Joint Research Program project. Total funding for research led by ZHANG Li exceeds CNY 50 million.',
   },
   {
-    id: 'awards', titleZh: '获奖与荣誉', titleEn: 'Awards & Honors', items: awards,
+    id: 'awards', titleZh: '获奖与荣誉', titleEn: 'Awards & Honors', items: [...awards].sort(byYearDesc),
     noteZh: '张力以第一完成人获中华医学科技奖二等奖 2 项、教育部科技进步二等奖 1 项。陈齐山还入选上海市东方英才计划及上海市高水平地方高校创新团队。',
     noteEn: 'As lead contributor, ZHANG Li has received two second prizes from the Chinese Medical Association and one from the Ministry of Education for advances in science and technology. CHEN Qishan was also selected for the Shanghai Oriental Talent Program and a municipal university innovation team.',
   },

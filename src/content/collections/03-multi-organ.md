@@ -8,7 +8,6 @@ platform: "Multi-Organ"
 platformZh: "多器官互作"
 tags: ["Multi-organ", "Cardiometabolic", "Kidney", "Cardio-oncology"]
 image: "/assets/cards/art-cells.jpg"
-accentColor: "#5a6e54"
 ---
 
 <p data-en="We combine clinical cohorts, circulating proteomics, and genetic animal models to investigate reciprocal signaling between the cardiovascular system and renal, metabolic, and oncologic diseases." data-zh="本研究方向结合临床队列、循环蛋白组学与基因工程动物模型，探讨心血管系统与肾脏疾病、代谢紊乱及肿瘤之间的双向调控机制。">本研究方向结合临床队列、循环蛋白组学与基因工程动物模型，探讨心血管系统与肾脏疾病、代谢紊乱及肿瘤之间的双向调控机制。</p>

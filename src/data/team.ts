@@ -1,13 +1,11 @@
 // ===== 团队成员数据 =====
-export type TeamLevel = 1 | 2 | 3 | 4 | 5;
-
-export interface TeamMember {
+interface TeamMember {
   slug: string;
   name: string;
   nameZh: string;
   role: string;
   roleZh: string;
-  level: TeamLevel;
+  level: 1 | 2 | 3 | 4;
   img: string;
   desc: string;
   descZh: string;

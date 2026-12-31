@@ -9,7 +9,7 @@ const publications = (await getCollection('publications'))
 
 const years = Array.from(new Set(publications.map((item) => String(item.data.pubDate.getUTCFullYear())))).sort((a, b) => Number(b) - Number(a));
 ---
-<BaseLayout title="Publications | Zhang Lab" description="Published academic articles from Zhang Lab." bodyClass="home-warm">
+<BaseLayout title="Publications | Zhang Lab" description="Published academic articles from Zhang Lab.">
   <main class="publication-archive">
     <section class="publication-hero">
       <div class="container publication-hero-inner">

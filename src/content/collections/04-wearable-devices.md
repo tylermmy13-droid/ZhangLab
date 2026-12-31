@@ -8,7 +8,6 @@ platform: "Med-Eng"
 platformZh: "医工交叉"
 tags: ["Wearables", "Biomedical Radar", "Signal Processing"]
 image: "/assets/cards/art-glass.jpg"
-accentColor: "#8c7a5b"
 ---
 
 <p data-en="In collaboration with biomedical engineering teams at Shanghai Jiao Tong University, we develop and validate wearable and contactless radar-based systems for continuous cardiovascular monitoring." data-zh="本研究方向与上海交通大学工科团队深度合作，开展可穿戴传感及非接触式生物医学毫米波雷达系统的研发与临床验证，探索院外长期心血管监测路径。">本研究方向与上海交通大学工科团队深度合作，开展可穿戴传感及非接触式生物医学毫米波雷达系统的研发与临床验证，探索院外长期心血管监测路径。</p>
