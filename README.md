@@ -59,29 +59,38 @@ draft: true
 
 三类内容均支持 Markdown 和 MDX，字段定义见 [content.config.ts](src/content.config.ts)。页面默认显示中文，[语言脚本](public/assets/js/i18n.js) 根据 `data-zh` 和 `data-en` 切换内容。导航和页脚在 [BaseLayout.astro](src/layouts/BaseLayout.astro)，全站字体、颜色和通用样式在 [global.css](src/styles/global.css)。
 
-## 与 WorkBuddy 协作
+## 与独立版 CodeBuddy 协作
 
-在两个工具中选择同一个仓库根目录。Claude Code 通过 [CLAUDE.md](CLAUDE.md) 引入 [AGENTS.md](AGENTS.md)，WorkBuddy 通过[项目规则](.codebuddy/rules/handoff.md)读取同一份规范。`.workbuddy/` 只存本机记录，不能作为项目根目录。修改规则后在 WorkBuddy 中新开任务；受限工作区可能不自动加载项目规则。
+先在终端运行 `codebuddy`，按提示登录。仓库的[协作入口](scripts/buddy.mjs)直接调用 PATH 中的 `codebuddy`，沿用该 CLI 的账号和模型配置。Claude Code 通过 [CLAUDE.md](CLAUDE.md) 引入 [AGENTS.md](AGENTS.md)，CodeBuddy 通过[交接规则](.codebuddy/rules/handoff.md)和任务附加指令读取同一份规范。
 
-也可以在 Claude Code 的终端使用[本地入口](scripts/buddy.mjs)。先运行本地检查，它只探测 CLI 参数和工作区状态，不调用模型：
+在仓库根目录检查 CLI、工作区和会话状态。检查不会发送推理任务，也不显示账号标识：
 
 ```bash
 npm run buddy -- --check
 ```
 
-以下命令会把任务和模型读取的内容发送到当前 CodeBuddy 服务。只使用获准公开的材料。默认只读，需编辑时显式加 `--edit`；可用 `--model ID` 选择账号可用的模型。需要登录时使用官方客户端，不要复制会话凭据。
+查看当前 CLI 会话列出的模型，或只确认一次模型选择，不发送任务：
 
 ```bash
-npm run buddy -- "核对研究方向链接与详情页标题，列出不一致之处"
+npm run buddy -- --models
+npm run buddy -- --check --model kimi-k3.2-flash --effort high
+```
+
+`--model` 接受完整 ID 或唯一的显示名。指定模型后，入口会先核对会话选中的 ID；无法确认时停止。`--effort` 传入本次请求的推理强度，实际支持情况取决于服务端。列表可能同时包含内置模型和本地自定义配置，不能据此判断计费渠道。需要登录时使用官方客户端，不要复制会话凭据。
+
+以下命令会把任务和模型读取的内容发送到当前 CodeBuddy 服务。只使用获准公开的材料。默认只读，需编辑时显式加 `--edit`。
+
+```bash
+npm run buddy -- --model kimi-k3.2-flash --effort high "核对研究方向链接与详情页标题，列出不一致之处"
 ```
 
 ```bash
 npm run buddy -- --edit "仅修正 src/data/researchAreas.ts 中的英文拼写，列出修改项"
 ```
 
-入口优先使用 macOS WorkBuddy 内置的 CodeBuddy 模块，找不到时尝试 PATH 中的 `codebuddy`。内置模块可能随版本变化，桌面登录和模型授权未必能在 CLI 复用。命令行仅开放读取与检索工具；编辑模式额外开放 Edit，授权范围为 `src/`，且启动前须在分支上、工作区干净。两种模式都不开放 Shell 或外部 MCP 工具。
+入口默认只开放读取与检索工具；编辑模式额外开放 Edit，授权范围为 `src/`，且启动前须在分支上、工作区干净。两种模式都不开放 Shell 或外部 MCP 工具。
 
-交接时暂停另一端写入，结束后由 Claude Code 复核差异并验证。项目规则与 [CodeBuddy 权限配置](.codebuddy/settings.json) 不能代替系统沙箱，也不会锁定另一个编辑器。直接在桌面版新建任务时，命令行入口的检查不会运行。
+交接时暂停另一端写入，结束后由 Claude Code 复核差异并验证。项目规则与 [CodeBuddy 权限配置](.codebuddy/settings.json) 不能代替系统沙箱，也不会锁定另一个编辑器。直接运行 `codebuddy` 时不会执行协作入口的工作区检查。
 
 ## 发布
 
