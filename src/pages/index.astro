@@ -93,8 +93,10 @@ const publications = (await getCollection('publications')).filter((item) => !ite
     flex-wrap: wrap;
     gap: 4px 24px;
     margin-top: 32px;
-    padding-top: 22px;
-    border-top: 1px solid var(--rule);
+    padding: 18px 24px;
+    border-radius: var(--radius);
+    background: var(--accent-deep);
+    color: white;
   }
   .student-note h3 { margin: 0; font: 700 clamp(22px, 1.9vw, 26px)/1.4 var(--font-title); }
   .student-note a {
@@ -102,7 +104,7 @@ const publications = (await getCollection('publications')).filter((item) => !ite
     align-items: center;
     min-height: 44px;
     max-width: 100%;
-    color: var(--accent);
+    color: inherit;
     font-size: clamp(18px, 1.6vw, 21px);
     font-weight: 600;
     text-decoration: underline;
@@ -111,6 +113,7 @@ const publications = (await getCollection('publications')).filter((item) => !ite
     overflow-wrap: anywhere;
   }
   .student-note a:last-child { margin-left: auto; font-size: 17px; }
+  .student-note a:focus-visible { outline-color: white; }
   .student-note a:hover { text-decoration-thickness: 2px; }
 
   .area-row {
@@ -142,7 +145,7 @@ const publications = (await getCollection('publications')).filter((item) => !ite
   .home-news { padding-top: 0; background: var(--paper); }
 
   @media (max-width: 860px) {
-    .student-note { flex-direction: column; align-items: flex-start; gap: 0; }
+    .student-note { flex-direction: column; align-items: flex-start; gap: 0; padding: 18px 16px; }
     .student-note a:last-child { margin-left: 0; }
   }
   @media (max-width: 640px) {

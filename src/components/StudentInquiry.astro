@@ -9,38 +9,41 @@
     <p data-en="Email us at the address below for a faster reply." data-zh="通过以下邮箱咨询，通常能更快收到回复。">通过以下邮箱咨询，通常能更快收到回复。</p>
     <a href="mailto:tyler.gptaskle@dotmail.com">tyler.gptaskle@dotmail.com</a>
   </div>
+  <img src="/assets/heart.png" alt="" width="1000" height="1000" loading="lazy" />
   <div class="inquiry-contact">
     <h2 class="inquiry-question">
       <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M16 3.5a4 4 0 0 1 0 7.5M18 14a5 5 0 0 1 4 5v2"/></svg>
       <span data-en="From another university?" data-zh="来自其他本科院校？">来自其他本科院校？</span>
     </h2>
-    <p data-en="If you’re unsure which opportunities are open to you, ask your university first, then confirm with the lab leads. You’re also welcome to email us at the address above." data-zh="如果不确定能参加哪些项目，请先咨询所在学校，再与课题组负责人确认。也欢迎通过上方邮箱咨询。">如果不确定能参加哪些项目，请先咨询所在学校，再与课题组负责人确认。也欢迎通过上方邮箱咨询。</p>
+    <p data-en="If you’re unsure which opportunities are open to you, check with your university first, then confirm with the lab leads. You’re also welcome to email us at the undergraduate inquiry address." data-zh="如果不确定能参加哪些项目，请先咨询所在学校，再与课题组负责人确认。也欢迎发邮件到本科生咨询邮箱。">如果不确定能参加哪些项目，请先咨询所在学校，再与课题组负责人确认。也欢迎发邮件到本科生咨询邮箱。</p>
     <a class="more-contacts" href="/contact/#contacts" data-en="Contact the lab leads →" data-zh="联系课题组负责人 →">联系课题组负责人 →</a>
   </div>
-  <img src="/assets/heart.png" alt="" width="1000" height="1000" loading="lazy" />
 </aside>
 
 <style>
   .student-inquiry {
-    position: relative;
-    padding: clamp(32px, 3vw, 48px) 30% clamp(28px, 2.6vw, 40px) clamp(28px, 4vw, 64px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(130px, 18%, 190px) minmax(0, 1fr);
+    column-gap: 2vw;
+    padding: clamp(32px, 3vw, 44px) clamp(28px, 4vw, 48px);
     border-radius: var(--radius);
     background: var(--accent-deep);
     color: white;
     font-size: clamp(18px, 1.5vw, 21px);
   }
   .student-inquiry img {
-    position: absolute;
-    right: 2%;
-    top: 0;
-    width: 28%;
-    height: 100%;
-    object-fit: contain;
+    align-self: center;
+    width: 100%;
+    height: auto;
     filter: grayscale(1) invert(1) contrast(1.15);
     mix-blend-mode: screen;
     pointer-events: none;
   }
   .student-inquiry p { margin: 0; color: #e1ebf3; text-wrap: pretty; }
+  .inquiry-contact { display: flex; flex-direction: column; align-items: flex-start; }
+  .inquiry-contact p { margin-bottom: 12px; }
+  .inquiry-contact a { margin-top: auto; }
+  .inquiry-title, .inquiry-welcome { grid-column: 1 / -1; text-align: center; }
   .inquiry-title {
     margin: 0 0 10px;
     font: 700 clamp(28px, 2.8vw, 42px) / var(--lh-snug) var(--font-title);
@@ -48,23 +51,17 @@
   }
   .inquiry-title:lang(zh) { word-break: keep-all; }
   .student-inquiry .inquiry-welcome {
-    margin-bottom: 18px;
+    margin-bottom: 28px;
     color: white;
     font: 600 clamp(22px, 2vw, 27px) / 1.55 var(--font-ui);
-    text-wrap: pretty;
-  }
-  .inquiry-contact { margin-top: 20px; }
-  .inquiry-contact + .inquiry-contact {
-    margin-top: 16px;
-    padding-top: 22px;
-    border-top: 1px solid rgb(225 235 243 / 22%);
+    text-wrap: balance;
   }
   .inquiry-question {
     display: flex;
     align-items: center;
     gap: 12px;
     margin: 0 0 6px;
-    font: 700 clamp(22px, 2.3vw, 33px) / var(--lh-snug) var(--font-title);
+    font: 700 clamp(20px, 1.8vw, 26px) / var(--lh-snug) var(--font-title);
     text-wrap: balance;
   }
   .inquiry-question:lang(zh) { word-break: keep-all; }
@@ -88,12 +85,17 @@
     text-underline-offset: 6px;
     overflow-wrap: anywhere;
   }
-  .inquiry-contact a[href^="mailto:"] { font-size: calc(1em + 4px); font-weight: 700; }
+  .inquiry-contact a[href^="mailto:"] { font-size: clamp(17px, 1.4vw, 20px); font-weight: 700; }
   .more-contacts { font-weight: 700; }
   .student-inquiry a:hover { text-decoration-thickness: 2px; }
   .student-inquiry a:focus-visible { outline-color: white; }
-  @media (max-width: 720px) {
-    .student-inquiry { padding: 26px 14px 20px; }
+  @media (max-width: 840px) {
+    .student-inquiry { display: block; padding: 26px 20px 24px; }
+    img + .inquiry-contact {
+      margin-top: 16px;
+      padding-top: 22px;
+      border-top: 1px solid rgb(225 235 243 / 22%);
+    }
     .student-inquiry img { display: none; }
   }
 </style>
