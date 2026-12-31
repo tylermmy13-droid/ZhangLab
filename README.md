@@ -29,12 +29,12 @@ npm run preview -- --base /ZhangLab
 
 | 更新内容 | 修改位置 | 显示规则 |
 | --- | --- | --- |
-| 首页标题和轮换图 | [HomeHero.astro](src/components/HomeHero.astro)、[首页图片](public/assets/home/) | 首页其他区块见 [index.astro](src/pages/index.astro) |
-| 关于与研究方向 | [关于页](src/pages/collections/index.astro)、[四大方向](src/data/researchAreas.ts)、[细分详情](src/content/collections/) | `/collections/#directions` 定位到研究方向，按临床研究、基础研究、医工交叉、智慧医学四大类展示；封面短标题用 `coverZh`/`coverEn`（对应 `ResearchCover` 的 `platformZh`/`platform`），细分方向链接到 `src/content/collections/` 详情页 |
+| 首页标题和轮换图 | [HomeHero.astro](src/components/HomeHero.astro)、[首页图片](public/assets/home/) | 每 7 秒自动淡入淡出轮换，无底部按钮；悬停暂停并尊重 `prefers-reduced-motion`；首页其他区块见 [index.astro](src/pages/index.astro) |
+| 关于与研究方向 | [关于页](src/pages/collections/index.astro)、[四大方向](src/data/researchAreas.ts)、[细分详情](src/content/collections/) | `/collections/#directions` 定位到研究方向，按临床研究、基础研究、医工交叉、智慧医学四大类展示（首页为 2×2 卡片）；封面短标题用 `coverZh`/`coverEn`（对应 `ResearchCover` 的 `platformZh`/`platform`），封面名称两侧用 `\` 斜杠框，细分方向链接到 `src/content/collections/` 详情页 |
 | 项目与荣誉 | [research.ts](src/data/research.ts) | 按年份从新到旧排列（同年份保持原优先级），每组先显示前 5 项，其余折叠展示 |
 | 论文 | [publications](src/content/publications/) | 按发表日期倒序，首页显示最近 4 篇；`paperUrl` 链接原文，`paperSite` 优先打开[本站专题](public/paper-sites/) |
-| 团队 | [team.ts](src/data/team.ts)、[students.ts](src/data/students.ts) | 教师个人页按 `slug` 生成，个人页论文单独维护；学生按培养层次分组 |
-| 动态 | [news](src/content/news/)、[排序逻辑](src/data/news.ts) | 按发布日期倒序，首页显示最近 3 条 |
+| 团队 | [team.ts](src/data/team.ts)、[students.ts](src/data/students.ts) | 教师个人页按 `slug` 生成，个人页论文单独维护；`role`/`roleZh` 放职务头衔，`desc`/`descZh` 只写研究专长与成果概述，避免与 `honors` 重复；学生按培养层次分组 |
+| 动态 | [news](src/content/news/)、[排序逻辑](src/data/news.ts) | 按发布日期倒序，首页显示最近 3 条；填写 `coverLabel` 时封面标签两侧使用六角星号框（`ResearchCover` 的 `mark="star"`） |
 | 联系方式 | [联系页](src/pages/contact/index.astro)、[本科生咨询](src/components/StudentInquiry.astro) | 更新邮箱时也检查首页和团队个人页 |
 
 ### 新增动态
