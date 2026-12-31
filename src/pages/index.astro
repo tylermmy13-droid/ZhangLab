@@ -115,11 +115,11 @@ const publications = (await getCollection('publications')).filter((item) => !ite
 
   .area-row {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
   }
   .area {
-    --cover-ratio: 2 / 1;
+    --cover-ratio: 5 / 2;
     display: flex;
     flex-direction: column;
     min-width: 0;
@@ -152,14 +152,11 @@ const publications = (await getCollection('publications')).filter((item) => !ite
   .home-publications { background: var(--paper); }
   .home-news { padding-top: 0; background: var(--paper); }
 
-  @media (max-width: 1080px) {
-    .area-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
   @media (max-width: 860px) {
     .student-note { flex-direction: column; align-items: flex-start; gap: 0; }
     .student-note a:last-child { margin-left: 0; }
   }
-  @media (max-width: 600px) {
-    .area-row { grid-template-columns: 1fr; }
+  @media (max-width: 640px) {
+    .area-row { grid-template-columns: 1fr; gap: 18px; }
   }
 </style>

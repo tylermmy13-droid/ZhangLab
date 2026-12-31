@@ -26,8 +26,8 @@ export const researchCategories: ResearchCategory[] = [
     coverZh: '临床研究',
     coverEn: 'Clinical Research',
     image: '/assets/cards/art-waves.jpg',
-    summaryZh: '立足心脏影像、介入诊疗与长期随访队列，围绕高血压、冠心病与心力衰竭开展临床风险分层和预后研究。',
-    summaryEn: 'We integrate cardiac imaging, interventional cardiology, and longitudinal cohorts to study risk stratification and outcomes in hypertension, coronary artery disease, and heart failure.',
+    summaryZh: 'PET 心肌灌注与冠脉功能评估、复杂钙化病变介入治疗、高血压与心力衰竭的长期随访及预后。',
+    summaryEn: 'PET myocardial perfusion and coronary function, intervention for calcified coronary lesions, and long-term follow-up in hypertension and heart failure.',
     directions: [
       {
         titleZh: '心肌灌注与冠脉功能评估',
@@ -59,8 +59,8 @@ export const researchCategories: ResearchCategory[] = [
     coverZh: '基础研究',
     coverEn: 'Basic Research',
     image: '/assets/cards/art-vessel.jpg',
-    summaryZh: '运用遗传谱系示踪、单细胞测序与类器官模型，解析血管损伤修复、心肌重构及多器官互作的分子机制。',
-    summaryEn: 'We use genetic lineage tracing, single-cell sequencing, and organoid models to uncover mechanisms of vascular repair, cardiac remodeling, and multi-organ crosstalk.',
+    summaryZh: '血管损伤后的内皮修复与平滑肌表型转换、心肌梗死后的细胞保护与心室重构、心肾代谢与多器官互作。',
+    summaryEn: 'Endothelial repair and smooth muscle plasticity after vascular injury, cardiomyocyte protection and remodeling after infarction, and cardiorenal crosstalk.',
     directions: [
       {
         titleZh: '血管再生修复与命运调控',
@@ -92,8 +92,8 @@ export const researchCategories: ResearchCategory[] = [
     coverZh: '医工交叉',
     coverEn: 'Med–Eng Integration',
     image: '/assets/cards/art-glass.jpg',
-    summaryZh: '联合生物医学工程与电子信息团队，研发毫米波雷达、柔性可穿戴传感及创新介入器械并推动临床转化。',
-    summaryEn: 'Collaborating with engineers to develop millimeter-wave radar, wearable sensors, and novel cardiovascular devices for clinical translation.',
+    summaryZh: '毫米波雷达无感生命体征监测、可穿戴心血管传感、冠脉与结构性心脏病介入器械的临床验证。',
+    summaryEn: 'Contactless millimeter-wave monitoring, wearable cardiovascular sensing, and clinical evaluation of coronary and structural heart devices.',
     directions: [
       {
         titleZh: '毫米波雷达无感生命监测',
@@ -125,8 +125,8 @@ export const researchCategories: ResearchCategory[] = [
     coverZh: '智慧医学',
     coverEn: 'Intelligent Medicine',
     image: '/assets/cards/art-network.jpg',
-    summaryZh: '融合人工智能、多模态医学数据与计算建模，构建可解释、可验证的心血管疾病智能诊疗与风险预测体系。',
-    summaryEn: 'Combining AI, multimodal medical data, and computational modeling to build interpretable and validated tools for cardiovascular care and risk prediction.',
+    summaryZh: '心血管影像定量分析、急危重症与慢性病风险预测模型、基因组与蛋白组等多组学数据整合。',
+    summaryEn: 'Quantitative cardiovascular imaging, risk prediction models for critical and chronic disease, and multi-omics data integration.',
     directions: [
       {
         titleZh: '心血管影像智能定量解析',
