@@ -10,17 +10,33 @@ tags: ["Cardiac PET", "Hypertension", "Coronary Intervention"]
 image: "/assets/cards/art-waves.jpg"
 ---
 
-<h2 data-en="Myocardial perfusion in hypertension" data-zh="高血压患者的心肌灌注与心衰风险">高血压患者的心肌灌注与心衰风险</h2>
+<h2 id="perfusion" data-en="Myocardial perfusion and coronary function" data-zh="心肌灌注与冠脉功能评估">心肌灌注与冠脉功能评估</h2>
 
-<p data-en="Can impaired perfusion signal heart failure risk in patients without flow-limiting coronary artery disease? In a study of 358 patients with hypertension, we used PET to measure blood flow across the layers of the heart muscle at rest and under stress. Patients with lower subendocardial myocardial flow reserve were more likely to have myocardial injury and to be hospitalized for heart failure during follow-up." data-zh="即使冠状动脉狭窄尚未限制血流，心肌灌注异常能否提示心衰风险？我们利用 PET 心肌灌注显像，测量了 358 例高血压患者在静息和负荷状态下各层心肌的血流量。心内膜下心肌血流储备较低的患者更常出现心肌损伤，随访期间因心衰住院的风险也更高。">即使冠状动脉狭窄尚未限制血流，心肌灌注异常能否提示心衰风险？我们利用 PET 心肌灌注显像，测量了 358 例高血压患者在静息和负荷状态下各层心肌的血流量。心内膜下心肌血流储备较低的患者更常出现心肌损伤，随访期间因心衰住院的风险也更高。</p>
+<p data-en="In a study of 358 patients with hypertension and no flow-limiting coronary artery disease, researchers used PET to measure blood flow across myocardial layers at rest and during stress. Lower subendocardial myocardial flow reserve was associated with myocardial injury." data-zh="在一项纳入 358 例高血压患者的研究中，受试者均无明显限制血流的冠状动脉病变。研究人员用 PET 分别测量静息和负荷状态下各层心肌的血流量，发现心内膜下心肌血流储备较低的患者更常出现心肌损伤。">在一项纳入 358 例高血压患者的研究中，受试者均无明显限制血流的冠状动脉病变。研究人员用 PET 分别测量静息和负荷状态下各层心肌的血流量，发现心内膜下心肌血流储备较低的患者更常出现心肌损伤。</p>
 
 [Xiaolei Xu et al. *Circulation*. 2024;150:1075–1086.](https://doi.org/10.1161/CIRCULATIONAHA.123.067083)
 
-<h2 data-en="Long-term outcomes after coronary stenting" data-zh="冠状动脉支架植入后的远期预后">冠状动脉支架植入后的远期预后</h2>
+<h2 id="coronary-intervention" data-en="Coronary calcification and outcomes after stenting" data-zh="冠脉钙化病变与支架植入后预后">冠脉钙化病变与支架植入后预后</h2>
+
+<p data-en="Professor ZHANG Li leads a project on single-use intravascular lithotripsy catheters for de novo calcified coronary lesions. The Shanghai Science and Technology Commission approved the project (25SF1902700) for October 2025 through September 2028." data-zh="针对原发性冠状动脉钙化病变，张力教授牵头开展一次性使用冠脉血管内冲击波导管应用示范项目。该项目由上海市科委立项，项目编号为 25SF1902700，实施期为 2025 年 10 月至 2028 年 9 月。">针对原发性冠状动脉钙化病变，张力教授牵头开展一次性使用冠脉血管内冲击波导管应用示范项目。该项目由上海市科委立项，项目编号为 25SF1902700，实施期为 2025 年 10 月至 2028 年 9 月。</p>
+
+<a href="/news/coronary-lithotripsy/" data-en="Catheter project and funding announcement" data-zh="冠脉冲击波导管项目及立项依据">冠脉冲击波导管项目及立项依据</a>
 
 <p data-en="A retrospective study of 986 patients who underwent coronary stenting found that patients with coronary small vessel disease more often had multivessel and bifurcation lesions. They were also more likely to undergo repeat revascularization during follow-up." data-zh="一项纳入 986 例冠状动脉支架植入患者的回顾性研究发现，冠状动脉小血管病变患者更常合并多支病变和分叉病变，随访期间再次接受血运重建的比例也更高。">一项纳入 986 例冠状动脉支架植入患者的回顾性研究发现，冠状动脉小血管病变患者更常合并多支病变和分叉病变，随访期间再次接受血运重建的比例也更高。</p>
 
 [Yue Chen et al. *Postgraduate Medicine*. 2023;135:569–577.](https://doi.org/10.1080/00325481.2023.2221110)
+
+<h2 id="heart-failure" data-en="Hospitalization for heart failure in patients with hypertension" data-zh="高血压患者的心衰住院风险">高血压患者的心衰住院风险</h2>
+
+<p data-en="During follow-up of the same 358 patients with hypertension, lower subendocardial myocardial flow reserve on PET was associated with a higher risk of hospitalization for heart failure." data-zh="在上述 358 例高血压患者的随访中，心内膜下心肌血流储备较低与后续因心力衰竭住院的风险较高相关。这项研究将 PET 灌注指标与长期临床结局联系起来。">在上述 358 例高血压患者的随访中，心内膜下心肌血流储备较低与后续因心力衰竭住院的风险较高相关。这项研究将 PET 灌注指标与长期临床结局联系起来。</p>
+
+[Xiaolei Xu et al. *Circulation*. 2024;150:1075–1086.](https://doi.org/10.1161/CIRCULATIONAHA.123.067083)
+
+<h2 id="devices" data-en="Clinical use of interventional devices" data-zh="介入器械的临床应用">介入器械的临床应用</h2>
+
+<p data-en="In addition to the coronary lithotripsy project, the Xinhua Hospital team used TriClip TEER G4 in two patients with severe secondary tricuspid regurgitation. One underwent concomitant mitral and tricuspid repair. The case report describes preprocedural assessment and imaging guidance." data-zh="除冠脉冲击波导管应用示范项目外，新华医院团队还将 TriClip TEER G4 用于两例重度继发性三尖瓣反流患者，其中一例同期接受二尖瓣与三尖瓣修复。病例报道介绍了术前评估与术中影像引导。">除冠脉冲击波导管应用示范项目外，新华医院团队还将 TriClip TEER G4 用于两例重度继发性三尖瓣反流患者，其中一例同期接受二尖瓣与三尖瓣修复。病例报道介绍了术前评估与术中影像引导。</p>
+
+<a href="/news/triclip-teer-g4-2026/" data-en="Tricuspid edge-to-edge repair cases" data-zh="三尖瓣缘对缘修复病例报道">三尖瓣缘对缘修复病例报道</a> · <a href="/news/coronary-lithotripsy/" data-en="Coronary catheter project" data-zh="冠脉导管应用示范项目">冠脉导管应用示范项目</a>
 
 <h2 data-en="Sudden cardiac death in chronic kidney disease" data-zh="慢性肾病与心源性猝死">慢性肾病与心源性猝死</h2>
 

@@ -10,11 +10,12 @@ tags: ["Wearables", "Biomedical Radar", "Signal Processing"]
 image: "/assets/cards/art-glass.jpg"
 ---
 
-<p data-en="In collaboration with biomedical engineering teams at Shanghai Jiao Tong University, we develop and validate wearable and contactless radar-based systems for continuous cardiovascular monitoring." data-zh="本研究方向与上海交通大学工科团队深度合作，开展可穿戴传感及非接触式生物医学毫米波雷达系统的研发与临床验证，探索院外长期心血管监测路径。">本研究方向与上海交通大学工科团队深度合作，开展可穿戴传感及非接触式生物医学毫米波雷达系统的研发与临床验证，探索院外长期心血管监测路径。</p>
+<h2 id="radar" data-en="Millimeter-wave radar and cardiac motion" data-zh="毫米波雷达与心脏机械活动">毫米波雷达与心脏机械活动</h2>
 
-<ul>
-<li data-en="Millimeter-wave radar sensing of mechanical cardiac waveforms and rhythm abnormalities" data-zh="毫米波雷达无感监测心脏机械波形与心律异常">毫米波雷达无感监测心脏机械波形与心律异常</li>
-<li data-en="Non-invasive wearable sensors for ambulatory cardiac and vascular signal acquisition" data-zh="非侵入式可穿戴心血管生理信号采集技术">非侵入式可穿戴心血管生理信号采集技术</li>
-<li data-en="Multimodal signal processing and alignment with clinical ECG and echocardiography" data-zh="多模态生理信号处理及与心电图、超声心动图的临床对照验证">多模态生理信号处理及与心电图、超声心动图的临床对照验证</li>
-<li data-en="Longitudinal home and sleep monitoring for cardiovascular risk screening" data-zh="居家与睡眠场景下的心血管长期趋势监测与风险筛查">居家与睡眠场景下的心血管长期趋势监测与风险筛查</li>
-</ul>
+<p data-en="Radar can detect subtle chest wall movements caused by the heartbeat. In a review with engineers at Shanghai Jiao Tong University, the authors compared radiofrequency and millimeter-wave radar systems, signal processing methods, and approaches to interpreting cardiac motion in clinical settings." data-zh="雷达可以记录心脏搏动引起的胸壁微小位移。在与上海交通大学工程团队合作的综述中，作者比较了射频与毫米波雷达的系统设计，讨论了信号处理、心脏机械波形解读及临床应用面临的问题。">雷达可以记录心脏搏动引起的胸壁微小位移。在与上海交通大学工程团队合作的综述中，作者比较了射频与毫米波雷达的系统设计，讨论了信号处理、心脏机械波形解读及临床应用面临的问题。</p>
+
+[Yuchen Li et al. *Bioelectromagnetics in Medicine*. 2026.](https://doi.org/10.64187/bim.2026.v1.i1.004)
+
+<h2 id="wearables" data-en="Wearable sensing and ambulatory monitoring" data-zh="可穿戴传感与院外监护">可穿戴传感与院外监护</h2>
+
+<p data-en="Our wearable sensing research focuses on signal quality during daily activity and sleep. We study how movement affects measurements, how to align signals from different sensors, and which measures can be compared with electrocardiography or echocardiography." data-zh="可穿戴传感研究关注日常活动和睡眠期间的信号质量。研究问题包括体动如何影响测量、不同传感器的记录如何在时间上对齐，以及哪些指标适合与心电图或超声心动图对照。">可穿戴传感研究关注日常活动和睡眠期间的信号质量。研究问题包括体动如何影响测量、不同传感器的记录如何在时间上对齐，以及哪些指标适合与心电图或超声心动图对照。</p>

@@ -31,7 +31,7 @@ npm run preview -- --base /ZhangLab
 | --- | --- | --- |
 | 首页标题和轮换图 | [HomeHero.astro](src/components/HomeHero.astro)、[首页图片](public/assets/home/) | 每 7 秒自动淡入淡出轮换，无底部按钮；悬停暂停并尊重 `prefers-reduced-motion`；首页其他区块见 [index.astro](src/pages/index.astro) |
 | 关于与研究方向 | [关于页](src/pages/collections/index.astro)、[四大方向](src/data/researchAreas.ts)、[细分详情](src/content/collections/) | `/collections/#directions` 定位到研究方向，按临床研究、基础研究、医工交叉、智慧医学四大类展示（首页为 2×2 卡片）；封面短标题用 `coverZh`/`coverEn`（对应 `ResearchCover` 的 `platformZh`/`platform`），封面名称两侧用 `\` 斜杠框，细分方向链接到 `src/content/collections/` 详情页 |
-| 项目与荣誉 | [research.ts](src/data/research.ts) | 按年份从新到旧排列（同年份保持原优先级），每组先显示前 5 项，其余折叠展示 |
+| 项目与荣誉 | [research.ts](src/data/research.ts) | `featuredFunding` 放 5 项代表项目，按数组顺序显示；`otherFunding` 与荣誉按年份倒序，同年保留数组顺序。每组先显示 5 项 |
 | 论文 | [publications](src/content/publications/) | 按发表日期倒序，首页显示最近 4 篇；`paperUrl` 链接原文，`paperSite` 优先打开[本站专题](public/paper-sites/) |
 | 团队 | [team.ts](src/data/team.ts)、[students.ts](src/data/students.ts) | 教师个人页按 `slug` 生成，个人页论文单独维护；`role`/`roleZh` 放职务头衔，`desc`/`descZh` 只写研究专长与成果概述，避免与 `honors` 重复；学生按培养层次分组 |
 | 动态 | [news](src/content/news/)、[排序逻辑](src/data/news.ts) | 按发布日期倒序，首页显示最近 3 条；填写 `coverLabel` 时封面标签两侧使用六角星号框（`ResearchCover` 的 `mark="star"`） |
@@ -58,6 +58,30 @@ draft: true
 需要让卡片直达外部报道时填写 `linkUrl`。保留站内阅读体验时，将来源链接放在正文中。双语封面可参照[招聘动态](src/content/news/recruitment-2026.md)的 `coverLabel`。
 
 三类内容均支持 Markdown 和 MDX，字段定义见 [content.config.ts](src/content.config.ts)。页面默认显示中文，[语言脚本](public/assets/js/i18n.js) 根据 `data-zh` 和 `data-en` 切换内容。导航和页脚在 [BaseLayout.astro](src/layouts/BaseLayout.astro)，全站字体、颜色和通用样式在 [global.css](src/styles/global.css)。
+
+## 与 WorkBuddy 协作
+
+在两个工具中选择同一个仓库根目录。Claude Code 通过 [CLAUDE.md](CLAUDE.md) 引入 [AGENTS.md](AGENTS.md)，WorkBuddy 通过[项目规则](.codebuddy/rules/handoff.md)读取同一份规范。`.workbuddy/` 只存本机记录，不能作为项目根目录。修改规则后在 WorkBuddy 中新开任务；受限工作区可能不自动加载项目规则。
+
+也可以在 Claude Code 的终端使用[本地入口](scripts/buddy.mjs)。先运行本地检查，它只探测 CLI 参数和工作区状态，不调用模型：
+
+```bash
+npm run buddy -- --check
+```
+
+以下命令会把任务和模型读取的内容发送到当前 CodeBuddy 服务。只使用获准公开的材料。默认只读，需编辑时显式加 `--edit`；可用 `--model ID` 选择账号可用的模型。需要登录时使用官方客户端，不要复制会话凭据。
+
+```bash
+npm run buddy -- "核对研究方向链接与详情页标题，列出不一致之处"
+```
+
+```bash
+npm run buddy -- --edit "仅修正 src/data/researchAreas.ts 中的英文拼写，列出修改项"
+```
+
+入口优先使用 macOS WorkBuddy 内置的 CodeBuddy 模块，找不到时尝试 PATH 中的 `codebuddy`。内置模块可能随版本变化，桌面登录和模型授权未必能在 CLI 复用。命令行仅开放读取与检索工具；编辑模式额外开放 Edit，授权范围为 `src/`，且启动前须在分支上、工作区干净。两种模式都不开放 Shell 或外部 MCP 工具。
+
+交接时暂停另一端写入，结束后由 Claude Code 复核差异并验证。项目规则与 [CodeBuddy 权限配置](.codebuddy/settings.json) 不能代替系统沙箱，也不会锁定另一个编辑器。直接在桌面版新建任务时，命令行入口的检查不会运行。
 
 ## 发布
 

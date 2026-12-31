@@ -10,11 +10,16 @@ tags: ["Vascular Biology", "Endothelial Repair", "Smooth Muscle Cell"]
 image: "/assets/cards/art-vessel.jpg"
 ---
 
-<p data-en="We investigate vascular injury responses, endothelial repair, and pathological remodeling using genetic lineage tracing, in vivo arterial injury models, vascular organoids, and single-cell transcriptomics." data-zh="本研究方向依托遗传谱系示踪、体内动脉损伤模型、血管类器官与单细胞转录组技术，探讨血管损伤后的内皮修复与病理性重构机制。">本研究方向依托遗传谱系示踪、体内动脉损伤模型、血管类器官与单细胞转录组技术，探讨血管损伤后的内皮修复与病理性重构机制。</p>
+<h2 id="vascular-repair" data-en="Endothelial repair and neointimal growth after injury" data-zh="血管损伤后的内皮修复与内膜增生">血管损伤后的内皮修复与内膜增生</h2>
 
-<ul>
-<li data-en="CD34+ progenitor cell differentiation and arterial re-endothelialization after injury" data-zh="CD34+祖细胞分化与血管损伤后再内皮化">CD34+祖细胞分化与血管损伤后再内皮化</li>
-<li data-en="Vascular smooth muscle cell phenotypic switching and neointimal hyperplasia" data-zh="血管平滑肌细胞表型转换与内膜增生">血管平滑肌细胞表型转换与内膜增生</li>
-<li data-en="Transplant vasculopathy and adventitial fibroblast progenitor recruitment" data-zh="移植血管病变与血管外膜成纤维前体细胞募集">移植血管病变与血管外膜成纤维前体细胞募集</li>
-<li data-en="Patient-derived vascular organoids for mechanistic studies and target validation" data-zh="患者来源血管类器官建模与干预靶点验证">患者来源血管类器官建模与干预靶点验证</li>
-</ul>
+<p data-en="We use lineage tracing to study the fate of vascular cells after injury. CD34+ cells of nonbone marrow origin contribute to arterial endothelial repair. In arterial grafts, recruitment of CD34+ PI16+ fibroblast progenitors can aggravate neointimal lesions." data-zh="课题组利用遗传谱系示踪研究血管壁细胞在损伤修复中的去向。研究发现，非骨髓来源的 CD34+ 细胞参与受损动脉的内皮修复。在移植动脉中，CD34+ PI16+ 成纤维前体细胞的募集则可加重内膜病变。">课题组利用遗传谱系示踪研究血管壁细胞在损伤修复中的去向。研究发现，非骨髓来源的 CD34+ 细胞参与受损动脉的内皮修复。在移植动脉中，CD34+ PI16+ 成纤维前体细胞的募集则可加重内膜病变。</p>
+
+[Liujun Jiang et al. *Circulation Research*. 2021.](https://doi.org/10.1161/CIRCRESAHA.121.319494)
+
+[Xiaodong Xu et al. *Theranostics*. 2025.](https://doi.org/10.7150/thno.104650)
+
+<p data-en="A separate study examined how the Nrf3–Trim5 pathway regulates phenotypic switching and proliferation in vascular smooth muscle cells. We also study vascular remodeling using vascular organoids." data-zh="另一项研究探讨了 Nrf3–Trim5 通路如何调控血管平滑肌细胞的表型转换和增殖。相关研究方向还包括利用血管类器官研究血管重构。">另一项研究探讨了 Nrf3–Trim5 通路如何调控血管平滑肌细胞的表型转换和增殖。相关研究方向还包括利用血管类器官研究血管重构。</p>
+
+[Qishan Chen et al. *Cardiovascular Research*. 2025.](https://doi.org/10.1093/cvr/cvaf084)
+
+<p data-en="Related project: Immune and inflammatory injury and regeneration in vascular grafts (NSFC Key Program, 81930010)." data-zh="相关项目：移植血管的免疫炎症损伤及再生的机理研究（国家自然科学基金重点项目，81930010）。">相关项目：移植血管的免疫炎症损伤及再生的机理研究（国家自然科学基金重点项目，81930010）。</p>

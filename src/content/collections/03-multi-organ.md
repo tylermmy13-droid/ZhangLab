@@ -10,11 +10,18 @@ tags: ["Multi-organ", "Cardiometabolic", "Kidney", "Cardio-oncology"]
 image: "/assets/cards/art-cells.jpg"
 ---
 
-<p data-en="We combine clinical cohorts, circulating proteomics, and genetic animal models to investigate reciprocal signaling between the cardiovascular system and renal, metabolic, and oncologic diseases." data-zh="本研究方向结合临床队列、循环蛋白组学与基因工程动物模型，探讨心血管系统与肾脏疾病、代谢紊乱及肿瘤之间的双向调控机制。">本研究方向结合临床队列、循环蛋白组学与基因工程动物模型，探讨心血管系统与肾脏疾病、代谢紊乱及肿瘤之间的双向调控机制。</p>
+<h2 id="cardiorenal" data-en="Heart–kidney interactions and adipose tissue remodeling" data-zh="心肾互作与脂肪组织重塑">心肾互作与脂肪组织重塑</h2>
 
-<ul>
-<li data-en="Heart–kidney axis mechanisms and sudden cardiac death risk in chronic kidney disease" data-zh="慢性肾病心肾轴机制与心源性猝死风险分层">慢性肾病心肾轴机制与心源性猝死风险分层</li>
-<li data-en="Adipose-resident progenitor commitment and cardiometabolic remodeling" data-zh="脂肪前体细胞分化与心血管代谢重构">脂肪前体细胞分化与心血管代谢重构</li>
-<li data-en="Shared epidemiology and intersecting pathways in cardiovascular disease and cancer" data-zh="心血管疾病与肿瘤的共病流行病学及共同干预靶点">心血管疾病与肿瘤的共病流行病学及共同干预靶点</li>
-<li data-en="Proteomic discovery of circulating mediators of organ crosstalk" data-zh="器官互作循环蛋白标志物的筛选与验证">器官互作循环蛋白标志物的筛选与验证</li>
-</ul>
+<p data-en="Long-term follow-up in two population cohorts showed that the risk of sudden cardiac death was elevated even in early chronic kidney disease. Plasma proteomic analyses identified five proteins associated with this risk, including NT-proBNP and FGF23." data-zh="两项队列研究的长期随访显示，即使在慢性肾病早期，患者的心源性猝死风险也已升高。血浆蛋白组学分析进一步发现，NT-proBNP、FGF23 等 5 种蛋白与这一风险相关。">两项队列研究的长期随访显示，即使在慢性肾病早期，患者的心源性猝死风险也已升高。血浆蛋白组学分析进一步发现，NT-proBNP、FGF23 等 5 种蛋白与这一风险相关。</p>
+
+[Yalan Li et al. *Nature Communications*. 2025.](https://doi.org/10.1038/s41467-025-64254-9)
+
+<p data-en="We used lineage tracing and single-nucleus RNA sequencing to study how adipose-resident c-kit+ progenitors give rise to brown adipocytes and contribute to tissue homeostasis." data-zh="在脂肪组织中，课题组通过遗传谱系示踪和单核 RNA 测序研究了 c-kit+ 前体细胞向棕色脂肪细胞分化的过程及其在组织稳态中的作用。">在脂肪组织中，课题组通过遗传谱系示踪和单核 RNA 测序研究了 c-kit+ 前体细胞向棕色脂肪细胞分化的过程及其在组织稳态中的作用。</p>
+
+[Qishan Chen et al. *Nature Communications*. 2025.](https://doi.org/10.1038/s41467-025-60754-w)
+
+<p data-en="Related projects examine CCNY in lipid metabolism and cardiorenal dysfunction (ZHANG Li) and brown adipocyte differentiation from adult c-kit+ stem and progenitor cells (CHEN Qishan, Shanghai Natural Science Foundation, 22ZR148000)." data-zh="相关项目包括张力主持的 CCNY 与脂肪代谢介导的心肾功能障碍研究，以及陈齐山主持的成体 c-kit+ 干/祖细胞与棕色脂肪分化研究（上海市自然科学基金原创探索项目，22ZR148000）。">相关项目包括张力主持的 CCNY 与脂肪代谢介导的心肾功能障碍研究，以及陈齐山主持的成体 c-kit+ 干/祖细胞与棕色脂肪分化研究（上海市自然科学基金原创探索项目，22ZR148000）。</p>
+
+<p data-en="We also reviewed the burden of cardiovascular disease and cancer in China, shared risk factors, and potential treatment targets." data-zh="课题组还综述了中国心血管疾病与肿瘤的共病负担、共同危险因素及潜在干预靶点。">课题组还综述了中国心血管疾病与肿瘤的共病负担、共同危险因素及潜在干预靶点。</p>
+
+[Shihan Xiang et al. *Advanced Science*. 2025.](https://doi.org/10.1002/advs.202501820)

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env*)", "Read(./**/.env*)", "Read(./.claude/**)", "Read(./.workbuddy/**)",
+      "Edit(./.git/**)", "Edit(./.github/**)", "Edit(./.claude/**)", "Edit(./.codebuddy/**)",
+      "Edit(./AGENTS.md)", "Edit(./CLAUDE.md)", "Edit(./CODEBUDDY.md)", "Edit(./.gitignore)",
+      "Edit(./scripts/**)", "Edit(./package*.json)", "Edit(./*.config.*)", "Edit(./tsconfig.json)",
+      "Bash(git add:*)", "Bash(git commit:*)", "Bash(git push:*)", "Bash(git reset:*)",
+      "Bash(git clean:*)", "Bash(git switch:*)", "Bash(git checkout:*)", "Bash(git restore:*)"
+    ]
+  }
+}

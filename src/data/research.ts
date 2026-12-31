@@ -1,9 +1,8 @@
-// Sorted by year (newest first); within the same year, ordered by program and recognition level.
-// Use the term of funding when known.
+// Featured projects retain editorial order. Other projects and awards use the newest year first.
 // Faculty project records: https://daoshi.shsmu.edu.cn/dsxxgl/dsfc/grxx?newid=4bb7c7c2-128b-47af-8a8f-df429587e360&zsyx=722
 // https://daoshi.shsmu.edu.cn/dsxxgl/dsfc/grxx?newid=fb313155-12cf-4af1-86c1-f91bbb081a9d&zsyx=722
 // The lab supplied the 2026 aging topic; the formal title and grant number are not public here.
-const funding = [
+const featuredFunding = [
   {
     year: '2022',
     titleZh: '国家重点研发计划“干细胞研究与器官修复”重点专项',
@@ -47,6 +46,9 @@ const funding = [
     metaZh: '批准号 91339102 · 2014–2016 · 80 万元 · 主持人：张力 · 依托单位：浙江大学',
     metaEn: 'Grant 91339102 · 2014–2016 · CNY 800,000 · PI: ZHANG Li · Zhejiang University',
   },
+];
+
+const otherFunding = [
   {
     year: '2025',
     titleZh: '国家自然科学基金项目',
@@ -204,7 +206,7 @@ const byYearDesc = (a: { year: string }, b: { year: string }) => Number(b.year) 
 
 export const highlights = [
   {
-    id: 'funding', titleZh: '科研项目', titleEn: 'Research Funding', items: [...funding].sort(byYearDesc),
+    id: 'funding', titleZh: '科研项目', titleEn: 'Research Funding', items: [...featuredFunding, ...otherFunding.sort(byYearDesc)],
     noteZh: '据上海交通大学医学院公布的课题组介绍，张力先后主持国家自然科学基金项目 9 项，包括重点国际（地区）合作研究项目。所主持科研项目总经费超过 5,000 万元。',
     noteEn: 'Shanghai Jiao Tong University School of Medicine reports that ZHANG Li has led nine NSFC projects, including a Key International Joint Research Program project. Total funding for research led by ZHANG Li exceeds CNY 50 million.',
   },
