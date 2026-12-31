@@ -49,7 +49,21 @@
     font: 700 clamp(28px, 2.8vw, 42px) / var(--lh-snug) var(--font-title);
     text-wrap: balance;
   }
-  .inquiry-title:lang(zh) { word-break: keep-all; }
+  .inquiry-title:lang(zh) { word-break: keep-all; white-space: nowrap; }
+  .inquiry-title::before, .inquiry-title::after {
+    content: '';
+    display: inline-block;
+    width: 0.6em;
+    height: 0.6em;
+    vertical-align: -0.08em;
+    background: white;
+    -webkit-mask: var(--mark-star-mask) center / contain no-repeat;
+    mask: var(--mark-star-mask) center / contain no-repeat;
+  }
+  .inquiry-title::before { margin-right: 0.4em; }
+  .inquiry-title::after { margin-left: 0.4em; }
+  /* Full-width ？ leaves trailing whitespace; tighten the right star to match */
+  .inquiry-title:lang(zh)::after { margin-left: 0.12em; }
   .student-inquiry .inquiry-welcome {
     margin-bottom: 28px;
     color: white;

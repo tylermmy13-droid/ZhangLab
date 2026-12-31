@@ -59,8 +59,8 @@ const { image, platform, platformZh, mark = 'slash' } = Astro.props;
     height: 0.8em;
     flex-shrink: 0;
     transform: none;
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M12 2.5v19M3.77 7.25l16.46 9.5M3.77 16.75l16.46-9.5'/%3E%3C/svg%3E") center / contain no-repeat;
-    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M12 2.5v19M3.77 7.25l16.46 9.5M3.77 16.75l16.46-9.5'/%3E%3C/svg%3E") center / contain no-repeat;
+    -webkit-mask: var(--mark-star-mask) center / contain no-repeat;
+    mask: var(--mark-star-mask) center / contain no-repeat;
   }
   .secondary { font: 700 clamp(15px, 4.2cqw, 19px)/1.4 var(--font-title); letter-spacing: 0.035em; }
 </style>
