@@ -5,8 +5,8 @@ import ResearchCover from '../../components/ResearchCover.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const intro = {
-  zh: '课题组研究高血压、冠心病与心力衰竭。我们结合 PET 心肌灌注显像和临床随访，研究高血压患者的心肌血流储备与心衰住院风险的关系，也关注冠状动脉介入治疗后的远期预后。在基础研究中，我们利用单细胞测序和遗传谱系示踪，研究血管损伤后的内皮修复和心肌梗死后的心室重构。我们还与工程团队合作，探索毫米波雷达和人工智能在心血管监测与疾病诊疗中的应用。',
-  en: 'We study hypertension, coronary artery disease, and heart failure. We combine cardiac PET imaging with clinical follow-up to examine how myocardial flow reserve relates to heart failure hospitalization in patients with hypertension. We also study long-term outcomes after coronary intervention. In the lab, we use single-cell sequencing and genetic lineage tracing to investigate endothelial repair after vascular injury and ventricular remodeling after myocardial infarction. With engineering collaborators, we explore how millimeter-wave radar and AI can support cardiac monitoring and clinical care.',
+  zh: '课题组围绕临床研究、基础研究、医工交叉与智慧医学四个方向，研究高血压、冠心病与心力衰竭的临床诊治和血管修复机制，并与工程、计算团队合作开展心血管监测与智能诊疗研究。',
+  en: 'We study hypertension, coronary artery disease, and heart failure across four areas: clinical research, basic research, medicine–engineering integration, and intelligent medicine. In collaboration with engineering and computing teams, we also develop approaches for cardiovascular monitoring and clinical care.',
 };
 
 ---
@@ -63,16 +63,13 @@ const intro = {
       <div class="container">
         <h2 class="section-title" id="directions-title" data-en="Research Focus" data-zh="主要研究方向">主要研究方向</h2>
         <div class="research-categories">
-          {researchCategories.map((category, index) => (
+          {researchCategories.map((category) => (
             <section class="research-category" id={category.id} aria-labelledby={`category-title-${category.id}`}>
               <div class="category-banner">
                 <ResearchCover image={category.image} platform={category.coverEn} platformZh={category.coverZh} />
               </div>
               <div class="category-content">
-                <div class="category-head">
-                  <span class="category-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-                  <h3 class="category-title" id={`category-title-${category.id}`} data-en={category.titleEn} data-zh={category.titleZh}>{category.titleZh}</h3>
-                </div>
+                <h3 class="sr-only" id={`category-title-${category.id}`} data-en={category.titleEn} data-zh={category.titleZh}>{category.titleZh}</h3>
                 <p class="category-summary" data-en={category.summaryEn} data-zh={category.summaryZh}>{category.summaryZh}</p>
                 <ul class="subdirection-list">
                   {category.directions.map((direction) => (
@@ -171,11 +168,9 @@ const intro = {
     box-shadow: var(--md-sys-elevation-1);
   }
   .category-banner { --cover-ratio: 21 / 9; }
-  .category-content { display: flex; flex-direction: column; flex: 1; padding: 26px 28px 28px; }
-  .category-head { display: flex; align-items: baseline; gap: 12px; }
-  .category-index { color: var(--accent); font: 700 14px/1 var(--font-ui); letter-spacing: 0.08em; font-variant-numeric: tabular-nums; }
-  .category-title { margin: 0; font: 700 var(--fs-h3)/var(--lh-snug) var(--font-title); letter-spacing: var(--ls-sub); text-wrap: pretty; }
-  .category-summary { margin: 12px 0 20px; color: var(--muted); font-size: 15px; line-height: 1.7; text-wrap: pretty; }
+  .category-content { display: flex; flex-direction: column; flex: 1; padding: 24px 28px 28px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  .category-summary { margin: 0 0 20px; color: var(--muted); font-size: 15px; line-height: 1.7; text-wrap: pretty; }
   .subdirection-list { list-style: none; margin: auto 0 0; padding: 0; border-top: 1px solid var(--rule-soft); }
   .subdirection-item {
     display: flex;
