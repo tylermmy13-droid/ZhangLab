@@ -1,0 +1,56 @@
+---
+const { image, platform, platformZh } = Astro.props;
+---
+<span class="research-cover" aria-hidden="true">
+  <img src={image} alt="" loading="lazy" />
+  <span class="topic">
+    <span class="primary" data-zh={platformZh} data-en={platform}>{platformZh}</span>
+    <span class="secondary" data-zh={platform} data-en={platformZh}>{platform}</span>
+  </span>
+</span>
+
+<style>
+  .research-cover {
+    position: relative;
+    display: grid;
+    place-items: center;
+    container-type: inline-size;
+    aspect-ratio: var(--cover-ratio, 16 / 9);
+    overflow: hidden;
+    background: var(--accent-deep);
+    color: white;
+  }
+  img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.61;
+    transition: transform var(--md-motion-emphasized);
+  }
+  :global(a:hover) .research-cover img { transform: scale(1.03); }
+  .topic {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: clamp(6px, 2cqw, 12px);
+    text-shadow: 0 1px 5px rgb(5 25 44 / 60%);
+  }
+  .primary {
+    display: flex;
+    align-items: center;
+    gap: 0.55em;
+    font: 700 clamp(21px, 7.8cqw, 40px)/1.2 var(--font-title);
+    letter-spacing: 0.05em;
+  }
+  .primary:lang(en) { font-size: clamp(19px, 7cqw, 38px); letter-spacing: 0; }
+  .primary::before, .primary::after {
+    content: '';
+    height: 1em;
+    width: 0.065em;
+    background: currentColor;
+    transform: skewX(22deg);
+  }
+  .secondary { font: 700 clamp(15px, 4.2cqw, 19px)/1.4 var(--font-title); letter-spacing: 0.035em; }
+</style>

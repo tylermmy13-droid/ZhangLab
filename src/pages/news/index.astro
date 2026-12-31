@@ -1,11 +1,9 @@
 ---
-import { getCollection } from 'astro:content';
+import { getNews } from '../../data/news';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import NewsCard from '../../components/NewsCard.astro';
 
-const newsItems = (await getCollection('news'))
-  .filter((item) => !item.data.draft)
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const newsItems = await getNews();
 ---
 <BaseLayout title="News | Zhang Lab" description="Announcements and updates from Zhang Lab." bodyClass="home-warm">
   <main class="news-archive publication-archive">

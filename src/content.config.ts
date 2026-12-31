@@ -68,6 +68,7 @@ const news = defineCollection({
     pubDate: z.coerce.date(),
     tags: z.array(z.string()).default([]),
     image: z.string(),
+    coverLabel: z.object({ zh: z.string(), en: z.string() }).optional(),
     linkUrl: z.url().optional(),
     draft: z.boolean().default(false)
   })

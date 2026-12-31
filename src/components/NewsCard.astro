@@ -1,5 +1,8 @@
 ---
+import ResearchCover from './ResearchCover.astro';
+
 const { item } = Astro.props;
+const { image, coverLabel } = item.data;
 const pubDate = item.data.pubDate.toISOString().split('T')[0];
 const linkUrl = item.data.linkUrl;
 const href = linkUrl ?? `/news/${item.id}/`;
@@ -13,7 +16,11 @@ const isExternal = !!linkUrl;
   rel={isExternal ? 'noreferrer' : undefined}
 >
   <span class="card-media">
-    <img class="card-image" src={item.data.image} alt={item.data.titleZh || item.data.title} loading="lazy" />
+    {coverLabel ? (
+      <ResearchCover image={image} platform={coverLabel.en} platformZh={coverLabel.zh} />
+    ) : (
+      <img class="card-image" src={image} alt="" loading="lazy" />
+    )}
   </span>
   <div class="news-card-body">
     <span class="tag-pill">{pubDate}</span>
@@ -22,3 +29,7 @@ const isExternal = !!linkUrl;
     {item.data.tags?.[0] && <span class="card-meta">{item.data.tags[0]}</span>}
   </div>
 </a>
+
+<style>
+  .card-media { --cover-ratio: 8 / 5; }
+</style>
