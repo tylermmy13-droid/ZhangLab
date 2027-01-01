@@ -14,7 +14,7 @@ const roleLabel = typeLabels[student.type] ?? { en: '', zh: '' };
 ---
 <!-- ===== 学生条目：纯文字，无头像与边框 ===== -->
 <div class="student-card">
-  <p class="student-card-name">{student.nameZh} <span class="student-card-name-en">{enName}</span></p>
+  <p class="student-card-name"><span data-zh={student.nameZh} data-en={enName}>{student.nameZh}</span> <span class="student-card-name-en" data-zh={enName} data-en={student.nameZh}>{enName}</span></p>
   <p class="student-card-meta">
     <span data-en={roleLabel.en} data-zh={roleLabel.zh}>{roleLabel.zh}</span>
     {student.program && (

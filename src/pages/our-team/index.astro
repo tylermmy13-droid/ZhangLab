@@ -46,8 +46,8 @@ const studentGroups: Array<{ type: keyof typeof studentTypeConfig }> = [
                         {member.img && <img src={member.img} alt={member.nameZh} loading="lazy" />}
                       </div>
                       <div class="member-card-info">
-                        <p class="member-card-name">{member.nameZh}</p>
-                        <p class="member-card-name-en">{member.name.split('/')[1]?.trim()}</p>
+                        <p class="member-card-name" data-zh={member.nameZh} data-en={member.name.split('/')[1]?.trim()}>{member.nameZh}</p>
+                        <p class="member-card-name-en" data-zh={member.name.split('/')[1]?.trim()} data-en={member.nameZh}>{member.name.split('/')[1]?.trim()}</p>
                         <span class="member-card-role" data-en={member.role} data-zh={member.roleZh}>{member.roleZh}</span>
                       </div>
                     </a>
